@@ -2,6 +2,17 @@
 import numpy as np
 import pandas as pd
 
+# Metadatos del recurso en datos.gob.mx (se muestran en la app y en el README).
+FUENTE_DATOS = {
+    "anio": 2018,
+    "titulo": "Inventario de emisiones de contaminantes atmosféricos por municipio y fuente, 2018",
+    "institucion": "SEMARNAT",
+    "url": "https://www.datos.gob.mx/dataset/calidad_aire_emisiones_contaminantes",
+    "licencia": "Creative Commons Attribution 4.0",
+    "actualizacion": "10 de mayo de 2025",
+}
+ANIO = FUENTE_DATOS["anio"]
+
 CONTAMINANTES = ["SO_2", "CO", "NOx", "COV", "PM_010", "PM_2_5", "NH_3"]
 
 # Entradas de los modelos: los gases. PM10 y PM2.5 se dejan fuera porque el riesgo se define con PM2.5.

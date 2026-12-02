@@ -1,3 +1,31 @@
+# Dos temas institucionales. El botón «Claro / Oscuro» de la app cambia entre ellos.
 [theme]
-base = "dark"
-primaryColor = "#818cf8"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.4rem"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+
+[theme.light]
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f9"
+textColor = "#191919"
+linkColor = "#1b64be"
+borderColor = "#e3e6eb"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#6a4ce2", "#ee7fac", "#008a17", "#ec4647"]
+
+[theme.light.sidebar]
+backgroundColor = "#f4f6f9"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#10151c"
+secondaryBackgroundColor = "#19212b"
+textColor = "#e8eaed"
+linkColor = "#6aabf1"
+borderColor = "#2a3441"
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#9887ef", "#e24d8b", "#0aac23", "#eb6263"]
+
+[theme.dark.sidebar]
+backgroundColor = "#141b23"

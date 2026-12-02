@@ -1,0 +1,2460 @@
+Entidad_federativa,Municipio,cvegeo,mun_inegi,poblacion_2020,superficie_km2,lon,lat
+Aguascalientes,Aguascalientes,01001,Aguascalientes,948990.0,1176.17,-102.2966,21.8109
+Aguascalientes,Asientos,01002,Asientos,51536.0,549.48,-102.0455,22.1266
+Aguascalientes,Calvillo,01003,Calvillo,58250.0,947.99,-102.7032,21.9036
+Aguascalientes,Cosío,01004,Cosío,17000.0,130.07,-102.297,22.3606
+Aguascalientes,Jesús María,01005,Jesús María,129929.0,558.33,-102.4526,21.9356
+Aguascalientes,Pabellón de Arteaga,01006,Pabellón de Arteaga,47646.0,200.25,-102.3025,22.1045
+Aguascalientes,Rincón de Romos,01007,Rincón de Romos,57369.0,376.82,-102.3407,22.2675
+Aguascalientes,San José de Gracia,01008,San José de Gracia,9552.0,802.47,-102.5256,22.1587
+Aguascalientes,Tepezalá,01009,Tepezalá,22485.0,232.66,-102.1921,22.237
+Aguascalientes,El Llano,01010,El Llano,20853.0,516.49,-102.0362,21.9219
+Aguascalientes,San Francisco de Los Romo,01011,San Francisco de los Romo,61997.0,139.55,-102.229,22.0331
+Baja California,Ensenada,02001,Ensenada,443807.0,13552.13,-116.0818,31.6027
+Baja California,Mexicali,02002,Mexicali,1049792.0,9962.66,-115.3362,32.174
+Baja California,Tecate,02003,Tecate,108440.0,2862.97,-116.2909,32.4348
+Baja California,Tijuana,02004,Tijuana,1922523.0,1076.94,-116.8468,32.4121
+Baja California,Playas de Rosarito,02005,Playas de Rosarito,126890.0,507.02,-116.8893,32.2517
+Baja California Sur,Comondú,03001,Comondú,73021.0,17737.32,-111.8009,25.5557
+Baja California Sur,Mulegé,03002,Mulegé,64022.0,30840.46,-113.2544,27.3005
+Baja California Sur,La Paz,03003,La Paz,292241.0,15478.81,-110.6291,24.1546
+Baja California Sur,Los Cabos,03008,Los Cabos,351111.0,3564.55,-109.7416,23.2701
+Baja California Sur,Loreto,03009,Loreto,18052.0,4541.1,-111.4756,25.9655
+Campeche,Calkiní,04001,Calkiní,59232.0,1735.37,-90.2691,20.4133
+Campeche,Campeche,04002,Campeche,294077.0,3246.98,-90.266,19.6164
+Campeche,Carmen,04003,Carmen,248845.0,8598.18,-91.4835,18.524
+Campeche,Champotón,04004,Champotón,78170.0,6592.45,-90.4936,19.1144
+Campeche,Hecelchakán,04005,Hecelchakán,31917.0,1278.61,-90.1354,20.1244
+Campeche,Hopelchén,04006,Hopelchén,42140.0,7803.17,-89.6096,19.4741
+Campeche,Palizada,04007,Palizada,8683.0,2194.01,-91.9739,18.2736
+Campeche,Tenabo,04008,Tenabo,11452.0,1061.51,-90.233,19.9696
+Campeche,Escárcega,04009,Escárcega,59923.0,4798.26,-90.4744,18.5506
+Campeche,Calakmul,04010,Calakmul,31714.0,14031.54,-89.6616,18.4028
+Campeche,Candelaria,04011,Candelaria,46913.0,5687.64,-90.7166,18.099
+Coahuila,Abasolo,05001,Abasolo,1022.0,744.41,-101.2458,27.1224
+Coahuila,Acuña,05002,Acuña,163058.0,11478.35,-102.01,29.4326
+Coahuila,Allende,05003,Allende,23056.0,252.01,-100.916,28.2783
+Coahuila,Arteaga,05004,Arteaga,29578.0,1638.65,-100.6424,25.3414
+Coahuila,Candela,05005,Candela,1643.0,2122.53,-100.7993,26.8525
+Coahuila,Castaños,05006,Castaños,29128.0,3349.08,-101.3869,26.5862
+Coahuila,Cuatro Ciénegas,05007,Cuatro Ciénegas,12715.0,10691.23,-102.299,26.6991
+Coahuila,Escobedo,05008,Escobedo,3047.0,1026.61,-101.2796,27.3061
+Coahuila,Francisco I. Madero,05009,Francisco I. Madero,59035.0,2815.25,-103.1809,26.3201
+Coahuila,Frontera,05010,Frontera,82409.0,458.25,-101.5283,26.9477
+Coahuila,General Cepeda,05011,General Cepeda,11898.0,2646.13,-101.551,25.5217
+Coahuila,Guerrero,05012,Guerrero,1643.0,2931.14,-100.3938,28.0974
+Coahuila,Hidalgo,05013,Hidalgo,1735.0,1131.57,-100.0505,27.8393
+Coahuila,Jiménez,05014,Jiménez,9502.0,2203.85,-100.9513,29.0027
+Coahuila,Juárez,05015,Juárez,1584.0,2462.07,-100.6934,27.6565
+Coahuila,Lamadrid,05016,Lamadrid,1764.0,674.5,-101.9137,27.1505
+Coahuila,Matamoros,05017,Matamoros,118337.0,807.65,-103.2151,25.5598
+Coahuila,Monclova,05018,Monclova,237951.0,1253.69,-101.1944,26.8969
+Coahuila,Morelos,05019,Morelos,7928.0,640.08,-101.0834,28.3277
+Coahuila,Múzquiz,05020,Múzquiz,71627.0,8300.45,-101.9005,28.403
+Coahuila,Nadadores,05021,Nadadores,6539.0,717.78,-101.7654,27.2277
+Coahuila,Nava,05022,Nava,33129.0,909.24,-100.6205,28.4964
+Coahuila,Ocampo,05023,Ocampo,9642.0,26064.35,-102.8929,27.9656
+Coahuila,Parras,05024,Parras,44472.0,10641.86,-102.1147,25.5039
+Coahuila,Piedras Negras,05025,Piedras Negras,176327.0,475.09,-100.6145,28.7798
+Coahuila,Progreso,05026,Progreso,3239.0,2891.27,-101.0215,27.4214
+Coahuila,Ramos Arizpe,05027,Ramos Arizpe,122243.0,6767.38,-101.2821,25.9137
+Coahuila,Sabinas,05028,Sabinas,64811.0,1979.31,-101.143,27.9229
+Coahuila,Sacramento,05029,Sacramento,2471.0,289.87,-101.7565,26.9398
+Coahuila,Saltillo,05030,Saltillo,879958.0,5631.29,-101.1251,25.0291
+Coahuila,San Buenaventura,05031,San Buenaventura,24759.0,6453.1,-101.9689,27.8401
+Coahuila,San Juan de Sabinas,05032,San Juan de Sabinas,42260.0,803.61,-101.3898,28.064
+Coahuila,San Pedro,05033,San Pedro,101041.0,7157.5,-102.718,26.084
+Coahuila,Sierra Mojada,05034,Sierra Mojada,6744.0,7934.64,-103.6101,27.4818
+Coahuila,Torreón,05035,Torreón,720848.0,1285.37,-103.2083,25.0513
+Coahuila,Viesca,05036,Viesca,20305.0,4410.78,-102.925,25.2219
+Coahuila,Villa Unión,05037,Villa Unión,6188.0,1857.33,-100.7803,28.0974
+Coahuila,Zaragoza,05038,Zaragoza,13135.0,7949.61,-101.395,28.812
+Colima,Armería,06001,Armería,27626.0,420.57,-103.9966,19.0086
+Colima,Colima,06002,Colima,157048.0,747.74,-103.6325,19.1162
+Colima,Comala,06003,Comala,21661.0,314.97,-103.7665,19.3965
+Colima,Coquimatlán,06004,Coquimatlán,20837.0,501.43,-103.9122,19.1873
+Colima,Cuauhtémoc,06005,Cuauhtémoc,31267.0,413.28,-103.5955,19.3268
+Colima,Ixtlahuacán,06006,Ixtlahuacán,5623.0,377.92,-103.6813,18.9676
+Colima,Manzanillo,06007,Manzanillo,191031.0,1390.18,-104.2685,19.1499
+Colima,Minatitlán,06008,Minatitlán,10231.0,416.15,-104.0311,19.3721
+Colima,Tecomán,06009,Tecomán,116305.0,930.43,-103.8099,18.8873
+Colima,Villa de Álvarez,06010,Villa de Álvarez,149762.0,288.32,-103.8484,19.3067
+Chiapas,Acacoyagua,07001,Acacoyagua,17994.0,248.92,-92.6817,15.4141
+Chiapas,Acala,07002,Acala,21187.0,305.6,-92.8147,16.5516
+Chiapas,Acapetahua,07003,Acapetahua,26899.0,562.23,-92.7741,15.2313
+Chiapas,Altamirano,07004,Altamirano,36160.0,958.34,-91.8626,16.6619
+Chiapas,Amatán,07005,Amatán,24512.0,316.97,-92.8573,17.3856
+Chiapas,Amatenango de La Frontera,07006,Amatenango de la Frontera,31735.0,254.46,-92.0972,15.5568
+Chiapas,Amatenango del Valle,07007,Amatenango del Valle,11283.0,152.61,-92.3954,16.5153
+Chiapas,Ángel Albino Corzo,07008,Ángel Albino Corzo,31947.0,582.92,-92.6806,15.7583
+Chiapas,Arriaga,07009,Arriaga,41135.0,810.53,-93.9374,16.2489
+Chiapas,Bejucal de Ocampo,07010,Bejucal de Ocampo,7365.0,79.0,-92.1613,15.4918
+Chiapas,Bella Vista,07011,Bella Vista,20157.0,214.47,-92.2424,15.6196
+Chiapas,Berriozábal,07012,Berriozábal,64632.0,353.15,-93.3191,16.8666
+Chiapas,Bochil,07013,Bochil,37263.0,366.42,-92.9588,17.0141
+Chiapas,El Bosque,07014,El Bosque,24273.0,159.69,-92.7413,17.0317
+Chiapas,Cacahoatán,07015,Cacahoatán,50112.0,174.78,-92.1641,15.0862
+Chiapas,Catazajá,07016,Catazajá,17619.0,631.77,-91.9976,17.7799
+Chiapas,Cintalapa,07017,Cintalapa de Figueroa,88106.0,2448.69,-93.8675,16.713
+Chiapas,Coapilla,07018,Coapilla,9900.0,155.53,-93.1261,17.1206
+Chiapas,Comitán de Domínguez,07019,Comitán de Domínguez,166178.0,981.2,-92.179,16.2969
+Chiapas,La Concordia,07020,La Concordia,49920.0,2580.76,-92.7712,15.9609
+Chiapas,Copainalá,07021,Copainalá,22192.0,347.57,-93.2529,17.0942
+Chiapas,Chalchihuitán,07022,Chalchihuitán,21915.0,185.91,-92.6118,17.0213
+Chiapas,Chamula,07023,Chamula,101967.0,345.77,-92.6802,16.8194
+Chiapas,Chanal,07024,Chanal,13678.0,408.07,-92.217,16.6115
+Chiapas,Chapultenango,07025,Chapultenango,7472.0,182.02,-93.1315,17.3268
+Chiapas,Chenalhó,07026,Chenalhó,47371.0,252.17,-92.5704,16.9502
+Chiapas,Chiapa de Corzo,07027,Chiapa de Corzo,112075.0,791.7,-92.976,16.6066
+Chiapas,Chiapilla,07028,Chiapilla,6156.0,51.58,-92.7259,16.554
+Chiapas,Chicoasén,07029,Chicoasén,5402.0,115.72,-93.1115,16.9953
+Chiapas,Chicomuselo,07030,Chicomuselo,36785.0,999.53,-92.3913,15.7991
+Chiapas,Chilón,07031,Chilón,137262.0,1680.05,-92.0351,17.1093
+Chiapas,Escuintla,07032,Escuintla,30896.0,418.37,-92.5582,15.3644
+Chiapas,Francisco León,07033,Francisco León,7245.0,210.79,-93.2762,17.2941
+Chiapas,Frontera Comalapa,07034,Frontera Comalapa,80897.0,767.14,-92.0878,15.7627
+Chiapas,Frontera Hidalgo,07035,Frontera Hidalgo,14556.0,94.38,-92.2132,14.75
+Chiapas,La Grandeza,07036,La Grandeza,7701.0,48.86,-92.2184,15.513
+Chiapas,Huehuetán,07037,Huehuetán,36333.0,304.26,-92.4238,15.0094
+Chiapas,Huixtán,07038,Huixtán,22975.0,311.83,-92.3996,16.6943
+Chiapas,Huitiupán,07039,Huitiupán,27893.0,340.23,-92.6949,17.2432
+Chiapas,Huixtla,07040,Huixtla,53242.0,397.57,-92.5469,15.097
+Chiapas,La Independencia,07041,La Independencia,46409.0,516.0,-91.7958,16.2047
+Chiapas,Ixhuatán,07042,Ixhuatán,11377.0,94.68,-92.9786,17.2985
+Chiapas,Ixtacomitán,07043,Ixtacomitán,10961.0,125.66,-93.099,17.4214
+Chiapas,Ixtapa,07044,Ixtapa,28999.0,280.02,-92.897,16.818
+Chiapas,Ixtapangajoya,07045,Ixtapangajoya,6284.0,107.6,-92.9756,17.4669
+Chiapas,Jiquipilas,07046,Jiquipilas,41063.0,1305.75,-93.6721,16.5227
+Chiapas,Jitotol,07047,Jitotol,24966.0,236.04,-92.8743,17.0895
+Chiapas,Juárez,07048,Juárez,21807.0,745.21,-93.1933,17.6994
+Chiapas,Larráinzar,07049,Larráinzar,31259.0,149.29,-92.7767,16.9244
+Chiapas,La Libertad,07050,La Libertad,5232.0,458.1,-91.7511,17.6066
+Chiapas,Mapastepec,07051,Mapastepec,46130.0,1224.64,-92.8917,15.4609
+Chiapas,Las Margaritas,07052,Las Margaritas,141027.0,3025.71,-91.7403,16.3856
+Chiapas,Mazapa de Madero,07053,Mazapa de Madero,7901.0,110.69,-92.1858,15.3728
+Chiapas,Mazatán,07054,Mazatán,28250.0,384.93,-92.4978,14.8806
+Chiapas,Metapa,07055,Metapa,5876.0,22.84,-92.2016,14.8217
+Chiapas,Mitontic,07056,Mitontic,13755.0,36.66,-92.5631,16.8748
+Chiapas,Motozintla,07057,Motozintla,76398.0,586.39,-92.3315,15.3138
+Chiapas,Nicolás Ruíz,07058,Nicolás Ruíz,4765.0,29.63,-92.6101,16.4382
+Chiapas,Ocosingo,07059,Ocosingo,234661.0,9612.55,-91.3375,16.7021
+Chiapas,Ocotepec,07060,Ocotepec,14088.0,61.34,-93.1739,17.2208
+Chiapas,Ocozocoautla de Espinosa,07061,Ocozocoautla de Espinosa,97397.0,2090.93,-93.4909,16.8263
+Chiapas,Ostuacán,07062,Ostuacán,18469.0,599.95,-93.3996,17.4324
+Chiapas,Osumacinta,07063,Osumacinta,3983.0,92.61,-93.0838,16.8952
+Chiapas,Oxchuc,07064,Oxchuc,54932.0,417.87,-92.2748,16.781
+Chiapas,Palenque,07065,Palenque,132265.0,2897.46,-91.8127,17.4441
+Chiapas,Pantelhó,07066,Pantelhó,26391.0,193.18,-92.4641,17.0601
+Chiapas,Pantepec,07067,Pantepec,12266.0,106.03,-93.0569,17.1892
+Chiapas,Pichucalco,07068,Pichucalco,31919.0,595.09,-93.1991,17.5306
+Chiapas,Pijijiapan,07069,Pijijiapan,51193.0,1763.49,-93.1925,15.6695
+Chiapas,El Porvenir,07070,El Porvenir,12263.0,82.95,-92.2639,15.4325
+Chiapas,Villa Comaltitlán,07071,Villa Comaltitlán,30297.0,447.05,-92.6196,15.1654
+Chiapas,Pueblo Nuevo Solistahuacán,07072,Pueblo Nuevo Solistahuacán,29636.0,178.26,-92.8617,17.218
+Chiapas,Rayón,07073,Rayón,10866.0,65.16,-92.9983,17.1914
+Chiapas,Reforma,07074,Reforma,44829.0,436.3,-93.2294,17.8642
+Chiapas,Las Rosas,07075,Las Rosas,28829.0,235.61,-92.3647,16.3653
+Chiapas,Sabanilla,07076,Sabanilla,29889.0,250.78,-92.6108,17.3198
+Chiapas,Salto de Agua,07077,Salto de Agua,64251.0,1237.39,-92.1865,17.4368
+Chiapas,San Cristóbal de las Casas,07078,San Cristóbal de las Casas,215874.0,395.51,-92.6004,16.6832
+Chiapas,San Fernando,07079,San Fernando,41793.0,360.74,-93.2097,16.9131
+Chiapas,Siltepec,07080,Siltepec,25937.0,385.9,-92.3572,15.5324
+Chiapas,Simojovel,07081,Simojovel,52935.0,314.99,-92.625,17.1389
+Chiapas,Sitalá,07082,Sitalá,15518.0,105.75,-92.3483,17.0373
+Chiapas,Socoltenango,07083,Socoltenango,19092.0,634.93,-92.3759,16.1064
+Chiapas,Solosuchiapa,07084,Solosuchiapa,8561.0,156.84,-93.0048,17.387
+Chiapas,Soyaló,07085,Soyaló,10890.0,96.41,-92.9887,16.926
+Chiapas,Suchiapa,07086,Suchiapa,25627.0,284.85,-93.1363,16.5855
+Chiapas,Suchiate,07087,Suchiate,41672.0,237.09,-92.2272,14.6394
+Chiapas,Sunuapa,07088,Sunuapa,2308.0,78.59,-93.2516,17.4889
+Chiapas,Tapachula,07089,Tapachula,353706.0,984.79,-92.3049,14.9337
+Chiapas,Tapalapa,07090,Tapalapa,4547.0,66.32,-93.1123,17.2201
+Chiapas,Tapilula,07091,Tapilula,13592.0,37.55,-93.0034,17.254
+Chiapas,Tecpatán,07092,Tecpatán,21426.0,523.39,-93.3955,17.173
+Chiapas,Tenejapa,07093,Tenejapa,48162.0,193.11,-92.472,16.8332
+Chiapas,Teopisca,07094,Teopisca,49499.0,284.47,-92.5088,16.5611
+Chiapas,Tila,07096,Tila,83505.0,803.9,-92.4858,17.3792
+Chiapas,Tonalá,07097,Tonalá,91913.0,1860.21,-93.6906,15.9969
+Chiapas,Totolapa,07098,Totolapa,7211.0,169.1,-92.66,16.5152
+Chiapas,La Trinitaria,07099,La Trinitaria,83111.0,1608.47,-91.8994,16.0244
+Chiapas,Tumbalá,07100,Tumbalá,38025.0,403.52,-92.2696,17.3008
+Chiapas,Tuxtla Gutiérrez,07101,Tuxtla Gutiérrez,604147.0,336.01,-93.1373,16.7394
+Chiapas,Tuxtla Chico,07102,Tuxtla Chico,41024.0,166.44,-92.1987,14.8941
+Chiapas,Tuzantán,07103,Tuzantán,30302.0,174.87,-92.4116,15.1404
+Chiapas,Tzimol,07104,Tzimol,16560.0,359.43,-92.2464,16.1241
+Chiapas,Unión Juárez,07105,Unión Juárez,16008.0,62.26,-92.1025,15.06
+Chiapas,Venustiano Carranza,07106,Venustiano Carranza,67292.0,1364.65,-92.6079,16.3173
+Chiapas,Villa Corzo,07107,Villa Corzo,65643.0,2395.28,-93.2303,16.0773
+Chiapas,Villaflores,07108,Villaflores,109536.0,1905.91,-93.3755,16.3462
+Chiapas,Yajalón,07109,Yajalón,40285.0,209.96,-92.3258,17.1856
+Chiapas,San Lucas,07110,San Lucas,7526.0,94.35,-92.7238,16.6225
+Chiapas,Zinacantán,07111,Zinacantán,45373.0,195.26,-92.782,16.7219
+Chiapas,San Juan Cancuc,07112,San Juan Cancuc,37948.0,173.62,-92.3917,16.9302
+Chiapas,Aldama,07113,Aldama,8480.0,26.9,-92.6902,16.9218
+Chiapas,Benemérito de Las Américas,07114,Benemérito de las Américas,23603.0,1096.7,-90.5625,16.2818
+Chiapas,Maravilla Tenejapa,07115,Maravilla Tenejapa,14714.0,544.72,-91.2486,16.1992
+Chiapas,Marqués de Comillas,07116,Marqués de Comillas,12892.0,912.41,-90.7434,16.2464
+Chiapas,Montecristo de Guerrero,07117,Montecristo de Guerrero,8412.0,198.59,-92.6644,15.6717
+Chiapas,San Andrés Duraznal,07118,San Andrés Duraznal,6047.0,38.46,-92.8031,17.154
+Chiapas,Santiago El Pinar,07119,Santiago el Pinar,4959.0,16.59,-92.7215,16.9494
+Chiapas,Capitán Luis Ángel Vidal,07120,Capitán Luis Ángel Vidal,4315.0,226.21,-92.6147,15.5492
+Chiapas,Rincón Chamula San Pedro,07121,Rincón Chamula San Pedro,8718.0,78.26,-92.9332,17.2177
+Chiapas,El Parral,07122,El Parral,15587.0,371.19,-92.9865,16.3374
+Chiapas,Emiliano Zapata,07123,Emiliano Zapata,10783.0,218.95,-92.8827,16.4989
+Chiapas,Mezcalapa,07124,Mezcalapa,23847.0,749.24,-93.6324,17.2148
+Chihuahua,Ahumada,08001,Ahumada,14635.0,16927.63,-106.3807,30.4492
+Chihuahua,Aldama,08002,Aldama,26047.0,9228.47,-105.5886,29.0733
+Chihuahua,Allende,08003,Allende,8487.0,2136.77,-105.3055,27.0949
+Chihuahua,Aquiles Serdán,08004,Aquiles Serdán,24344.0,496.1,-105.8235,28.5822
+Chihuahua,Ascensión,08005,Ascensión,26093.0,12870.96,-107.5199,31.332
+Chihuahua,Bachíniva,08006,Bachíniva,5807.0,953.46,-107.2916,28.858
+Chihuahua,Balleza,08007,Balleza,16440.0,5380.05,-106.5429,26.7531
+Chihuahua,Batopilas,08008,Batopilas de Manuel Gómez Morín,11270.0,2140.82,-107.6933,26.9455
+Chihuahua,Bocoyna,08009,Bocoyna,23351.0,2710.23,-107.5801,27.8078
+Chihuahua,Buenaventura,08010,Buenaventura,25146.0,7920.8,-107.1214,30.0581
+Chihuahua,Camargo,08011,Camargo,49499.0,13767.93,-104.4237,28.0337
+Chihuahua,Carichí,08012,Carichí,8113.0,2594.73,-107.0633,27.8101
+Chihuahua,Casas Grandes,08013,Casas Grandes,11815.0,3759.19,-108.2023,30.1939
+Chihuahua,Coronado,08014,Coronado,2034.0,1893.46,-105.07,26.6339
+Chihuahua,Coyame del Sotol,08015,Coyame del Sotol,1230.0,11664.62,-105.2078,29.757
+Chihuahua,La Cruz,08016,La Cruz,3704.0,1054.65,-105.0449,27.8977
+Chihuahua,Cuauhtémoc,08017,Cuauhtémoc,180638.0,3613.22,-106.9487,28.7235
+Chihuahua,Cusihuiriachi,08018,Cusihuiriachi,5099.0,1610.57,-106.8969,28.2116
+Chihuahua,Chihuahua,08019,Chihuahua,937674.0,8393.12,-106.2325,29.0006
+Chihuahua,Chínipas,08020,Chínipas,6222.0,1993.15,-108.5164,27.456
+Chihuahua,Delicias,08021,Delicias,150506.0,533.93,-105.4919,28.1195
+Chihuahua,Dr. Belisario Domínguez,08022,Dr. Belisario Domínguez,2456.0,1034.66,-106.4611,28.0
+Chihuahua,Galeana,08023,Galeana,6656.0,1731.53,-107.6446,30.1607
+Chihuahua,Santa Isabel,08024,Santa Isabel,3791.0,670.51,-106.3496,28.3212
+Chihuahua,Gómez Farías,08025,Gómez Farías,7023.0,854.42,-107.7373,29.3366
+Chihuahua,Gran Morelos,08026,Gran Morelos,2448.0,486.14,-106.5694,28.2988
+Chihuahua,Guachochi,08027,Guachochi,50180.0,6984.12,-107.2478,27.1504
+Chihuahua,Guadalupe,08028,Guadalupe,4237.0,6001.0,-105.6405,30.8273
+Chihuahua,Guadalupe y Calvo,08029,Guadalupe y Calvo,50514.0,9637.09,-107.0339,26.168
+Chihuahua,Guazapares,08030,Guazapares,8196.0,1825.87,-108.2741,27.391
+Chihuahua,Guerrero,08031,Guerrero,35473.0,5738.0,-107.5581,28.3851
+Chihuahua,Hidalgo del Parral,08032,Hidalgo del Parral,116662.0,1926.86,-105.697,27.129
+Chihuahua,Huejotitán,08033,Huejotitán,824.0,854.34,-106.0679,27.0693
+Chihuahua,Ignacio Zaragoza,08034,Ignacio Zaragoza,5196.0,2864.2,-107.7235,29.7221
+Chihuahua,Janos,08035,Janos,11005.0,7420.48,-108.4502,30.8494
+Chihuahua,Jiménez,08036,Jiménez,40859.0,10789.63,-104.3907,27.0821
+Chihuahua,Juárez,08037,Juárez,1512450.0,3550.44,-106.5641,31.4497
+Chihuahua,Julimes,08038,Julimes,4980.0,4125.54,-105.0545,28.541
+Chihuahua,López,08039,López,4122.0,1350.26,-105.011,26.9262
+Chihuahua,Madera,08040,Madera,25144.0,8748.49,-108.3293,29.3269
+Chihuahua,Maguarichi,08041,Maguarichi,1302.0,1008.0,-107.9733,27.8363
+Chihuahua,Manuel Benavides,08042,Manuel Benavides,1178.0,5032.23,-103.8246,28.9289
+Chihuahua,Matachí,08043,Matachí,2742.0,728.07,-107.7206,28.8241
+Chihuahua,Matamoros,08044,Matamoros,4314.0,1184.2,-105.5229,26.7251
+Chihuahua,Meoqui,08045,Meoqui,44853.0,429.79,-105.5015,28.3506
+Chihuahua,Morelos,08046,Morelos,7266.0,2186.94,-107.7281,26.5715
+Chihuahua,Moris,08047,Moris,4447.0,1809.79,-108.7373,28.1527
+Chihuahua,Namiquipa,08048,Namiquipa,22712.0,4866.15,-107.1404,29.2953
+Chihuahua,Nonoava,08049,Nonoava,2757.0,2004.17,-106.6843,27.4246
+Chihuahua,Nuevo Casas Grandes,08050,Nuevo Casas Grandes,65753.0,2604.84,-107.7291,30.5328
+Chihuahua,Ocampo,08051,Ocampo,8127.0,1798.39,-108.2048,28.1536
+Chihuahua,Ojinaga,08052,Ojinaga,24534.0,6804.48,-104.5253,29.3642
+Chihuahua,Praxedis G. Guerrero,08053,Praxedis G. Guerrero,5111.0,371.1,-105.9259,31.2382
+Chihuahua,Riva Palacio,08054,Riva Palacio,7695.0,2266.24,-106.617,28.8063
+Chihuahua,Rosales,08055,Rosales,16776.0,1929.72,-105.7478,28.205
+Chihuahua,Rosario,08056,Valle del Rosario,2079.0,1174.11,-106.3147,27.2689
+Chihuahua,San Francisco de Borja,08057,San Francisco de Borja,2197.0,1321.61,-106.7352,27.8925
+Chihuahua,San Francisco de Conchos,08058,San Francisco de Conchos,2696.0,879.98,-105.3623,27.5821
+Chihuahua,San Francisco del Oro,08059,San Francisco del Oro,5004.0,481.82,-105.946,26.8852
+Chihuahua,Santa Bárbara,08060,Santa Bárbara,11582.0,345.09,-105.7827,26.8038
+Chihuahua,Satevó,08061,Satevó,3414.0,3562.16,-106.1931,27.7786
+Chihuahua,Saucillo,08062,Saucillo,29862.0,3044.35,-105.343,28.0011
+Chihuahua,Temósachic,08063,Temósachic,5320.0,4280.77,-108.0848,28.7148
+Chihuahua,El Tule,08064,El Tule,1448.0,470.51,-106.2974,27.0451
+Chihuahua,Urique,08065,Urique,17043.0,3307.27,-107.9764,27.2263
+Chihuahua,Uruachi,08066,Uruachi,6512.0,2663.09,-108.5066,27.8616
+Chihuahua,Valle de Zaragoza,08067,Valle de Zaragoza,4775.0,2959.11,-105.8083,27.4871
+Ciudad de México,Azcapotzalco,09002,Azcapotzalco,432205.0,33.62,-99.1821,19.4853
+Ciudad de México,Coyoacán,09003,Coyoacán,614447.0,54.09,-99.1504,19.3267
+Ciudad de México,Cuajimalpa de Morelos,09004,Cuajimalpa de Morelos,217686.0,71.37,-99.3109,19.3243
+Ciudad de México,Gustavo A. Madero,09005,Gustavo A. Madero,1173351.0,88.17,-99.1159,19.5041
+Ciudad de México,Iztacalco,09006,Iztacalco,404695.0,23.16,-99.0943,19.3969
+Ciudad de México,Iztapalapa,09007,Iztapalapa,1835486.0,113.51,-99.0568,19.3492
+Ciudad de México,La Magdalena Contreras,09008,La Magdalena Contreras,247622.0,63.61,-99.2684,19.269
+Ciudad de México,Milpa Alta,09009,Milpa Alta,152685.0,289.96,-99.0493,19.1418
+Ciudad de México,Álvaro Obregón,09010,Álvaro Obregón,759137.0,96.18,-99.2468,19.3362
+Ciudad de México,Tláhuac,09011,Tláhuac,392313.0,86.11,-99.0028,19.277
+Ciudad de México,Tlalpan,09012,Tlalpan,699928.0,315.46,-99.2062,19.1983
+Ciudad de México,Xochimilco,09013,Xochimilco,442178.0,114.46,-99.0904,19.2451
+Ciudad de México,Benito Juárez,09014,Benito Juárez,434153.0,26.78,-99.1611,19.3806
+Ciudad de México,Cuauhtémoc,09015,Cuauhtémoc,545884.0,32.62,-99.1491,19.4314
+Ciudad de México,Miguel Hidalgo,09016,Miguel Hidalgo,414470.0,46.56,-99.2046,19.4281
+Ciudad de México,Venustiano Carranza,09017,Venustiano Carranza,443704.0,33.97,-99.0931,19.4305
+Durango,Canatlán,10001,Canatlán,31454.0,3499.57,-104.9359,24.5111
+Durango,Canelas,10002,Canelas,4321.0,894.41,-106.4511,25.0727
+Durango,Coneto de Comonfort,10003,Coneto de Comonfort,4084.0,1076.71,-104.7837,25.034
+Durango,Cuencamé,10004,Cuencamé,34955.0,5360.83,-103.7003,24.6948
+Durango,Durango,10005,Durango,688697.0,9306.48,-104.8437,23.9705
+Durango,General Simón Bolívar,10006,General Simón Bolívar,10038.0,2193.98,-103.2121,24.7615
+Durango,Gómez Palacio,10007,Gómez Palacio,372750.0,844.06,-103.4906,25.728
+Durango,Guadalupe Victoria,10008,Guadalupe Victoria,36695.0,1320.0,-104.0733,24.4127
+Durango,Guanaceví,10009,Guanaceví,9869.0,5496.04,-106.0672,25.9963
+Durango,Hidalgo,10010,Hidalgo,3843.0,4698.47,-104.8171,26.0903
+Durango,Indé,10011,Indé,4748.0,2510.02,-104.9955,25.7262
+Durango,Lerdo,10012,Lerdo,163313.0,2152.01,-103.6858,25.4776
+Durango,Mapimí,10013,Mapimí,26932.0,7744.65,-104.1313,26.146
+Durango,Mezquital,10014,Mezquital,48583.0,8393.84,-104.5507,23.0021
+Durango,Nazas,10015,Nazas,12894.0,2392.36,-104.0777,25.2471
+Durango,Nombre de Dios,10016,Nombre de Dios,19060.0,1188.6,-104.2111,23.8139
+Durango,Ocampo,10017,Ocampo,8003.0,3650.61,-105.6767,26.4819
+Durango,El Oro,10018,El Oro,10384.0,3537.07,-105.2159,25.549
+Durango,Otáez,10019,Otáez,4924.0,1713.56,-105.9364,24.7014
+Durango,Pánuco de Coronado,10020,Pánuco de Coronado,12656.0,1028.42,-104.354,24.4949
+Durango,Peñón Blanco,10021,Peñón Blanco,11118.0,1687.19,-104.0823,24.786
+Durango,Poanas,10022,Poanas,25623.0,1130.02,-104.0219,24.0036
+Durango,Pueblo Nuevo,10023,Pueblo Nuevo,51269.0,6984.53,-105.3156,23.4127
+Durango,Rodeo,10024,Rodeo,12818.0,1435.88,-104.5616,25.1953
+Durango,San Bernardo,10025,San Bernardo,2837.0,2311.51,-105.6724,26.1841
+Durango,San Dimas,10026,San Dimas,17333.0,5471.71,-105.7425,24.2304
+Durango,San Juan de Guadalupe,10027,San Juan de Guadalupe,5251.0,2414.83,-102.718,24.6475
+Durango,San Juan del Río,10028,San Juan del Río,12013.0,1402.41,-104.4704,24.8074
+Durango,San Luis del Cordero,10029,San Luis del Cordero,2103.0,605.99,-104.3065,25.3761
+Durango,San Pedro del Gallo,10030,San Pedro del Gallo,1633.0,1800.5,-104.3982,25.6219
+Durango,Santa Clara,10031,Santa Clara,6727.0,987.42,-103.4138,24.4978
+Durango,Santiago Papasquiaro,10032,Santiago Papasquiaro,49207.0,6416.27,-105.6904,24.9842
+Durango,Súchil,10033,Súchil,6917.0,1471.77,-104.1496,23.4369
+Durango,Tamazula,10034,Tamazula,26300.0,5812.89,-106.712,24.9468
+Durango,Tepehuanes,10035,Tepehuanes,11378.0,6081.35,-106.0616,25.4502
+Durango,Tlahualilo,10036,Tlahualilo,21143.0,4750.29,-103.6255,26.345
+Durango,Topia,10037,Topia,9320.0,1630.97,-106.5897,25.2568
+Durango,Vicente Guerrero,10038,Vicente Guerrero,23476.0,370.56,-103.9511,23.7333
+Durango,Nuevo Ideal,10039,Nuevo Ideal,27981.0,1855.58,-105.038,24.8467
+Guanajuato,Abasolo,11001,Abasolo,92040.0,617.05,-101.536,20.5332
+Guanajuato,Acámbaro,11002,Acámbaro,108697.0,880.31,-100.752,20.0525
+Guanajuato,San Miguel de Allende,11003,San Miguel de Allende,174615.0,1558.14,-100.7377,20.9253
+Guanajuato,Apaseo El Alto,11004,Apaseo el Alto,63392.0,374.93,-100.5735,20.4218
+Guanajuato,Apaseo El Grande,11005,Apaseo el Grande,117883.0,421.6,-100.6217,20.5755
+Guanajuato,Atarjea,11006,Atarjea,5296.0,314.93,-99.8044,21.2652
+Guanajuato,Celaya,11007,Celaya,521169.0,554.63,-100.7879,20.5376
+Guanajuato,Manuel Doblado,11008,Manuel Doblado,41240.0,822.14,-101.8798,20.7129
+Guanajuato,Comonfort,11009,Comonfort,82216.0,490.03,-100.7911,20.7413
+Guanajuato,Coroneo,11010,Coroneo,11083.0,124.16,-100.3836,20.217
+Guanajuato,Cortazar,11011,Cortazar,97928.0,335.0,-100.9383,20.4288
+Guanajuato,Cuerámaro,11012,Cuerámaro,30857.0,261.05,-101.668,20.6152
+Guanajuato,Doctor Mora,11013,Doctor Mora,27390.0,231.44,-100.3596,21.1416
+Guanajuato,Guanajuato,11015,Guanajuato,194500.0,1016.93,-101.2373,21.0185
+Guanajuato,Huanímaro,11016,Huanímaro,21128.0,127.89,-101.499,20.3674
+Guanajuato,Irapuato,11017,Irapuato,592953.0,853.45,-101.3683,20.6998
+Guanajuato,Jaral del Progreso,11018,Jaral del Progreso,38782.0,175.89,-101.0521,20.3588
+Guanajuato,Jerécuaro,11019,Jerécuaro,49517.0,885.62,-100.5079,20.1971
+Guanajuato,León,11020,León,1721215.0,1224.92,-101.6224,21.1247
+Guanajuato,Moroleón,11021,Moroleón,47261.0,160.21,-101.2447,20.0843
+Guanajuato,Ocampo,11022,Ocampo,26383.0,1029.01,-101.473,21.5796
+Guanajuato,Pénjamo,11023,Pénjamo,154960.0,1565.52,-101.8158,20.4016
+Guanajuato,Pueblo Nuevo,11024,Pueblo Nuevo,12403.0,60.05,-101.3613,20.5499
+Guanajuato,Purísima del Rincón,11025,Purísima del Rincón,83842.0,291.49,-101.9286,20.9275
+Guanajuato,Romita,11026,Romita,65766.0,441.94,-101.5951,20.8258
+Guanajuato,Salamanca,11027,Salamanca,273417.0,757.73,-101.1651,20.6251
+Guanajuato,Salvatierra,11028,Salvatierra,94126.0,594.58,-100.9151,20.2076
+Guanajuato,San Diego de La Unión,11029,San Diego de la Unión,41054.0,1015.82,-100.8464,21.4422
+Guanajuato,San Felipe,11030,San Felipe,119793.0,3014.94,-101.2337,21.5032
+Guanajuato,San Francisco del Rincón,11031,San Francisco del Rincón,130871.0,426.56,-101.7885,20.9191
+Guanajuato,San José Iturbide,11032,San José de Iturbide,89558.0,549.66,-100.3886,21.0023
+Guanajuato,San Luis de La Paz,11033,San Luis de la Paz,128536.0,2036.8,-100.4762,21.3994
+Guanajuato,Santa Catarina,11034,Santa Catarina,5723.0,195.19,-100.0719,21.1507
+Guanajuato,Santa Cruz de Juventino Rosas,11035,Santa Cruz de Juventino Rosas,82340.0,430.29,-100.9941,20.6741
+Guanajuato,Santiago Maravatío,11036,Santiago Maravatío,6714.0,83.86,-100.9904,20.1582
+Guanajuato,Silao,11037,Silao de la Victoria,203556.0,540.02,-101.4378,20.9631
+Guanajuato,Tarandacuao,11038,Tarandacuao,11304.0,121.14,-100.5289,20.0045
+Guanajuato,Tarimoro,11039,Tarimoro,35905.0,335.19,-100.7415,20.2967
+Guanajuato,Tierra Blanca,11040,Tierra Blanca,20007.0,410.5,-100.156,21.0323
+Guanajuato,Uriangato,11041,Uriangato,61494.0,116.67,-101.1526,20.1197
+Guanajuato,Valle de Santiago,11042,Valle de Santiago,150054.0,821.98,-101.2706,20.3783
+Guanajuato,Victoria,11043,Victoria,21253.0,1050.2,-100.2146,21.366
+Guanajuato,Villagrán,11044,Villagrán,65791.0,130.02,-100.9923,20.5416
+Guanajuato,Xichú,11045,Xichú,11143.0,913.76,-99.9785,21.3568
+Guanajuato,Yuriria,11046,Yuriria,68741.0,668.25,-101.2255,20.1832
+Guerrero,Acapulco de Juárez,12001,Acapulco de Juárez,779566.0,1735.56,-99.7143,16.957
+Guerrero,Ahuacuotzingo,12002,Ahuacuotzingo,25205.0,874.14,-98.9514,17.7523
+Guerrero,Ajuchitlán del Progreso,12003,Ajuchitlán del Progreso,37655.0,2000.89,-100.6077,17.919
+Guerrero,Alcozauca de Guerrero,12004,Alcozauca de Guerrero,21225.0,471.45,-98.3661,17.3759
+Guerrero,Alpoyeca,12005,Alpoyeca,7813.0,94.18,-98.5106,17.6422
+Guerrero,Apaxtla,12006,Apaxtla de Castrejón,11112.0,628.89,-99.9809,18.0912
+Guerrero,Arcelia,12007,Arcelia,33267.0,756.47,-100.1988,18.2526
+Guerrero,Atenango del Río,12008,Atenango del Río,9147.0,559.77,-99.07,18.1444
+Guerrero,Atlamajalcingo del Monte,12009,Atlamajalcingo del Monte,5811.0,147.0,-98.5827,17.2702
+Guerrero,Atlixtac,12010,Atlixtac,28491.0,575.34,-98.903,17.5143
+Guerrero,Atoyac de Álvarez,12011,Atoyac de Álvarez,60680.0,1454.17,-100.3421,17.3328
+Guerrero,Ayutla de Los Libres,12012,Ayutla de los Libres,69123.0,692.03,-99.1167,16.9831
+Guerrero,Azoyú,12013,Azoyú,15099.0,393.61,-98.5715,16.6832
+Guerrero,Benito Juárez,12014,Benito Juárez,15442.0,231.41,-100.4272,17.0964
+Guerrero,Buenavista de Cuéllar,12015,Buenavista de Cuéllar,12982.0,304.93,-99.4207,18.4616
+Guerrero,Coahuayutla de José María Izazaga,12016,Coahuayutla de José María Izazaga,12408.0,2653.51,-101.6494,18.283
+Guerrero,Cocula,12017,Cocula,15579.0,447.09,-99.7137,18.1323
+Guerrero,Copala,12018,Copala,14463.0,297.63,-98.9306,16.608
+Guerrero,Copalillo,12019,Copalillo,15598.0,734.84,-99.052,17.9821
+Guerrero,Copanatoyac,12020,Copanatoyac,21648.0,307.63,-98.7019,17.4326
+Guerrero,Coyuca de Benítez,12021,Coyuca de Benítez,73056.0,1816.96,-100.059,17.1425
+Guerrero,Coyuca de Catalán,12022,Coyuca de Catalán,38554.0,3368.22,-100.9299,18.0818
+Guerrero,Cuajinicuilapa,12023,Cuajinicuilapa,26627.0,466.19,-98.5105,16.4744
+Guerrero,Cualác,12024,Cualác,7874.0,239.99,-98.6713,17.7383
+Guerrero,Cuautepec,12025,Cuautepec,17024.0,315.04,-98.9637,16.7185
+Guerrero,Cuetzala del Progreso,12026,Cuetzala del Progreso,8272.0,374.21,-99.8147,18.1248
+Guerrero,Cutzamala de Pinzón,12027,Cutzamala de Pinzón,20537.0,1339.79,-100.6179,18.6598
+Guerrero,Chilapa de Álvarez,12028,Chilapa de Álvarez,123722.0,752.17,-99.1124,17.5237
+Guerrero,Chilpancingo de los Bravo,12029,Chilpancingo de los Bravo,283354.0,2187.81,-99.6974,17.3908
+Guerrero,Florencio Villarreal,12030,Florencio Villarreal,22250.0,285.34,-99.1342,16.6929
+Guerrero,General Canuto A. Neri,12031,General Canuto A. Neri,6278.0,260.87,-100.1042,18.4411
+Guerrero,General Heliodoro Castillo,12032,General Heliodoro Castillo,37254.0,1732.34,-100.0269,17.7338
+Guerrero,Huamuxtitlán,12033,Huamuxtitlán,17488.0,275.81,-98.5471,17.8122
+Guerrero,Huitzuco de los Figueroa,12034,Huitzuco de los Figueroa,36593.0,1331.81,-99.2534,18.2298
+Guerrero,Iguala de la Independencia,12035,Iguala de la Independencia,154173.0,572.24,-99.5821,18.2268
+Guerrero,Igualapa,12036,Igualapa,11739.0,195.81,-98.4933,16.8017
+Guerrero,Ixcateopan de Cuauhtémoc,12037,Ixcateopan de Cuauhtémoc,6138.0,212.77,-99.7656,18.4634
+Guerrero,Zihuatanejo de Azueta,12038,Zihuatanejo de Azueta,126001.0,1473.46,-101.4342,17.82
+Guerrero,Juan R. Escudero,12039,Juan R. Escudero,26093.0,410.16,-99.4729,17.1421
+Guerrero,Leonardo Bravo,12040,Leonardo Bravo,26357.0,723.05,-99.7958,17.6319
+Guerrero,Malinaltepec,12041,Malinaltepec,29625.0,385.39,-98.6955,17.1812
+Guerrero,Mártir de Cuilapan,12042,Mártir de Cuilapan,18613.0,617.32,-99.3576,17.8325
+Guerrero,Metlatónoc,12043,Metlatónoc,18859.0,585.45,-98.4428,17.1381
+Guerrero,Mochitlán,12044,Mochitlán,12402.0,514.27,-99.3706,17.3368
+Guerrero,Olinalá,12045,Olinalá,28446.0,709.19,-98.7839,17.8966
+Guerrero,Ometepec,12046,Ometepec,68207.0,604.7,-98.3528,16.6616
+Guerrero,Pedro Ascencio Alquisiras,12047,Pedro Ascencio Alquisiras,7076.0,295.15,-99.8692,18.5447
+Guerrero,Petatlán,12048,Petatlán,44583.0,1978.72,-101.1603,17.62
+Guerrero,Pilcaya,12049,Pilcaya,12753.0,162.79,-99.6078,18.7042
+Guerrero,Pungarabato,12050,Pungarabato,38482.0,126.72,-100.6115,18.3456
+Guerrero,Quechultenango,12051,Quechultenango,36143.0,848.29,-99.1852,17.3128
+Guerrero,San Luis Acatlán,12052,San Luis Acatlán,46270.0,1103.75,-98.7505,16.8773
+Guerrero,San Marcos,12053,San Marcos,50124.0,1012.92,-99.4337,16.821
+Guerrero,San Miguel Totolapan,12054,San Miguel Totolapan,24139.0,2378.58,-100.3182,17.8398
+Guerrero,Taxco de Alarcón,12055,Taxco de Alarcón,105586.0,652.73,-99.5974,18.52
+Guerrero,Tecoanapa,12056,Tecoanapa,46063.0,699.87,-99.2949,16.9805
+Guerrero,Técpan de Galeana,12057,Técpan de Galeana,65237.0,2854.97,-100.7444,17.4059
+Guerrero,Teloloapan,12058,Teloloapan,53817.0,1012.6,-99.9141,18.3583
+Guerrero,Tepecoacuilco de Trujano,12059,Tepecoacuilco de Trujano,30806.0,855.63,-99.4694,18.101
+Guerrero,Tetipac,12060,Tetipac,13552.0,218.48,-99.6718,18.6488
+Guerrero,Tixtla de Guerrero,12061,Tixtla de Guerrero,43171.0,389.9,-99.3675,17.5994
+Guerrero,Tlacoachistlahuaca,12062,Tlacoachistlahuaca,22781.0,805.43,-98.2771,16.9391
+Guerrero,Tlacoapa,12063,Tlacoapa,10092.0,280.9,-98.7862,17.23
+Guerrero,Tlalchapa,12064,Tlalchapa,11681.0,473.52,-100.435,18.428
+Guerrero,Tlalixtaquilla de Maldonado,12065,Tlalixtaquilla de Maldonado,7602.0,117.83,-98.4092,17.5717
+Guerrero,Tlapa de Comonfort,12066,Tlapa de Comonfort,96125.0,611.02,-98.6155,17.5622
+Guerrero,Tlapehuala,12067,Tlapehuala,22209.0,285.6,-100.4533,18.2803
+Guerrero,La Unión de Isidoro Montes de Oca,12068,La Unión de Isidoro Montes de Oca,26349.0,1766.57,-101.855,18.0166
+Guerrero,Xalpatláhuac,12069,Xalpatláhuac,11966.0,227.38,-98.5415,17.4298
+Guerrero,Xochihuehuetlán,12070,Xochihuehuetlán,7862.0,262.46,-98.5093,17.9045
+Guerrero,Xochistlahuaca,12071,Xochistlahuaca,29891.0,454.74,-98.1573,16.8694
+Guerrero,Zapotitlán Tablas,12072,Zapotitlán Tablas,12004.0,229.11,-98.8295,17.3245
+Guerrero,Zirándaro,12073,Zirándaro,18031.0,2151.64,-101.2182,18.3449
+Guerrero,Zitlala,12074,Zitlala,21977.0,305.66,-99.1851,17.7496
+Guerrero,Eduardo Neri,12075,Eduardo Neri,53126.0,1253.32,-99.6098,17.8015
+Guerrero,Acatepec,12076,Acatepec,40197.0,632.85,-98.976,17.1748
+Guerrero,Marquelia,12077,Marquelia,14280.0,217.71,-98.7448,16.6404
+Guerrero,Cochoapa El Grande,12078,Cochoapa el Grande,21241.0,640.31,-98.4214,17.0978
+Guerrero,José Joaquín de Herrera,12079,José Joaquín de Herrera,18381.0,132.41,-98.9959,17.4426
+Guerrero,Juchitán,12080,Juchitán,7559.0,254.59,-98.6776,16.594
+Guerrero,Iliatenco,12081,Iliatenco,11679.0,236.99,-98.6374,17.0482
+Hidalgo,Acatlán,13001,Acatlán,22268.0,242.3,-98.4403,20.2064
+Hidalgo,Acaxochitlán,13002,Acaxochitlán,46065.0,239.56,-98.1984,20.1598
+Hidalgo,Actopan,13003,Actopan,61002.0,272.58,-98.8897,20.3145
+Hidalgo,Agua Blanca de Iturbide,13004,Agua Blanca de Iturbide,10313.0,120.36,-98.3694,20.3616
+Hidalgo,Ajacuba,13005,Ajacuba,18872.0,239.68,-99.078,20.1198
+Hidalgo,Alfajayucan,13006,Alfajayucan,19162.0,434.76,-99.4054,20.4071
+Hidalgo,Almoloya,13007,Almoloya,12546.0,273.12,-98.3271,19.7416
+Hidalgo,Apan,13008,Apan,46681.0,323.18,-98.447,19.7229
+Hidalgo,El Arenal,13009,El Arenal,19836.0,137.99,-98.8826,20.2171
+Hidalgo,Atitalaquia,13010,Atitalaquia,31525.0,62.63,-99.2214,20.0547
+Hidalgo,Atlapexco,13011,Atlapexco,19812.0,143.04,-98.3636,21.0273
+Hidalgo,Atotonilco El Grande,13012,Atotonilco el Grande,30135.0,459.82,-98.6765,20.3548
+Hidalgo,Atotonilco de Tula,13013,Atotonilco de Tula,62470.0,122.68,-99.2314,19.9734
+Hidalgo,Calnali,13014,Calnali,16150.0,211.6,-98.5485,20.9061
+Hidalgo,Cardonal,13015,Cardonal,19431.0,595.31,-99.0602,20.5992
+Hidalgo,Cuautepec de Hinojosa,13016,Cuautepec de Hinojosa,60421.0,392.54,-98.2817,19.9843
+Hidalgo,Chapantongo,13017,Chapantongo,12967.0,279.13,-99.4716,20.2637
+Hidalgo,Chapulhuacán,13018,Chapulhuacán,22903.0,232.27,-98.9497,21.1284
+Hidalgo,Chilcuautla,13019,Chilcuautla,18909.0,223.46,-99.2551,20.3243
+Hidalgo,Eloxochitlán,13020,Eloxochitlán,2593.0,240.21,-98.8803,20.7414
+Hidalgo,Emiliano Zapata,13021,Emiliano Zapata,15175.0,123.38,-98.6003,19.6593
+Hidalgo,Epazoyucan,13022,Epazoyucan,16285.0,142.75,-98.6439,20.0321
+Hidalgo,Francisco I. Madero,13023,Francisco I. Madero,36248.0,98.32,-99.0803,20.2353
+Hidalgo,Huasca de Ocampo,13024,Huasca de Ocampo,17607.0,303.72,-98.5431,20.2259
+Hidalgo,Huautla,13025,Huautla,20673.0,293.12,-98.2471,21.0383
+Hidalgo,Huazalingo,13026,Huazalingo,12766.0,107.75,-98.4891,20.9975
+Hidalgo,Huehuetla,13027,Huehuetla,22846.0,214.53,-98.0641,20.5142
+Hidalgo,Huejutla de Reyes,13028,Huejutla de Reyes,126781.0,395.13,-98.4517,21.1272
+Hidalgo,Huichapan,13029,Huichapan,47425.0,662.64,-99.6807,20.3838
+Hidalgo,Ixmiquilpan,13030,Ixmiquilpan,98654.0,487.98,-99.2013,20.5325
+Hidalgo,Jacala de Ledezma,13031,Jacala de Ledezma,12290.0,442.21,-99.1472,20.97
+Hidalgo,Jaltocán,13032,Jaltocán,10523.0,38.49,-98.5276,21.1485
+Hidalgo,Juárez Hidalgo,13033,Juárez Hidalgo,2895.0,111.1,-98.8357,20.8316
+Hidalgo,Lolotla,13034,Lolotla,9474.0,177.7,-98.7233,20.9622
+Hidalgo,Metepec,13035,Metepec,13078.0,146.76,-98.3419,20.257
+Hidalgo,San Agustín Metzquititlán,13036,San Agustín Metzquititlán,9449.0,246.42,-98.6053,20.5238
+Hidalgo,Metztitlán,13037,Metztitlán,20962.0,799.17,-98.8097,20.5654
+Hidalgo,Mineral del Chico,13038,Mineral del Chico,8878.0,192.7,-98.7536,20.223
+Hidalgo,Mineral del Monte,13039,Mineral del Monte,14324.0,53.58,-98.6588,20.1404
+Hidalgo,La Misión,13040,La Misión,9819.0,233.43,-99.0705,21.071
+Hidalgo,Mixquiahuala de Juárez,13041,Mixquiahuala de Juárez,47222.0,136.26,-99.1807,20.2239
+Hidalgo,Molango de Escamilla,13042,Molango de Escamilla,11578.0,198.82,-98.7764,20.8644
+Hidalgo,Nicolás Flores,13043,Nicolás Flores,6265.0,250.4,-99.1754,20.7865
+Hidalgo,Nopala de Villagrán,13044,Nopala de Villagrán,16948.0,342.3,-99.6727,20.233
+Hidalgo,Omitlán de Juárez,13045,Omitlán de Juárez,9295.0,79.97,-98.622,20.1737
+Hidalgo,San Felipe Orizatlán,13046,San Felipe Orizatlán,38492.0,324.87,-98.5817,21.2603
+Hidalgo,Pacula,13047,Pacula,4748.0,386.46,-99.3154,20.9998
+Hidalgo,Pachuca de Soto,13048,Pachuca de Soto,314331.0,154.48,-98.7822,20.1021
+Hidalgo,Pisaflores,13049,Pisaflores,18723.0,188.59,-98.9888,21.2345
+Hidalgo,Progreso de Obregón,13050,Progreso de Obregón,23641.0,91.24,-99.1782,20.3143
+Hidalgo,Mineral de La Reforma,13051,Mineral de la Reforma,202749.0,112.86,-98.7202,20.0587
+Hidalgo,San Agustín Tlaxiaca,13052,San Agustín Tlaxiaca,38891.0,298.23,-98.94,20.0956
+Hidalgo,San Bartolo Tutotepec,13053,San Bartolo Tutotepec,17699.0,360.42,-98.1911,20.4685
+Hidalgo,San Salvador,13054,San Salvador,36796.0,206.31,-99.0479,20.3047
+Hidalgo,Santiago de Anaya,13055,Santiago de Anaya,18329.0,256.96,-98.9829,20.4124
+Hidalgo,Santiago Tulantepec de Lugo Guerrero,13056,Santiago Tulantepec de Lugo Guerrero,39561.0,64.48,-98.3928,20.0357
+Hidalgo,Singuilucan,13057,Singuilucan,15142.0,421.43,-98.4955,19.9876
+Hidalgo,Tasquillo,13058,Tasquillo,17441.0,240.69,-99.3758,20.5423
+Hidalgo,Tecozautla,13059,Tecozautla,38010.0,526.52,-99.6324,20.5393
+Hidalgo,Tenango de Doria,13060,Tenango de Doria,17503.0,177.14,-98.2108,20.3434
+Hidalgo,Tepeapulco,13061,Tepeapulco,56245.0,243.62,-98.4948,19.8155
+Hidalgo,Tepehuacán de Guerrero,13062,Tepehuacán de Guerrero,31235.0,348.3,-98.8329,21.0614
+Hidalgo,Tepeji del Río de Ocampo,13063,Tepeji del Río de Ocampo,90546.0,354.46,-99.3635,19.9027
+Hidalgo,Tepetitlán,13064,Tepetitlán,10830.0,148.28,-99.3987,20.1942
+Hidalgo,Tetepango,13065,Tetepango,11768.0,45.06,-99.1518,20.1144
+Hidalgo,Villa de Tezontepec,13066,Villa de Tezontepec,13032.0,90.99,-98.8034,19.9128
+Hidalgo,Tezontepec de Aldama,13067,Tezontepec de Aldama,55134.0,163.82,-99.2933,20.1789
+Hidalgo,Tianguistengo,13068,Tianguistengo,14340.0,266.42,-98.5442,20.7788
+Hidalgo,Tizayuca,13069,Tizayuca,168302.0,77.03,-98.9612,19.8525
+Hidalgo,Tlahuelilpan,13070,Tlahuelilpan,19067.0,31.62,-99.2191,20.1316
+Hidalgo,Tlahuiltepa,13071,Tlahuiltepa,9086.0,533.08,-98.9724,20.8666
+Hidalgo,Tlanalapa,13072,Tlanalapa,11113.0,83.17,-98.5869,19.8352
+Hidalgo,Tlanchinol,13073,Tlanchinol,37722.0,393.19,-98.6482,21.0318
+Hidalgo,Tlaxcoapan,13074,Tlaxcoapan,28626.0,39.09,-99.231,20.0962
+Hidalgo,Tolcayuca,13075,Tolcayuca,21362.0,129.18,-98.9233,19.955
+Hidalgo,Tula de Allende,13076,Tula de Allende,115107.0,337.09,-99.3767,20.0641
+Hidalgo,Tulancingo de Bravo,13077,Tulancingo de Bravo,168369.0,218.05,-98.3509,20.1236
+Hidalgo,Xochiatipan,13078,Xochiatipan,18260.0,135.79,-98.2881,20.8579
+Hidalgo,Xochicoatlán,13079,Xochicoatlán,7015.0,177.34,-98.6396,20.7949
+Hidalgo,Yahualica,13080,Yahualica,24674.0,154.78,-98.3835,20.9162
+Hidalgo,Zacualtipán de Ángeles,13081,Zacualtipán de Ángeles,38155.0,273.46,-98.5867,20.6507
+Hidalgo,Zapotlán de Juárez,13082,Zapotlán de Juárez,21443.0,105.56,-98.8553,19.9926
+Hidalgo,Zempoala,13083,Zempoala,57906.0,320.82,-98.6723,19.9231
+Hidalgo,Zimapán,13084,Zimapán,39927.0,874.95,-99.3657,20.7529
+Jalisco,Acatic,14001,Acatic,23175.0,340.15,-102.9092,20.7701
+Jalisco,Acatlán de Juárez,14002,Acatlán de Juárez,25250.0,161.12,-103.6085,20.4252
+Jalisco,Ahualulco de Mercado,14003,Ahualulco de Mercado,23630.0,274.76,-103.9354,20.7115
+Jalisco,Amacueca,14004,Amacueca,5743.0,125.18,-103.6226,19.9999
+Jalisco,Amatitán,14005,Amatitán,16490.0,173.05,-103.7173,20.85
+Jalisco,Ameca,14006,Ameca,60386.0,841.5,-104.0805,20.5417
+Jalisco,San Juanito de Escobedo,14007,San Juanito de Escobedo,9433.0,195.25,-104.0068,20.8091
+Jalisco,Arandas,14008,Arandas,80609.0,952.51,-102.3006,20.7664
+Jalisco,El Arenal,14009,El Arenal,21115.0,112.07,-103.679,20.755
+Jalisco,Atemajac de Brizuela,14010,Atemajac de Brizuela,7758.0,356.84,-103.7317,20.173
+Jalisco,Atengo,14011,Atengo,5599.0,441.83,-104.2739,20.3181
+Jalisco,Atenguillo,14012,Atenguillo,4176.0,611.95,-104.5507,20.3367
+Jalisco,Atotonilco el Alto,14013,Atotonilco el Alto,64009.0,512.34,-102.5396,20.5476
+Jalisco,Atoyac,14014,Atoyac,8689.0,452.85,-103.4705,19.9964
+Jalisco,Autlán de Navarro,14015,Autlán de Navarro,64931.0,707.23,-104.3122,19.7435
+Jalisco,Ayotlán,14016,Ayotlán,41552.0,432.09,-102.3429,20.4888
+Jalisco,Ayutla,14017,Ayutla,12880.0,885.94,-104.4348,20.0503
+Jalisco,La Barca,14018,La Barca,67937.0,419.39,-102.5233,20.3638
+Jalisco,Bolaños,14019,Bolaños,7043.0,850.29,-103.9228,21.8763
+Jalisco,Cabo Corrientes,14020,Cabo Corrientes,10940.0,1548.51,-105.4066,20.3424
+Jalisco,Casimiro Castillo,14021,Casimiro Castillo,20548.0,524.27,-104.4702,19.6029
+Jalisco,Cihuatlán,14022,Cihuatlán,40139.0,503.14,-104.615,19.2773
+Jalisco,Zapotlán el Grande,14023,Zapotlán el Grande,115141.0,274.3,-103.5103,19.7108
+Jalisco,Cocula,14024,Cocula,29267.0,332.19,-103.8245,20.3904
+Jalisco,Colotlán,14025,Colotlán,19689.0,649.78,-103.2872,22.0917
+Jalisco,Concepción de Buenos Aires,14026,Concepción de Buenos Aires,6334.0,266.41,-103.2364,19.9824
+Jalisco,Cuautitlán de García Barragán,14027,Cuautitlán de García Barragán,18370.0,1395.31,-104.3111,19.4356
+Jalisco,Cuautla,14028,Cuautla,2166.0,418.32,-104.5099,20.193
+Jalisco,Cuquío,14029,Cuquío,17820.0,644.78,-103.0287,20.9524
+Jalisco,Chapala,14030,Chapala,55196.0,631.84,-103.1879,20.2599
+Jalisco,Chimaltitán,14031,Chimaltitán,3270.0,677.77,-103.6649,21.7319
+Jalisco,Chiquilistlán,14032,Chiquilistlán,5983.0,298.25,-103.8802,20.0823
+Jalisco,Degollado,14033,Degollado,21226.0,427.94,-102.1678,20.4479
+Jalisco,Ejutla,14034,Ejutla,1981.0,298.52,-104.0816,19.9124
+Jalisco,Encarnación de Díaz,14035,Encarnación de Díaz,53039.0,1256.75,-102.1915,21.5557
+Jalisco,Etzatlán,14036,Etzatlán,20011.0,338.71,-104.1238,20.7436
+Jalisco,El Grullo,14037,El Grullo,25920.0,177.84,-104.1951,19.8011
+Jalisco,Guachinango,14038,Guachinango,4199.0,840.09,-104.4216,20.6789
+Jalisco,Guadalajara,14039,Guadalajara,1385629.0,151.38,-103.3357,20.6762
+Jalisco,Hostotipaquillo,14040,Hostotipaquillo,8732.0,758.46,-104.0754,21.0575
+Jalisco,Huejúcar,14041,Huejúcar,5920.0,310.03,-103.234,22.3186
+Jalisco,Huejuquilla el Alto,14042,Huejuquilla el Alto,10015.0,771.48,-103.9162,22.5837
+Jalisco,La Huerta,14043,La Huerta,23258.0,2018.16,-104.863,19.5147
+Jalisco,Ixtlahuacán de los Membrillos,14044,Ixtlahuacán de los Membrillos,67969.0,201.82,-103.2074,20.3916
+Jalisco,Ixtlahuacán del Río,14045,Ixtlahuacán del Río,20465.0,834.14,-103.2278,20.8986
+Jalisco,Jalostotitlán,14046,Jalostotitlán,32678.0,522.32,-102.4893,21.1917
+Jalisco,Jamay,14047,Jamay,24894.0,163.23,-102.6857,20.2801
+Jalisco,Jesús María,14048,Jesús María,18982.0,667.05,-102.1199,20.6355
+Jalisco,Jilotlán de los Dolores,14049,Jilotlán de los Dolores,9425.0,1480.7,-102.8811,19.3295
+Jalisco,Jocotepec,14050,Jocotepec,47105.0,325.26,-103.4172,20.3145
+Jalisco,Juanacatlán,14051,Juanacatlán,30855.0,138.46,-103.1352,20.4817
+Jalisco,Juchitlán,14052,Juchitlán,5534.0,246.6,-104.0367,20.0542
+Jalisco,Lagos de Moreno,14053,Lagos de Moreno,172403.0,2521.19,-101.8797,21.494
+Jalisco,El Limón,14054,El Limón,5368.0,114.57,-104.1003,19.8408
+Jalisco,Magdalena,14055,Magdalena,21781.0,294.0,-104.0308,20.9083
+Jalisco,Santa María del Oro,14056,Santa María del Oro,1815.0,778.76,-102.8387,19.5292
+Jalisco,La Manzanilla de la Paz,14057,La Manzanilla de la Paz,4099.0,134.38,-103.1078,20.0215
+Jalisco,Mascota,14058,Mascota,14451.0,1848.34,-104.8141,20.5789
+Jalisco,Mazamitla,14059,Mazamitla,14043.0,289.79,-103.0725,19.8942
+Jalisco,Mexticacán,14060,Mexticacán,5307.0,287.78,-102.7535,21.2639
+Jalisco,Mezquitic,14061,Mezquitic,22083.0,3372.22,-103.9944,22.2224
+Jalisco,Mixtlán,14062,Mixtlán,3638.0,632.76,-104.4529,20.5089
+Jalisco,Ocotlán,14063,Ocotlán,106050.0,243.41,-102.7241,20.3974
+Jalisco,Ojuelos de Jalisco,14064,Ojuelos de Jalisco,33588.0,1158.79,-101.7151,21.8108
+Jalisco,Pihuamo,14065,Pihuamo,11386.0,877.24,-103.3819,19.1466
+Jalisco,Poncitlán,14066,Poncitlán,53659.0,837.31,-102.8947,20.2702
+Jalisco,Puerto Vallarta,14067,Puerto Vallarta,291839.0,683.16,-105.1492,20.6978
+Jalisco,Villa Purificación,14068,Villa Purificación,11303.0,1853.53,-104.7228,19.8072
+Jalisco,Quitupan,14069,Quitupan,7734.0,676.3,-102.8682,19.8045
+Jalisco,El Salto,14070,El Salto,232852.0,93.03,-103.2454,20.539
+Jalisco,San Cristóbal de La Barranca,14071,San Cristóbal de la Barranca,2924.0,524.41,-103.5001,21.0479
+Jalisco,San Diego de Alejandría,14072,San Diego de Alejandría,7609.0,352.66,-102.0235,20.9701
+Jalisco,San Juan de los Lagos,14073,San Juan de los Lagos,72230.0,849.98,-102.2944,21.2697
+Jalisco,San Julián,14074,San Julián,16792.0,262.66,-102.1635,20.9977
+Jalisco,San Marcos,14075,San Marcos,3791.0,306.36,-104.232,20.8247
+Jalisco,San Martín de Bolaños,14076,San Martín de Bolaños,3095.0,689.4,-103.7846,21.5953
+Jalisco,San Martín Hidalgo,14077,San Martín Hidalgo,28102.0,343.9,-103.9051,20.4499
+Jalisco,San Miguel El Alto,14078,San Miguel el Alto,31965.0,789.16,-102.3796,20.9926
+Jalisco,Gómez Farías,14079,Gómez Farías,16431.0,354.49,-103.4172,19.8565
+Jalisco,San Sebastián del Oeste,14080,San Sebastián del Oeste,5086.0,1119.85,-104.8261,20.8525
+Jalisco,Santa María de los Ángeles,14081,Santa María de los Ángeles,3515.0,261.49,-103.1813,22.1933
+Jalisco,Sayula,14082,Sayula,37186.0,216.61,-103.5946,19.8618
+Jalisco,Tala,14083,Tala,87690.0,453.08,-103.6822,20.6074
+Jalisco,Talpa de Allende,14084,Talpa de Allende,14997.0,2002.09,-104.9535,20.2994
+Jalisco,Tamazula de Gordiano,14085,Tamazula de Gordiano,38955.0,1367.73,-103.1793,19.6875
+Jalisco,Tapalpa,14086,Tapalpa,21245.0,621.22,-103.7655,19.9482
+Jalisco,Tecalitlán,14087,Tecalitlán,16705.0,1304.95,-103.1925,19.2253
+Jalisco,Tecolotlán,14088,Tecolotlán,16603.0,767.34,-104.0242,20.2592
+Jalisco,Techaluta de Montenegro,14089,Techaluta de Montenegro,4072.0,79.47,-103.5753,20.0924
+Jalisco,Tenamaxtlán,14090,Tenamaxtlán,7302.0,282.35,-104.1655,20.1469
+Jalisco,Teocaltiche,14091,Teocaltiche,39839.0,936.05,-102.5545,21.4804
+Jalisco,Teocuitatlán de Corona,14092,Teocuitatlán de Corona,11039.0,335.4,-103.3471,20.1087
+Jalisco,Tepatitlán de Morelos,14093,Tepatitlán de Morelos,150190.0,1404.03,-102.7208,20.8148
+Jalisco,Tequila,14094,Tequila,44353.0,1697.64,-103.781,21.1125
+Jalisco,Teuchitlán,14095,Teuchitlán,9647.0,219.71,-103.8324,20.6793
+Jalisco,Tizapán el Alto,14096,Tizapán el Alto,22758.0,194.44,-103.0711,20.1196
+Jalisco,Tlajomulco de Zúñiga,14097,Tlajomulco de Zúñiga,727750.0,673.32,-103.417,20.4782
+Jalisco,San Pedro Tlaquepaque,14098,San Pedro Tlaquepaque,687127.0,117.11,-103.3479,20.5915
+Jalisco,Tolimán,14099,Tolimán,11219.0,514.16,-103.9306,19.5529
+Jalisco,Tomatlán,14100,Tomatlán,36316.0,3025.01,-105.1649,19.9795
+Jalisco,Tonalá,14101,Tonalá,569913.0,158.4,-103.2143,20.6201
+Jalisco,Tonaya,14102,Tonaya,5961.0,294.44,-103.9502,19.8479
+Jalisco,Tonila,14103,Tonila,7565.0,146.31,-103.5351,19.4321
+Jalisco,Totatiche,14104,Totatiche,4180.0,588.57,-103.4786,21.9589
+Jalisco,Tototlán,14105,Tototlán,23573.0,337.51,-102.7487,20.5487
+Jalisco,Tuxcacuesco,14106,Tuxcacuesco,5482.0,431.25,-104.0332,19.6812
+Jalisco,Tuxcueca,14107,Tuxcueca,6702.0,132.79,-103.242,20.1469
+Jalisco,Tuxpan,14108,Tuxpan,37518.0,727.63,-103.4573,19.479
+Jalisco,Unión de San Antonio,14109,Unión de San Antonio,19069.0,730.83,-101.9972,21.1547
+Jalisco,Unión de Tula,14110,Unión de Tula,13799.0,444.32,-104.2557,19.9929
+Jalisco,Valle de Guadalupe,14111,Valle de Guadalupe,6627.0,353.23,-102.651,21.0465
+Jalisco,Valle de Juárez,14112,Valle de Juárez,6151.0,195.81,-102.9726,19.8352
+Jalisco,San Gabriel,14113,San Gabriel,16548.0,748.32,-103.7389,19.7099
+Jalisco,Villa Corona,14114,Villa Corona,19063.0,319.09,-103.7089,20.3896
+Jalisco,Villa Guerrero,14115,Villa Guerrero,5525.0,675.05,-103.6867,22.0288
+Jalisco,Villa Hidalgo,14116,Villa Hidalgo,20088.0,454.15,-102.5936,21.6677
+Jalisco,Cañadas de Obregón,14117,Cañadas de Obregón,4388.0,272.58,-102.7012,21.1598
+Jalisco,Yahualica de González Gallo,14118,Yahualica de González Gallo,22394.0,564.88,-102.9337,21.1379
+Jalisco,Zacoalco de Torres,14119,Zacoalco de Torres,30472.0,473.77,-103.5676,20.2339
+Jalisco,Zapopan,14120,Zapopan,1476491.0,1161.9,-103.4942,20.7945
+Jalisco,Zapotiltic,14121,Zapotiltic,33713.0,253.01,-103.3458,19.6216
+Jalisco,Zapotitlán de Vadillo,14122,Zapotitlán de Vadillo,7466.0,306.68,-103.7583,19.5156
+Jalisco,Zapotlán del Rey,14123,Zapotlán del Rey,19279.0,401.07,-102.925,20.4609
+Jalisco,Zapotlanejo,14124,Zapotlanejo,64806.0,720.79,-103.0488,20.636
+Jalisco,San Ignacio Cerro Gordo,14125,San Ignacio Cerro Gordo,18341.0,228.46,-102.5064,20.7646
+México,Acambay de Ruíz Castañeda,15001,Acambay de Ruíz Castañeda,67872.0,476.96,-99.8715,19.9729
+México,Acolman,15002,Acolman,171507.0,87.16,-98.9199,19.6338
+México,Aculco,15003,Aculco,49266.0,454.62,-99.8333,20.1157
+México,Almoloya de Alquisiras,15004,Almoloya de Alquisiras,15333.0,171.48,-99.8708,18.854
+México,Almoloya de Juárez,15005,Almoloya de Juárez,174587.0,481.28,-99.8294,19.4053
+México,Almoloya del Río,15006,Almoloya del Río,12694.0,9.19,-99.4919,19.1588
+México,Amanalco,15007,Amanalco,23675.0,222.12,-99.9887,19.251
+México,Amatepec,15008,Amatepec,25244.0,638.25,-100.2668,18.703
+México,Amecameca,15009,Amecameca,53441.0,176.95,-98.7166,19.1249
+México,Apaxco,15010,Apaxco,31898.0,75.88,-99.1479,19.9845
+México,Atenco,15011,Atenco,75489.0,87.87,-98.9621,19.5454
+México,Atizapán,15012,Atizapán,12984.0,8.56,-99.5,19.1755
+México,Atizapán de Zaragoza,15013,Atizapán de Zaragoza,523674.0,93.13,-99.274,19.5648
+México,Atlacomulco,15014,Atlacomulco,109384.0,258.9,-99.8458,19.8099
+México,Atlautla,15015,Atlautla,31900.0,168.22,-98.7171,19.0311
+México,Axapusco,15016,Axapusco,29128.0,287.36,-98.7213,19.7631
+México,Ayapango,15017,Ayapango,10053.0,50.83,-98.8164,19.1243
+México,Calimaya,15018,Calimaya,68489.0,103.27,-99.6433,19.1655
+México,Capulhuac,15019,Capulhuac,36921.0,21.64,-99.4606,19.2098
+México,Coacalco de Berriozábal,15020,Coacalco de Berriozábal,293444.0,35.13,-99.1024,19.6263
+México,Coatepec Harinas,15021,Coatepec Harinas,38643.0,290.13,-99.7994,18.9455
+México,Cocotitlán,15022,Cocotitlán,15107.0,14.82,-98.8589,19.226
+México,Coyotepec,15023,Coyotepec,40885.0,40.04,-99.2222,19.79
+México,Cuautitlán,15024,Cuautitlán,178847.0,47.43,-99.1633,19.7064
+México,Chalco,15025,Chalco,400057.0,225.89,-98.8317,19.2536
+México,Chapa de Mota,15026,Chapa de Mota,31737.0,293.09,-99.5509,19.8258
+México,Chapultepec,15027,Chapultepec,12772.0,11.6,-99.5501,19.2065
+México,Chiautla,15028,Chiautla,30045.0,20.12,-98.8839,19.573
+México,Chicoloapan,15029,Chicoloapan,200750.0,41.41,-98.8776,19.4063
+México,Chiconcuac,15030,Chiconcuac,27692.0,6.86,-98.8967,19.5563
+México,Chimalhuacán,15031,Chimalhuacán,705193.0,54.99,-98.9472,19.4161
+México,Donato Guerra,15032,Donato Guerra,37436.0,192.19,-100.1848,19.3164
+México,Ecatepec de Morelos,15033,Ecatepec de Morelos,1645352.0,156.66,-99.0432,19.5728
+México,Ecatzingo,15034,Ecatzingo,10827.0,53.33,-98.7366,18.968
+México,Huehuetoca,15035,Huehuetoca,163244.0,120.12,-99.255,19.8226
+México,Hueypoxtla,15036,Hueypoxtla,46757.0,235.21,-99.028,19.9524
+México,Huixquilucan,15037,Huixquilucan,284965.0,141.62,-99.3394,19.3831
+México,Isidro Fabela,15038,Isidro Fabela,11929.0,79.96,-99.4404,19.5542
+México,Ixtapaluca,15039,Ixtapaluca,542211.0,325.0,-98.7791,19.3428
+México,Ixtapan de la Sal,15040,Ixtapan de la Sal,36911.0,115.48,-99.6908,18.8507
+México,Ixtapan del Oro,15041,Ixtapan del Oro,6475.0,99.63,-100.2778,19.2574
+México,Ixtlahuaca,15042,Ixtlahuaca,160139.0,336.52,-99.807,19.5896
+México,Xalatlaco,15043,Xalatlaco,30687.0,108.55,-99.3593,19.1652
+México,Jaltenco,15044,Jaltenco,28217.0,4.71,-99.093,19.7535
+México,Jilotepec,15045,Jilotepec,87671.0,570.04,-99.5966,20.0191
+México,Jilotzingo,15046,Jilotzingo,19877.0,116.8,-99.3904,19.506
+México,Jiquipilco,15047,Jiquipilco,76826.0,276.16,-99.6416,19.5861
+México,Jocotitlán,15048,Jocotitlán,69264.0,278.53,-99.8236,19.7172
+México,Joquicingo,15049,Joquicingo,15428.0,46.2,-99.5165,19.0702
+México,Juchitepec,15050,Juchitepec,27116.0,132.9,-98.9041,19.0936
+México,Lerma,15051,Lerma,170327.0,231.51,-99.4749,19.3451
+México,Malinalco,15052,Malinalco,28155.0,210.6,-99.4856,18.8819
+México,Melchor Ocampo,15053,Melchor Ocampo,61220.0,14.06,-99.1335,19.7097
+México,Metepec,15054,Metepec,242307.0,67.74,-99.5883,19.2474
+México,Mexicaltzingo,15055,Mexicaltzingo,13807.0,11.75,-99.5831,19.2111
+México,Morelos,15056,Morelos,33164.0,236.45,-99.649,19.7599
+México,Naucalpan de Juárez,15057,Naucalpan de Juárez,834434.0,158.37,-99.2926,19.4713
+México,Nezahualcóyotl,15058,Nezahualcóyotl,1077208.0,63.46,-99.0227,19.4226
+México,Nextlalpan,15059,Nextlalpan,57082.0,54.87,-99.0744,19.7299
+México,Nicolás Romero,15060,Nicolás Romero,430601.0,233.23,-99.3917,19.625
+México,Nopaltepec,15061,Nopaltepec,10351.0,82.87,-98.7171,19.8123
+México,Ocoyoacac,15062,Ocoyoacac,72103.0,139.12,-99.4063,19.2595
+México,Ocuilan,15063,Ocuilan,36223.0,387.04,-99.3964,19.0092
+México,El Oro,15064,El Oro,36937.0,147.55,-100.0792,19.7951
+México,Otumba,15065,Otumba,36331.0,142.33,-98.7371,19.6545
+México,Otzoloapan,15066,Otzoloapan,4891.0,154.14,-100.3203,19.1073
+México,Otzolotepec,15067,Otzolotepec,88783.0,114.88,-99.5299,19.4502
+México,Ozumba,15068,Ozumba,30785.0,47.53,-98.8097,19.0218
+México,Papalotla,15069,Papalotla,4862.0,3.17,-98.8579,19.5599
+México,La Paz,15070,La Paz,304088.0,37.17,-98.9466,19.3608
+México,Polotitlán,15071,Polotitlán,14985.0,127.05,-99.8317,20.2241
+México,Rayón,15072,Rayón,15972.0,23.06,-99.5671,19.1389
+México,San Antonio La Isla,15073,San Antonio la Isla,31962.0,25.38,-99.5513,19.1689
+México,San Felipe del Progreso,15074,San Felipe del Progreso,144924.0,369.78,-99.9825,19.6532
+México,San Martín de Las Pirámides,15075,San Martín de las Pirámides,29182.0,70.15,-98.8328,19.7237
+México,San Mateo Atenco,15076,San Mateo Atenco,97418.0,21.05,-99.5423,19.269
+México,San Simón de Guerrero,15077,San Simón de Guerrero,6692.0,131.17,-100.0369,18.9801
+México,Santo Tomás,15078,Santo Tomás,9729.0,107.99,-100.2982,19.1783
+México,Soyaniquilpan de Juárez,15079,Soyaniquilpan de Juárez,14323.0,147.01,-99.5139,20.0518
+México,Sultepec,15080,Sultepec,24145.0,567.65,-99.9892,18.7346
+México,Tecámac,15081,Tecámac,547503.0,157.33,-98.9865,19.7058
+México,Tejupilco,15082,Tejupilco,79282.0,670.72,-100.213,18.8738
+México,Temamatla,15083,Temamatla,14130.0,29.33,-98.8838,19.1889
+México,Temascalapa,15084,Temascalapa,43593.0,165.1,-98.8811,19.8191
+México,Temascalcingo,15085,Temascalcingo,66414.0,357.28,-100.037,19.9213
+México,Temascaltepec,15086,Temascaltepec,35014.0,567.96,-99.9971,19.081
+México,Temoaya,15087,Temoaya,105766.0,186.9,-99.6023,19.4857
+México,Tenancingo,15088,Tenancingo,104677.0,165.15,-99.5718,18.9768
+México,Tenango del Aire,15089,Tenango del Aire,11359.0,38.07,-98.8702,19.1516
+México,Tenango del Valle,15090,Tenango del Valle,90518.0,211.7,-99.6303,19.0814
+México,Teoloyucan,15091,Teoloyucan,65459.0,31.14,-99.1682,19.7622
+México,Teotihuacán,15092,Teotihuacán,58507.0,83.45,-98.8707,19.6863
+México,Tepetlaoxtoc,15093,Tepetlaoxtoc,32564.0,179.45,-98.7657,19.5694
+México,Tepetlixpa,15094,Tepetlixpa,20500.0,43.26,-98.8413,19.0099
+México,Tepotzotlán,15095,Tepotzotlán,103696.0,207.73,-99.3062,19.7252
+México,Tequixquiac,15096,Tequixquiac,39489.0,122.83,-99.1496,19.9046
+México,Texcaltitlán,15097,Texcaltitlán,18482.0,145.9,-99.9407,18.94
+México,Texcalyacac,15098,Texcalyacac,5736.0,24.81,-99.5064,19.1296
+México,Texcoco,15099,Texcoco,277562.0,429.39,-98.8277,19.4717
+México,Tezoyuca,15100,Tezoyuca,47044.0,16.35,-98.9314,19.5969
+México,Tianguistenco,15101,Tianguistenco,84259.0,132.18,-99.4322,19.1623
+México,Timilpan,15102,Timilpan,16414.0,167.23,-99.718,19.8963
+México,Tlalmanalco,15103,Tlalmanalco,49196.0,160.66,-98.732,19.2089
+México,Tlalnepantla de Baz,15104,Tlalnepantla de Baz,672202.0,80.59,-99.1931,19.5449
+México,Tlatlaya,15105,Tlatlaya,31762.0,791.06,-100.2571,18.5445
+México,Toluca,15106,Toluca,910608.0,428.1,-99.667,19.2963
+México,Tonatico,15107,Tonatico,12912.0,90.43,-99.6376,18.7809
+México,Tultepec,15108,Tultepec,157645.0,26.85,-99.1196,19.6793
+México,Tultitlán,15109,Tultitlán,516341.0,66.23,-99.158,19.6149
+México,Valle de Bravo,15110,Valle de Bravo,61590.0,401.82,-100.1219,19.1778
+México,Villa de Allende,15111,Villa de Allende,53275.0,310.48,-100.1376,19.3872
+México,Villa del Carbón,15112,Villa del Carbón,51498.0,304.21,-99.4784,19.7211
+México,Villa Guerrero,15113,Villa Guerrero,69086.0,226.79,-99.6873,18.9731
+México,Villa Victoria,15114,Villa Victoria,108196.0,426.07,-99.9921,19.4428
+México,Xonacatlán,15115,Xonacatlán,54633.0,53.67,-99.4676,19.437
+México,Zacazonapan,15116,Zacazonapan,5109.0,66.88,-100.2561,19.0608
+México,Zacualpan,15117,Zacualpan,13522.0,293.03,-99.8128,18.7158
+México,Zinacantepec,15118,Zinacantepec,203872.0,313.97,-99.7983,19.2148
+México,Zumpahuacán,15119,Zumpahuacán,18833.0,202.98,-99.5541,18.8001
+México,Zumpango,15120,Zumpango,280455.0,224.29,-99.0718,19.8091
+México,Cuautitlán Izcalli,15121,Cuautitlán Izcalli,555163.0,103.96,-99.2275,19.652
+México,Valle de Chalco Solidaridad,15122,Valle de Chalco Solidaridad,391731.0,46.81,-98.9483,19.2764
+México,Luvianos,15123,Luvianos,28822.0,705.08,-100.4065,18.9408
+México,San José del Rincón,15124,San José del Rincón,100082.0,479.93,-100.1456,19.6171
+México,Tonanitla,15125,Tonanitla,14883.0,9.06,-99.0584,19.6818
+Michoacán,Acuitzio,16001,Acuitzio,11301.0,176.85,-101.34,19.4658
+Michoacán,Aguililla,16002,Aguililla,14754.0,1400.94,-102.7611,18.7777
+Michoacán,Álvaro Obregón,16003,Álvaro Obregón,23000.0,159.99,-101.0218,19.8735
+Michoacán,Angamacutiro,16004,Angamacutiro,14943.0,240.98,-101.7278,20.1389
+Michoacán,Angangueo,16005,Angangueo,10892.0,77.07,-100.2985,19.6292
+Michoacán,Apatzingán,16006,Apatzingán,126191.0,1645.31,-102.4233,18.9382
+Michoacán,Aporo,16007,Aporo,3529.0,58.59,-100.3954,19.662
+Michoacán,Aquila,16008,Aquila,24676.0,2274.17,-103.2357,18.374
+Michoacán,Ario,16009,Ario,36268.0,697.29,-101.7067,19.1563
+Michoacán,Arteaga,16010,Arteaga,20332.0,3445.2,-102.2707,18.3641
+Michoacán,Briseñas,16011,Briseñas,11681.0,67.89,-102.5898,20.2375
+Michoacán,Buenavista,16012,Buenavista,45538.0,925.16,-102.5839,19.2039
+Michoacán,Carácuaro,16013,Carácuaro,9176.0,920.86,-101.0363,18.9688
+Michoacán,Coahuayana,16014,Coahuayana,17022.0,367.09,-103.6154,18.7428
+Michoacán,Coalcomán de Vázquez Pallares,16015,Coalcomán de Vázquez Pallares,19633.0,2835.13,-103.086,18.6797
+Michoacán,Coeneo,16016,Coeneo,20965.0,394.84,-101.6273,19.7953
+Michoacán,Contepec,16017,Contepec,35070.0,379.97,-100.2076,19.9593
+Michoacán,Copándaro,16018,Copándaro,9484.0,173.78,-101.2214,19.9163
+Michoacán,Cotija,16019,Cotija,20198.0,506.51,-102.7,19.7591
+Michoacán,Cuitzeo,16020,Cuitzeo,29910.0,255.15,-101.1118,19.9806
+Michoacán,Charapan,16021,Charapan,13539.0,234.45,-102.228,19.6924
+Michoacán,Charo,16022,Charo,25138.0,324.0,-101.0133,19.6689
+Michoacán,Chavinda,16023,Chavinda,10417.0,152.51,-102.4467,20.044
+Michoacán,Cherán,16024,Cherán,20586.0,223.02,-101.9897,19.7346
+Michoacán,Chilchota,16025,Chilchota,40560.0,305.52,-102.1012,19.8134
+Michoacán,Chinicuila,16026,Chinicuila,4773.0,1025.23,-103.4089,18.7639
+Michoacán,Chucándiro,16027,Chucándiro,4944.0,192.86,-101.3622,19.897
+Michoacán,Churintzio,16028,Churintzio,5233.0,230.08,-102.078,20.1289
+Michoacán,Churumuco,16029,Churumuco,12342.0,1112.5,-101.6162,18.6892
+Michoacán,Ecuandureo,16030,Ecuandureo,11850.0,305.04,-102.2434,20.1556
+Michoacán,Epitacio Huerta,16031,Epitacio Huerta,16112.0,424.84,-100.2893,20.1473
+Michoacán,Erongarícuaro,16032,Erongarícuaro,15715.0,244.7,-101.7252,19.6198
+Michoacán,Gabriel Zamora,16033,Gabriel Zamora,21466.0,368.43,-102.0071,19.1588
+Michoacán,Hidalgo,16034,Hidalgo,125712.0,1146.81,-100.6779,19.6126
+Michoacán,La Huacana,16035,La Huacana,30627.0,1958.05,-101.9212,18.842
+Michoacán,Huandacareo,16036,Huandacareo,11644.0,96.49,-101.2778,19.9961
+Michoacán,Huaniqueo,16037,Huaniqueo,7945.0,201.13,-101.4965,19.892
+Michoacán,Huetamo,16038,Huetamo,41973.0,2063.7,-101.1051,18.6539
+Michoacán,Huiramba,16039,Huiramba,9015.0,79.34,-101.4571,19.5215
+Michoacán,Indaparapeo,16040,Indaparapeo,18385.0,176.99,-100.9422,19.766
+Michoacán,Irimbo,16041,Irimbo,16043.0,127.03,-100.468,19.7168
+Michoacán,Ixtlán,16042,Ixtlán,14302.0,124.27,-102.4057,20.1514
+Michoacán,Jacona,16043,Jacona,68781.0,119.05,-102.316,19.9349
+Michoacán,Jiménez,16044,Jiménez,12946.0,195.06,-101.7044,19.9268
+Michoacán,Jiquilpan,16045,Jiquilpan,36158.0,243.94,-102.7534,19.9775
+Michoacán,Juárez,16046,Juárez,14936.0,141.42,-100.4602,19.2928
+Michoacán,Jungapeo,16047,Jungapeo,19834.0,266.28,-100.5187,19.4333
+Michoacán,Lagunillas,16048,Lagunillas,5745.0,72.89,-101.4112,19.578
+Michoacán,Madero,16049,Madero,19086.0,1022.72,-101.1702,19.3425
+Michoacán,Maravatío,16050,Maravatío,89311.0,699.75,-100.429,19.8894
+Michoacán,Marcos Castellanos,16051,Marcos Castellanos,13983.0,233.72,-102.9678,20.0448
+Michoacán,Lázaro Cárdenas,16052,Lázaro Cárdenas,196003.0,1156.33,-102.3754,18.0884
+Michoacán,Morelia,16053,Morelia,849053.0,1195.97,-101.2791,19.6666
+Michoacán,Morelos,16054,Morelos,7983.0,183.93,-101.443,19.9898
+Michoacán,Múgica,16055,Múgica,45732.0,378.73,-102.1238,18.9711
+Michoacán,Nahuatzen,16056,Nahuatzen,32598.0,305.06,-101.8796,19.6452
+Michoacán,Nocupétaro,16057,Nocupétaro,8196.0,547.19,-101.2159,19.0935
+Michoacán,Nuevo Parangaricutiro,16058,Nuevo Parangaricutiro,20981.0,235.7,-102.1957,19.4082
+Michoacán,Nuevo Urecho,16059,Nuevo Urecho,9027.0,331.41,-101.8637,19.1591
+Michoacán,Numarán,16060,Numarán,9437.0,77.13,-101.9598,20.2507
+Michoacán,Ocampo,16061,Ocampo,24774.0,142.68,-100.3328,19.5772
+Michoacán,Pajacuarán,16062,Pajacuarán,21028.0,170.86,-102.5257,20.1452
+Michoacán,Panindícuaro,16063,Panindícuaro,14889.0,290.1,-101.7817,20.0017
+Michoacán,Parácuaro,16064,Parácuaro,26832.0,504.91,-102.2123,19.0621
+Michoacán,Paracho,16065,Paracho,39657.0,244.89,-102.0711,19.6541
+Michoacán,Pátzcuaro,16066,Pátzcuaro,98382.0,439.85,-101.599,19.4945
+Michoacán,Penjamillo,16067,Penjamillo,16621.0,372.32,-101.8956,20.1038
+Michoacán,Peribán,16068,Peribán,29389.0,332.8,-102.4526,19.4953
+Michoacán,La Piedad,16069,La Piedad,106490.0,285.56,-102.0723,20.3056
+Michoacán,Purépero,16070,Purépero,15503.0,193.23,-101.992,19.9107
+Michoacán,Puruándiro,16071,Puruándiro,69260.0,721.02,-101.528,20.1157
+Michoacán,Queréndaro,16072,Queréndaro,13961.0,235.56,-100.8468,19.7265
+Michoacán,Quiroga,16073,Quiroga,27176.0,213.99,-101.5387,19.6952
+Michoacán,Cojumatlán de Régules,16074,Cojumatlán de Régules,10553.0,131.48,-102.8792,20.1119
+Michoacán,Los Reyes,16075,Los Reyes,78935.0,482.35,-102.3953,19.6528
+Michoacán,Sahuayo,16076,Sahuayo,78477.0,128.49,-102.7663,20.0551
+Michoacán,San Lucas,16077,San Lucas,17677.0,469.37,-100.7629,18.5673
+Michoacán,Santa Ana Maya,16078,Santa Ana Maya,12812.0,104.4,-101.0389,20.0393
+Michoacán,Salvador Escalante,16079,Salvador Escalante,49896.0,489.33,-101.6881,19.3812
+Michoacán,Senguio,16080,Senguio,19833.0,251.04,-100.3423,19.7462
+Michoacán,Susupuato,16081,Susupuato,9076.0,268.77,-100.4069,19.1912
+Michoacán,Tacámbaro,16082,Tacámbaro,79540.0,789.2,-101.452,19.2548
+Michoacán,Tancítaro,16083,Tancítaro,33453.0,716.41,-102.347,19.3311
+Michoacán,Tangamandapio,16084,Tangamandapio,31716.0,316.99,-102.4536,19.8902
+Michoacán,Tangancícuaro,16085,Tangancícuaro,35256.0,386.28,-102.2487,19.8726
+Michoacán,Tanhuato,16086,Tanhuato,15534.0,228.73,-102.3418,20.2592
+Michoacán,Taretan,16087,Taretan,15589.0,185.65,-101.8951,19.3293
+Michoacán,Tarímbaro,16088,Tarímbaro,114513.0,256.44,-101.1575,19.8165
+Michoacán,Tepalcatepec,16089,Tepalcatepec,24074.0,800.82,-102.8583,19.0682
+Michoacán,Tingambato,16090,Tingambato,16325.0,190.32,-101.8507,19.5139
+Michoacán,Tingüindín,16091,Tingüindín,14934.0,173.27,-102.5004,19.7867
+Michoacán,Tiquicheo de Nicolás Romero,16092,Tiquicheo de Nicolás Romero,12836.0,1497.59,-100.7954,19.0572
+Michoacán,Tlalpujahua,16093,Tlalpujahua,28556.0,197.79,-100.2066,19.7799
+Michoacán,Tlazazalca,16094,Tlazazalca,6420.0,204.36,-102.0609,20.0059
+Michoacán,Tocumbo,16095,Tocumbo,12325.0,507.54,-102.5937,19.6464
+Michoacán,Tumbiscatío,16096,Tumbiscatío,5971.0,2069.05,-102.51,18.5503
+Michoacán,Turicato,16097,Turicato,29056.0,1550.85,-101.4221,18.9321
+Michoacán,Tuxpan,16098,Tuxpan,25757.0,244.15,-100.4879,19.5683
+Michoacán,Tuzantla,16099,Tuzantla,14329.0,1021.17,-100.6179,19.2218
+Michoacán,Tzintzuntzan,16100,Tzintzuntzan,14911.0,184.94,-101.5495,19.61
+Michoacán,Tzitzio,16101,Tzitzio,8855.0,944.14,-100.914,19.4316
+Michoacán,Uruapan,16102,Uruapan,356786.0,1015.96,-102.1056,19.4436
+Michoacán,Venustiano Carranza,16103,Venustiano Carranza,23469.0,228.29,-102.6662,20.1431
+Michoacán,Villamar,16104,Villamar,15864.0,351.19,-102.5864,19.9938
+Michoacán,Vista Hermosa,16105,Vista Hermosa,20982.0,148.02,-102.4698,20.2662
+Michoacán,Yurécuaro,16106,Yurécuaro,32303.0,174.89,-102.2195,20.2993
+Michoacán,Zacapu,16107,Zacapu,76829.0,456.02,-101.8279,19.8241
+Michoacán,Zamora,16108,Zamora,204860.0,336.02,-102.2641,20.033
+Michoacán,Zináparo,16109,Zináparo,3232.0,113.51,-102.0115,20.1825
+Michoacán,Zinapécuaro,16110,Zinapécuaro,49005.0,598.18,-100.7693,19.8707
+Michoacán,Ziracuaretiro,16111,Ziracuaretiro,18402.0,160.46,-101.909,19.4285
+Michoacán,Zitácuaro,16112,Zitácuaro,157056.0,514.13,-100.3379,19.4382
+Michoacán,José Sixto Verduzco,16113,José Sixto Verduzco,26213.0,220.31,-101.5669,20.2569
+Morelos,Amacuzac,17001,Amacuzac,17598.0,117.61,-99.3867,18.59
+Morelos,Atlatlahucan,17002,Atlatlahucan,25232.0,79.62,-98.8945,18.935
+Morelos,Axochiapan,17003,Axochiapan,39174.0,141.96,-98.7521,18.5252
+Morelos,Ayala,17004,Ayala,89834.0,369.49,-98.979,18.7162
+Morelos,Coatlán del Río,17005,Coatlán del Río,10520.0,83.66,-99.4458,18.7318
+Morelos,Cuautla,17006,Cuautla,187118.0,122.26,-98.9618,18.8271
+Morelos,Cuernavaca,17007,Cuernavaca,378476.0,200.32,-99.263,18.9389
+Morelos,Emiliano Zapata,17008,Emiliano Zapata,107053.0,68.47,-99.1809,18.8137
+Morelos,Huitzilac,17009,Huitzilac,24515.0,189.68,-99.2366,19.0576
+Morelos,Jantetelco,17010,Jantetelco,18402.0,102.58,-98.7647,18.6854
+Morelos,Jiutepec,17011,Jiutepec,215357.0,56.1,-99.1665,18.8852
+Morelos,Jojutla,17012,Jojutla,57682.0,149.48,-99.2225,18.5845
+Morelos,Jonacatepec,17013,Jonacatepec de Leandro Valle,16694.0,90.61,-98.8094,18.6638
+Morelos,Mazatepec,17014,Mazatepec,9653.0,58.09,-99.3654,18.6859
+Morelos,Miacatlán,17015,Miacatlán,15802.0,163.12,-99.3695,18.8253
+Morelos,Ocuituco,17016,Ocuituco,19219.0,86.82,-98.781,18.8816
+Morelos,Puente de Ixtla,17017,Puente de Ixtla,40018.0,237.95,-99.2958,18.551
+Morelos,Temixco,17018,Temixco,122263.0,103.08,-99.2722,18.8425
+Morelos,Tepalcingo,17019,Tepalcingo,28122.0,369.8,-98.8943,18.5748
+Morelos,Tepoztlán,17020,Tepoztlán,54987.0,252.33,-99.1053,18.9844
+Morelos,Tetecala,17021,Tetecala,7617.0,67.89,-99.4124,18.6927
+Morelos,Tetela del Volcán,17022,Tetela del Volcán,14853.0,79.54,-98.712,18.9127
+Morelos,Tlalnepantla,17023,Tlalnepantla,7943.0,108.19,-98.9902,19.0387
+Morelos,Tlaltizapán de Zapata,17024,Tlaltizapán de Zapata,52399.0,239.2,-99.1082,18.705
+Morelos,Tlaquiltenango,17025,Tlaquiltenango,33789.0,545.65,-99.0747,18.4991
+Morelos,Tlayacapan,17026,Tlayacapan,19408.0,57.38,-98.975,18.954
+Morelos,Totolapan,17027,Totolapan,12750.0,60.16,-98.918,19.0004
+Morelos,Xochitepec,17028,Xochitepec,73539.0,93.52,-99.2353,18.7619
+Morelos,Yautepec,17029,Yautepec,105780.0,180.15,-99.0524,18.8722
+Morelos,Yecapixtla,17030,Yecapixtla,56083.0,173.74,-98.8568,18.8527
+Morelos,Zacatepec,17031,Zacatepec,36094.0,30.84,-99.2027,18.6557
+Morelos,Zacualpan de Amilpas,17032,Zacualpan de Amilpas,9965.0,53.92,-98.7538,18.8069
+Morelos,Temoac,17033,Temoac,16574.0,37.2,-98.7905,18.7592
+Nayarit,Acaponeta,18001,Acaponeta,37232.0,1430.86,-105.259,22.4648
+Nayarit,Ahuacatlán,18002,Ahuacatlán,15393.0,506.19,-104.5763,21.0411
+Nayarit,Amatlán de Cañas,18003,Amatlán de Cañas,11536.0,519.78,-104.4015,20.8485
+Nayarit,Compostela,18004,Compostela,77436.0,1879.89,-105.0571,21.1318
+Nayarit,Huajicori,18005,Huajicori,12230.0,2242.96,-105.2442,22.7885
+Nayarit,Ixtlán del Río,18006,Ixtlán del Río,29299.0,494.37,-104.307,21.0334
+Nayarit,Jala,18007,Jala,19321.0,504.99,-104.3993,21.1841
+Nayarit,Xalisco,18008,Xalisco,65229.0,537.8,-104.954,21.3937
+Nayarit,Del Nayar,18009,Del Nayar,47550.0,5155.72,-104.6571,22.1291
+Nayarit,Rosamorada,18010,Rosamorada,33567.0,1845.4,-105.2145,22.1177
+Nayarit,Ruíz,18011,Ruiz,24096.0,521.95,-104.9626,21.9911
+Nayarit,San Blas,18012,San Blas,41518.0,1106.86,-105.2063,21.5695
+Nayarit,San Pedro Lagunillas,18013,San Pedro Lagunillas,7683.0,517.09,-104.7488,21.1611
+Nayarit,Santa María del Oro,18014,Santa María del Oro,24911.0,1094.35,-104.5903,21.3565
+Nayarit,Santiago Ixcuintla,18015,Santiago Ixcuintla,93981.0,1737.65,-105.3225,21.8541
+Nayarit,Tecuala,18016,Tecuala,37135.0,1048.67,-105.5197,22.3371
+Nayarit,Tepic,18017,Tepic,425924.0,1606.92,-104.8406,21.6253
+Nayarit,Tuxpan,18018,Tuxpan,30064.0,314.75,-105.3744,21.9616
+Nayarit,La Yesca,18019,La Yesca,13719.0,4328.31,-104.1509,21.5428
+Nayarit,Bahía de Banderas,18020,Bahía de Banderas,187632.0,781.9,-105.2688,20.8478
+Nuevo León,Abasolo,19001,Abasolo,2974.0,46.97,-100.4059,25.9405
+Nuevo León,Agualeguas,19002,Agualeguas,3382.0,982.69,-99.7031,26.2987
+Nuevo León,Los Aldamas,19003,Los Aldamas,1407.0,695.82,-99.2735,26.0915
+Nuevo León,Allende,19004,Allende,35289.0,190.84,-100.0295,25.3014
+Nuevo León,Anáhuac,19005,Anáhuac,18030.0,4546.72,-100.0254,27.3422
+Nuevo León,Apodaca,19006,Apodaca,656464.0,224.45,-100.1874,25.7925
+Nuevo León,Aramberri,19007,Aramberri,14992.0,2694.62,-99.8865,24.2251
+Nuevo León,Bustamante,19008,Bustamante,3661.0,467.55,-100.5618,26.5717
+Nuevo León,Cadereyta Jiménez,19009,Cadereyta Jiménez,122337.0,1143.13,-99.9142,25.5246
+Nuevo León,El Carmen,19010,El Carmen,104478.0,104.47,-100.3569,25.9008
+Nuevo León,Cerralvo,19011,Cerralvo,7340.0,1009.32,-99.7054,26.0723
+Nuevo León,Ciénega de Flores,19012,Ciénega de Flores,68747.0,139.0,-100.1854,25.9775
+Nuevo León,China,19013,China,9930.0,4274.25,-98.9724,25.4802
+Nuevo León,Doctor Arroyo,19014,Doctor Arroyo,36088.0,5065.23,-100.3063,23.8601
+Nuevo León,Doctor Coss,19015,Doctor Coss,1360.0,722.12,-99.0309,25.9641
+Nuevo León,Doctor González,19016,Doctor González,3256.0,615.89,-99.805,25.8493
+Nuevo León,Galeana,19017,Galeana,40903.0,7083.36,-100.3923,24.7605
+Nuevo León,García,19018,García,397205.0,1034.02,-100.6598,25.809
+Nuevo León,San Pedro Garza García,19019,San Pedro Garza García,132169.0,70.92,-100.3748,25.6446
+Nuevo León,General Bravo,19020,General Bravo,5506.0,1892.26,-98.8484,25.8033
+Nuevo León,General Escobedo,19021,General Escobedo,481213.0,149.65,-100.3556,25.8219
+Nuevo León,General Terán,19022,General Terán,14109.0,2483.9,-99.413,25.2759
+Nuevo León,General Treviño,19023,General Treviño,1808.0,388.65,-99.446,26.2126
+Nuevo León,General Zaragoza,19024,General Zaragoza,6282.0,1309.66,-99.7402,23.901
+Nuevo León,General Zuazua,19025,General Zuazua,102149.0,184.85,-100.1348,25.9114
+Nuevo León,Guadalupe,19026,Guadalupe,643143.0,118.86,-100.2056,25.6728
+Nuevo León,Los Herreras,19027,Los Herreras,1959.0,497.51,-99.4142,25.9161
+Nuevo León,Higueras,19028,Higueras,1386.0,444.02,-99.9975,26.0332
+Nuevo León,Hualahuises,19029,Hualahuises,7026.0,128.06,-99.6781,24.8838
+Nuevo León,Iturbide,19030,Iturbide,3298.0,561.71,-99.8487,24.6384
+Nuevo León,Juárez,19031,Juárez,471523.0,247.58,-100.1214,25.6141
+Nuevo León,Lampazos de Naranjo,19032,Lampazos de Naranjo,5351.0,3433.9,-100.4182,27.0508
+Nuevo León,Linares,19033,Linares,84666.0,2514.52,-99.5364,24.8533
+Nuevo León,Marín,19034,Marín,5119.0,265.39,-99.9646,25.8745
+Nuevo León,Melchor Ocampo,19035,Melchor Ocampo,1483.0,208.27,-99.4935,26.0489
+Nuevo León,Mier y Noriega,19036,Mier y Noriega,7652.0,1000.27,-100.1604,23.4179
+Nuevo León,Mina,19037,Mina,6048.0,3867.11,-100.7863,26.2856
+Nuevo León,Montemorelos,19038,Montemorelos,67428.0,1872.82,-99.8084,25.1263
+Nuevo León,Monterrey,19039,Monterrey,1142994.0,325.05,-100.311,25.6446
+Nuevo León,Parás,19040,Parás,906.0,1173.35,-99.6016,26.583
+Nuevo León,Pesquería,19041,Pesquería,147624.0,323.44,-99.9771,25.7368
+Nuevo León,Los Ramones,19042,Los Ramones,5389.0,1343.6,-99.5877,25.6533
+Nuevo León,Rayones,19043,Rayones,2377.0,684.47,-100.1277,25.0658
+Nuevo León,Sabinas Hidalgo,19044,Sabinas Hidalgo,34709.0,1544.23,-100.1493,26.5751
+Nuevo León,Salinas Victoria,19045,Salinas Victoria,86766.0,1670.49,-100.2704,26.1611
+Nuevo León,San Nicolás de los Garza,19046,San Nicolás de los Garza,412199.0,60.26,-100.2707,25.7361
+Nuevo León,Hidalgo,19047,Hidalgo,16086.0,170.91,-100.4532,25.9994
+Nuevo León,Santa Catarina,19048,Santa Catarina,306322.0,917.62,-100.4839,25.5746
+Nuevo León,Santiago,19049,Santiago,46784.0,740.72,-100.2373,25.3849
+Nuevo León,Vallecillo,19050,Vallecillo,1552.0,1768.1,-99.8848,26.6481
+Nuevo León,Villaldama,19051,Villaldama,3573.0,880.94,-100.3481,26.4697
+Oaxaca,Abejones,20001,Abejones,841.0,126.78,-96.6338,17.4902
+Oaxaca,Acatlán de Pérez Figueroa,20002,Acatlán de Pérez Figueroa,45167.0,756.94,-96.5396,18.4522
+Oaxaca,Asunción Cacalotepec,20003,Asunción Cacalotepec,2547.0,76.57,-95.9269,17.0338
+Oaxaca,Asunción Cuyotepeji,20004,Asunción Cuyotepeji,1107.0,83.97,-97.6527,17.9295
+Oaxaca,Asunción Ixtaltepec,20005,Asunción Ixtaltepec,15261.0,661.08,-94.9565,16.662
+Oaxaca,Asunción Nochixtlán,20006,Asunción Nochixtlán,20464.0,344.55,-97.1614,17.4648
+Oaxaca,Asunción Ocotlán,20007,Asunción Ocotlán,2395.0,4.53,-96.7258,16.7629
+Oaxaca,Asunción Tlacolulita,20008,Asunción Tlacolulita,734.0,190.59,-95.7662,16.2261
+Oaxaca,Ayotzintepec,20009,Ayotzintepec,6857.0,158.04,-96.1668,17.7146
+Oaxaca,El Barrio de la Soledad,20010,El Barrio de la Soledad,13474.0,252.92,-95.043,16.7883
+Oaxaca,Calihualá,20011,Calihualá,1402.0,67.9,-98.2539,17.5457
+Oaxaca,Candelaria Loxicha,20012,Candelaria Loxicha,11166.0,181.63,-96.5278,15.8978
+Oaxaca,Ciénega de Zimatlán,20013,Ciénega de Zimatlán,3043.0,10.3,-96.7664,16.8938
+Oaxaca,Ciudad Ixtepec,20014,Ciudad Ixtepec,28082.0,295.05,-95.0893,16.6234
+Oaxaca,Coatecas Altas,20015,Coatecas Altas,5356.0,119.77,-96.6358,16.5141
+Oaxaca,Coicoyán de las Flores,20016,Coicoyán de las Flores,9563.0,126.51,-98.2172,17.216
+Oaxaca,La Compañía,20017,La Compañía,3607.0,104.53,-96.8515,16.5798
+Oaxaca,Concepción Buenavista,20018,Concepción Buenavista,752.0,225.32,-97.4428,17.9903
+Oaxaca,Concepción Pápalo,20019,Concepción Pápalo,2754.0,174.18,-96.8539,17.8677
+Oaxaca,Constancia del Rosario,20020,Constancia del Rosario,4847.0,57.34,-97.9818,17.0477
+Oaxaca,Cosolapa,20021,Cosolapa,14488.0,112.5,-96.6619,18.5799
+Oaxaca,Cosoltepec,20022,Cosoltepec,803.0,112.03,-97.8017,18.138
+Oaxaca,Cuilápam de Guerrero,20023,Cuilápam de Guerrero,26882.0,49.97,-96.8014,17.007
+Oaxaca,Cuyamecalco Villa de Zaragoza,20024,Cuyamecalco Villa de Zaragoza,3644.0,79.37,-96.8573,17.9661
+Oaxaca,Chahuites,20025,Chahuites,11356.0,22.75,-94.2046,16.2739
+Oaxaca,Chalcatongo de Hidalgo,20026,Chalcatongo de Hidalgo,9035.0,133.79,-97.5623,16.9868
+Oaxaca,Chiquihuitlán de Benito Juárez,20027,Chiquihuitlán de Benito Juárez,2179.0,36.1,-96.7487,17.9925
+Oaxaca,Heroica Ciudad de Ejutla de Crespo,20028,Heroica Ciudad de Ejutla de Crespo,23148.0,318.58,-96.7314,16.5966
+Oaxaca,Eloxochitlán de Flores Magón,20029,Eloxochitlán de Flores Magón,4215.0,35.93,-96.8693,18.1946
+Oaxaca,El Espinal,20030,El Espinal,8730.0,56.25,-95.0395,16.4672
+Oaxaca,Tamazulápam del Espíritu Santo,20031,Tamazulápam del Espíritu Santo,7185.0,112.35,-96.0222,17.0373
+Oaxaca,Fresnillo de Trujano,20032,Fresnillo de Trujano,1077.0,61.47,-98.1292,17.9299
+Oaxaca,Guadalupe Etla,20033,Guadalupe Etla,2929.0,4.3,-96.8021,17.1772
+Oaxaca,Guadalupe de Ramírez,20034,Guadalupe de Ramírez,1288.0,30.93,-98.1643,17.7544
+Oaxaca,Guelatao de Juárez,20035,Guelatao de Juárez,657.0,4.52,-96.4991,17.3147
+Oaxaca,Guevea de Humboldt,20036,Guevea de Humboldt,5256.0,281.85,-95.3834,16.8423
+Oaxaca,Mesones Hidalgo,20037,Mesones Hidalgo,4424.0,175.31,-98.0099,16.9223
+Oaxaca,Villa Hidalgo,20038,Villa Hidalgo Yalálag,1885.0,59.18,-96.1602,17.1812
+Oaxaca,Heroica Ciudad de Huajuapan de León,20039,Heroica Ciudad de Huajuapan de León,78313.0,326.87,-97.7983,17.8428
+Oaxaca,Huautepec,20040,Huautepec,6385.0,47.16,-96.7839,18.0727
+Oaxaca,Huautla de Jiménez,20041,Huautla de Jiménez,31710.0,148.44,-96.8,18.1446
+Oaxaca,Ixtlán de Juárez,20042,Ixtlán de Juárez,8385.0,564.11,-96.3413,17.4912
+Oaxaca,Heroica Ciudad de Juchitán de Zaragoza,20043,Heroica Ciudad de Juchitán de Zaragoza,113570.0,914.46,-94.9311,16.3816
+Oaxaca,Loma Bonita,20044,Loma Bonita,40934.0,487.4,-95.8915,18.0132
+Oaxaca,Magdalena Apasco,20045,Magdalena Apazco,7888.0,27.06,-96.8152,17.2472
+Oaxaca,Magdalena Jaltepec,20046,Magdalena Jaltepec,2943.0,235.45,-97.2421,17.2612
+Oaxaca,Santa Magdalena Jicotlán,20047,Santa Magdalena Jicotlán,81.0,26.85,-97.4818,17.8066
+Oaxaca,Magdalena Mixtepec,20048,Magdalena Mixtepec,1433.0,41.16,-96.9088,16.8963
+Oaxaca,Magdalena Ocotlán,20049,Magdalena Ocotlán,1184.0,10.37,-96.715,16.7086
+Oaxaca,Magdalena Peñasco,20050,Magdalena Peñasco,3750.0,85.35,-97.5539,17.2405
+Oaxaca,Magdalena Teitipac,20051,Magdalena Teitipac,4764.0,39.48,-96.5575,16.8902
+Oaxaca,Magdalena Tequisistlán,20052,Magdalena Tequisistlán,5996.0,843.51,-95.6553,16.3478
+Oaxaca,Magdalena Tlacotepec,20053,Magdalena Tlacotepec,1297.0,124.81,-95.2527,16.5108
+Oaxaca,Magdalena Zahuatlán,20054,Magdalena Zahuatlán,404.0,24.91,-97.2249,17.3904
+Oaxaca,Mariscala de Juárez,20055,Mariscala de Juárez,3739.0,144.67,-98.1237,17.8275
+Oaxaca,Mártires de Tacubaya,20056,Mártires de Tacubaya,1446.0,57.73,-98.2368,16.5421
+Oaxaca,Matías Romero Avendaño,20057,Matías Romero Avendaño,38183.0,1359.94,-94.9713,17.1502
+Oaxaca,Mazatlán Villa de Flores,20058,Mazatlán Villa de Flores,12722.0,182.78,-96.9109,18.0294
+Oaxaca,Miahuatlán de Porfirio Díaz,20059,Heroica Ciudad de Miahuatlán de Porfirio Díaz,50375.0,468.99,-96.6461,16.3484
+Oaxaca,Mixistlán de la Reforma,20060,Mixistlán de la Reforma,2487.0,67.93,-96.1041,17.1654
+Oaxaca,Monjas,20061,Monjas,2893.0,22.5,-96.631,16.3732
+Oaxaca,Natividad,20062,Natividad,498.0,2.22,-96.4263,17.3017
+Oaxaca,Nazareno Etla,20063,Nazareno Etla,4293.0,4.3,-96.8294,17.1812
+Oaxaca,Nejapa de Madero,20064,Nejapa de Madero,8494.0,506.15,-95.6747,16.7267
+Oaxaca,Ixpantepec Nieves,20065,Ixpantepec Nieves,1079.0,72.77,-98.0144,17.5042
+Oaxaca,Santiago Niltepec,20066,Santiago Niltepec,5342.0,549.45,-94.5881,16.5198
+Oaxaca,Oaxaca de Juárez,20067,Oaxaca de Juárez,270955.0,89.82,-96.7241,17.1021
+Oaxaca,Ocotlán de Morelos,20068,Ocotlán de Morelos,23751.0,119.9,-96.7034,16.7618
+Oaxaca,La Pe,20069,La Pe,3052.0,26.98,-96.7939,16.6235
+Oaxaca,Pinotepa de Don Luis,20070,Pinotepa de Don Luis,6416.0,67.6,-97.9661,16.4037
+Oaxaca,Pluma Hidalgo,20071,Pluma Hidalgo,3255.0,103.6,-96.4279,15.9194
+Oaxaca,San José del Progreso,20072,San José del Progreso,8059.0,108.8,-96.6651,16.6721
+Oaxaca,Putla Villa de Guerrero,20073,Putla Villa de Guerrero,34652.0,408.15,-97.9049,17.0192
+Oaxaca,Santa Catarina Quioquitani,20074,Santa Catarina Quioquitani,456.0,38.57,-96.2703,16.3092
+Oaxaca,Reforma de Pineda,20075,Reforma de Pineda,2660.0,33.48,-94.4458,16.3925
+Oaxaca,La Reforma,20076,La Reforma,3411.0,187.22,-97.8634,16.6476
+Oaxaca,Reyes Etla,20077,Reyes Etla,4370.0,12.01,-96.8191,17.2099
+Oaxaca,Rojas de Cuauhtémoc,20078,Rojas de Cuauhtémoc,1301.0,12.5,-96.6362,17.0024
+Oaxaca,Salina Cruz,20079,Salina Cruz,84438.0,132.19,-95.2197,16.1934
+Oaxaca,San Agustín Amatengo,20080,San Agustín Amatengo,1593.0,55.78,-96.8138,16.5138
+Oaxaca,San Agustín Atenango,20081,San Agustín Atenango,1871.0,96.78,-97.9934,17.5892
+Oaxaca,San Agustín Chayuco,20082,San Agustín Chayuco,4163.0,151.48,-97.8047,16.4497
+Oaxaca,San Agustín de las Juntas,20083,San Agustín de las Juntas,11391.0,26.07,-96.6856,16.992
+Oaxaca,San Agustín Etla,20084,San Agustín Etla,4168.0,55.32,-96.7183,17.2013
+Oaxaca,San Agustín Loxicha,20085,San Agustín Loxicha,26194.0,336.89,-96.6208,15.9762
+Oaxaca,San Agustín Tlacotepec,20086,San Agustín Tlacotepec,1032.0,51.57,-97.5157,17.1983
+Oaxaca,San Agustín Yatareni,20087,San Agustín Yatareni,5521.0,6.42,-96.6795,17.0807
+Oaxaca,San Andrés Cabecera Nueva,20088,San Andrés Cabecera Nueva,2881.0,261.53,-97.7921,16.8474
+Oaxaca,San Andrés Dinicuiti,20089,San Andrés Dinicuiti,2308.0,99.61,-97.6887,17.6985
+Oaxaca,San Andrés Huaxpaltepec,20090,San Andrés Huaxpaltepec,6234.0,87.93,-97.9175,16.3448
+Oaxaca,San Andrés Huayápam,20091,San Andrés Huayápam,6279.0,27.67,-96.6673,17.1275
+Oaxaca,San Andrés Ixtlahuaca,20092,San Andrés Ixtlahuaca,1776.0,28.91,-96.8649,17.0588
+Oaxaca,San Andrés Lagunas,20093,San Andrés Lagunas,518.0,50.18,-97.5293,17.5895
+Oaxaca,San Andrés Nuxiño,20094,San Andrés Nuxiño,1850.0,64.22,-97.0632,17.234
+Oaxaca,San Andrés Paxtlán,20095,San Andrés Paxtlán,4562.0,57.28,-96.525,16.2117
+Oaxaca,San Andrés Sinaxtla,20096,San Andrés Sinaxtla,756.0,22.68,-97.2961,17.4847
+Oaxaca,San Andrés Solaga,20097,San Andrés Solaga,1771.0,48.79,-96.2233,17.2768
+Oaxaca,San Andrés Teotilálpam,20098,San Andrés Teotilálpam,4233.0,145.98,-96.5995,17.9448
+Oaxaca,San Andrés Tepetlapa,20099,San Andrés Tepetlapa,381.0,14.45,-98.3864,17.6594
+Oaxaca,San Andrés Yaá,20100,San Andrés Yaá,393.0,41.08,-96.1324,17.2903
+Oaxaca,San Andrés Zabache,20101,San Andrés Zabache,748.0,7.08,-96.8606,16.6011
+Oaxaca,San Andrés Zautla,20102,San Andrés Zautla,5326.0,69.61,-96.903,17.1842
+Oaxaca,San Antonino Castillo Velasco,20103,San Antonino Castillo Velasco,6064.0,11.38,-96.6925,16.8139
+Oaxaca,San Antonino el Alto,20104,San Antonino el Alto,2705.0,105.63,-97.045,16.8341
+Oaxaca,San Antonino Monte Verde,20105,San Antonino Monte Verde,7678.0,110.06,-97.744,17.5185
+Oaxaca,San Antonio Acutla,20106,San Antonio Acutla,249.0,16.53,-97.4956,17.7429
+Oaxaca,San Antonio de la Cal,20107,San Antonio de la Cal,26282.0,11.04,-96.6918,17.0241
+Oaxaca,San Antonio Huitepec,20108,San Antonio Huitepec,2936.0,192.03,-97.143,16.9206
+Oaxaca,San Antonio Nanahuatípam,20109,San Antonio Nanahuatípam,1232.0,77.45,-97.1645,18.1462
+Oaxaca,San Antonio Sinicahua,20110,San Antonio Sinicahua,1668.0,29.33,-97.5737,17.1532
+Oaxaca,San Antonio Tepetlapa,20111,San Antonio Tepetlapa,4873.0,69.65,-98.0478,16.5407
+Oaxaca,San Baltazar Chichicápam,20112,San Baltazar Chichicápam,2576.0,92.49,-96.5074,16.7663
+Oaxaca,San Baltazar Loxicha,20113,San Baltazar Loxicha,3169.0,121.32,-96.7962,16.036
+Oaxaca,San Baltazar Yatzachi el Bajo,20114,San Baltazar Yatzachi el Bajo,674.0,30.43,-96.2106,17.2204
+Oaxaca,San Bartolo Coyotepec,20115,San Bartolo Coyotepec,10391.0,31.47,-96.6865,16.9497
+Oaxaca,San Bartolomé Ayautla,20116,San Bartolomé Ayautla,4131.0,57.59,-96.6755,18.0501
+Oaxaca,San Bartolomé Loxicha,20117,San Bartolomé Loxicha,2213.0,156.7,-96.7548,15.9438
+Oaxaca,San Bartolomé Quialana,20118,San Bartolomé Quialana,2389.0,23.96,-96.5001,16.8967
+Oaxaca,San Bartolomé Yucuañe,20119,San Bartolomé Yucuañe,735.0,86.2,-97.4526,17.224
+Oaxaca,San Bartolomé Zoogocho,20120,San Bartolomé Zoogocho,449.0,8.77,-96.2432,17.2453
+Oaxaca,San Bartolo Soyaltepec,20121,San Bartolo Soyaltepec,596.0,75.17,-97.3142,17.5844
+Oaxaca,San Bartolo Yautepec,20122,San Bartolo Yautepec,653.0,93.71,-95.928,16.4255
+Oaxaca,San Bernardo Mixtepec,20123,San Bernardo Mixtepec,2829.0,109.07,-96.9172,16.8444
+Oaxaca,San Blas Atempa,20124,Heroica Villa de San Blas Atempa,19696.0,209.02,-95.1462,16.3579
+Oaxaca,San Carlos Yautepec,20125,San Carlos Yautepec,11662.0,2312.44,-95.9622,16.4147
+Oaxaca,San Cristóbal Amatlán,20126,San Cristóbal Amatlán,5396.0,137.24,-96.383,16.3073
+Oaxaca,San Cristóbal Amoltepec,20127,San Cristóbal Amoltepec,1252.0,31.9,-97.5811,17.2824
+Oaxaca,San Cristóbal Lachirioag,20128,San Cristóbal Lachirioag,1342.0,16.9,-96.1749,17.3514
+Oaxaca,San Cristóbal Suchixtlahuaca,20129,San Cristóbal Suchixtlahuaca,356.0,53.26,-97.3836,17.7254
+Oaxaca,San Dionisio del Mar,20130,San Dionisio del Mar,5180.0,356.11,-94.7405,16.3376
+Oaxaca,San Dionisio Ocotepec,20131,San Dionisio Ocotepec,11411.0,311.42,-96.3021,16.7809
+Oaxaca,San Dionisio Ocotlán,20132,San Dionisio Ocotlán,1380.0,10.11,-96.6642,16.7499
+Oaxaca,San Esteban Atatlahuca,20133,San Esteban Atatlahuca,3934.0,109.59,-97.692,17.0769
+Oaxaca,San Felipe Jalapa de Díaz,20134,San Felipe Jalapa de Díaz,28500.0,134.89,-96.5351,18.0696
+Oaxaca,San Felipe Tejalápam,20135,San Felipe Tejalápam,8231.0,99.7,-96.8852,17.0929
+Oaxaca,San Felipe Usila,20136,San Felipe Usila,12191.0,448.94,-96.5071,17.8203
+Oaxaca,San Francisco Cahuacuá,20137,San Francisco Cahuacuá,3450.0,281.28,-97.3677,16.8581
+Oaxaca,San Francisco Cajonos,20138,San Francisco Cajonos,451.0,44.81,-96.2646,17.1809
+Oaxaca,San Francisco Chapulapa,20139,San Francisco Chapulapa,2195.0,62.65,-96.7452,17.9056
+Oaxaca,San Francisco Chindúa,20140,San Francisco Chindúa,812.0,22.65,-97.3144,17.417
+Oaxaca,San Francisco del Mar,20141,San Francisco del Mar,8710.0,680.53,-94.4704,16.2327
+Oaxaca,San Francisco Huehuetlán,20142,San Francisco Huehuetlán,842.0,14.31,-96.9362,18.1952
+Oaxaca,San Francisco Ixhuatán,20143,San Francisco Ixhuatán,9461.0,213.35,-94.5131,16.3527
+Oaxaca,San Francisco Jaltepetongo,20144,San Francisco Jaltepetongo,1075.0,47.59,-97.2751,17.3465
+Oaxaca,San Francisco Lachigoló,20145,San Francisco Lachigoló,5215.0,11.49,-96.5958,17.0263
+Oaxaca,San Francisco Logueche,20146,San Francisco Logueche,2803.0,40.96,-96.3801,16.3734
+Oaxaca,San Francisco Nuxaño,20147,San Francisco Nuxaño,376.0,22.68,-97.334,17.3633
+Oaxaca,San Francisco Ozolotepec,20148,San Francisco Ozolotepec,2182.0,49.64,-96.2019,16.0934
+Oaxaca,San Francisco Sola,20149,San Francisco Sola,2019.0,107.4,-96.9058,16.5142
+Oaxaca,San Francisco Telixtlahuaca,20150,San Francisco Telixtlahuaca,13856.0,193.59,-96.9281,17.3721
+Oaxaca,San Francisco Teopan,20151,San Francisco Teopan,312.0,86.55,-97.5435,17.8904
+Oaxaca,San Francisco Tlapancingo,20152,San Francisco Tlapancingo,2472.0,99.96,-98.2633,17.4764
+Oaxaca,San Gabriel Mixtepec,20153,San Gabriel Mixtepec,4910.0,179.04,-97.0453,16.0506
+Oaxaca,San Ildefonso Amatlán,20154,San Ildefonso Amatlán,2329.0,61.31,-96.4537,16.2894
+Oaxaca,San Ildefonso Sola,20155,San Ildefonso Sola,1060.0,38.85,-96.956,16.5919
+Oaxaca,San Ildefonso Villa Alta,20156,San Ildefonso Villa Alta,3677.0,94.25,-96.137,17.3738
+Oaxaca,San Jacinto Amilpas,20157,San Jacinto Amilpas,16827.0,4.17,-96.7574,17.0954
+Oaxaca,San Jacinto Tlacotepec,20158,San Jacinto Tlacotepec,2233.0,63.81,-97.366,16.5033
+Oaxaca,San Jerónimo Coatlán,20159,San Jerónimo Coatlán,5537.0,585.75,-96.9696,16.2044
+Oaxaca,San Jerónimo Silacayoapilla,20160,San Jerónimo Silacayoapilla,1429.0,58.71,-97.8689,17.8067
+Oaxaca,San Jerónimo Sosola,20161,San Jerónimo Sosola,2730.0,220.81,-97.0358,17.3905
+Oaxaca,San Jerónimo Taviche,20162,San Jerónimo Taviche,2046.0,72.97,-96.5714,16.7041
+Oaxaca,San Jerónimo Tecóatl,20163,San Jerónimo Tecóatl,1577.0,17.88,-96.929,18.1538
+Oaxaca,San Jorge Nuchita,20164,San Jorge Nuchita,2881.0,55.94,-98.0916,17.6891
+Oaxaca,San José Ayuquila,20165,San José Ayuquila,1629.0,21.89,-97.9722,17.9544
+Oaxaca,San José Chiltepec,20166,San José Chiltepec,11310.0,193.77,-96.1237,17.9147
+Oaxaca,San José del Peñasco,20167,San José del Peñasco,2149.0,28.6,-96.4933,16.2806
+Oaxaca,San José Estancia Grande,20168,San José Estancia Grande,938.0,66.1,-98.2563,16.3778
+Oaxaca,San José Independencia,20169,San José Independencia,4251.0,54.1,-96.6425,18.2576
+Oaxaca,San José Lachiguiri,20170,San José Lachiguiri,3700.0,77.72,-96.335,16.4016
+Oaxaca,San José Tenango,20171,San José Tenango,18102.0,258.7,-96.668,18.1608
+Oaxaca,San Juan Achiutla,20172,San Juan Achiutla,408.0,35.73,-97.5006,17.35
+Oaxaca,San Juan Atepec,20173,San Juan Atepec,1457.0,134.64,-96.4884,17.4641
+Oaxaca,Ánimas Trujano,20174,Ánimas Trujano,4564.0,3.03,-96.7162,16.9873
+Oaxaca,San Juan Bautista Atatlahuca,20175,San Juan Bautista Atatlahuca,1424.0,422.94,-96.7686,17.5889
+Oaxaca,San Juan Bautista Coixtlahuaca,20176,San Juan Bautista Coixtlahuaca,2725.0,287.08,-97.2624,17.7206
+Oaxaca,San Juan Bautista Cuicatlán,20177,San Juan Bautista Cuicatlán,10365.0,498.01,-96.969,17.7412
+Oaxaca,San Juan Bautista Guelache,20178,San Juan Bautista Guelache,6692.0,52.29,-96.7592,17.238
+Oaxaca,San Juan Bautista Jayacatlán,20179,San Juan Bautista Jayacatlán,1447.0,114.78,-96.8075,17.4392
+Oaxaca,San Juan Bautista Lo de Soto,20180,San Juan Bautista Lo de Soto,2344.0,72.37,-98.3438,16.5149
+Oaxaca,San Juan Bautista Suchitepec,20181,San Juan Bautista Suchitepec,453.0,93.59,-97.6433,18.0
+Oaxaca,San Juan Bautista Tlacoatzintepec,20182,San Juan Bautista Tlacoatzintepec,2181.0,50.29,-96.5924,17.873
+Oaxaca,San Juan Bautista Tlachichilco,20183,San Juan Bautista Tlachichilco,1475.0,88.96,-98.3223,17.5902
+Oaxaca,San Juan Bautista Tuxtepec,20184,San Juan Bautista Tuxtepec,159452.0,879.82,-96.0925,18.0286
+Oaxaca,San Juan Cacahuatepec,20185,San Juan Cacahuatepec,8939.0,203.28,-98.1634,16.6417
+Oaxaca,San Juan Cieneguilla,20186,San Juan Cieneguilla,524.0,90.28,-98.2707,17.8654
+Oaxaca,San Juan Coatzóspam,20187,San Juan Coatzóspam,1808.0,66.33,-96.7287,18.0583
+Oaxaca,San Juan Colorado,20188,San Juan Colorado,9609.0,124.4,-97.9107,16.4952
+Oaxaca,San Juan Comaltepec,20189,San Juan Comaltepec,3116.0,98.93,-95.9566,17.329
+Oaxaca,San Juan Cotzocón,20190,San Juan Cotzocón,22444.0,1387.05,-95.4968,17.3183
+Oaxaca,San Juan Chicomezúchil,20191,San Juan Chicomezúchil,296.0,20.45,-96.5073,17.2792
+Oaxaca,San Juan Chilateca,20192,San Juan Chilateca,1522.0,5.22,-96.6717,16.8283
+Oaxaca,San Juan del Estado,20193,San Juan del Estado,2807.0,132.49,-96.7792,17.3294
+Oaxaca,San Juan del Río,20194,San Juan del Río,1372.0,71.58,-96.1613,16.8918
+Oaxaca,San Juan Diuxi,20195,San Juan Diuxi,1056.0,35.02,-97.3897,17.2778
+Oaxaca,San Juan Evangelista Analco,20196,San Juan Evangelista Analco,407.0,16.65,-96.5393,17.4009
+Oaxaca,San Juan Guelavía,20197,San Juan Guelavía,3288.0,31.87,-96.5415,16.9539
+Oaxaca,San Juan Guichicovi,20198,San Juan Guichicovi,29802.0,799.63,-95.1161,17.0492
+Oaxaca,San Juan Ihualtepec,20199,San Juan Ihualtepec,494.0,52.38,-98.2903,17.7643
+Oaxaca,San Juan Juquila Mixes,20200,San Juan Juquila Mixes,3703.0,317.06,-95.891,16.8747
+Oaxaca,San Juan Juquila Vijanos,20201,San Juan Juquila Vijanos,1880.0,56.73,-96.3017,17.324
+Oaxaca,San Juan Lachao,20202,San Juan Lachao,4577.0,210.2,-97.117,16.2093
+Oaxaca,San Juan Lachigalla,20203,San Juan Lachigalla,3538.0,107.79,-96.5458,16.5684
+Oaxaca,San Juan Lajarcia,20204,San Juan Lajarcia,634.0,106.64,-95.9179,16.5114
+Oaxaca,San Juan Lalana,20205,San Juan Lalana,16989.0,696.35,-95.7906,17.4932
+Oaxaca,San Juan de los Cués,20206,San Juan de los Cués,2421.0,119.9,-97.0392,18.0443
+Oaxaca,San Juan Mazatlán,20207,San Juan Mazatlán,19032.0,1632.92,-95.4208,17.132
+Oaxaca,San Juan Mixtepec - Distrito 08 -,20208,San Juan Mixtepec,6941.0,359.36,-97.8559,17.3377
+Oaxaca,San Juan Mixtepec - Distrito 26 -,20209,San Juan Mixtepec,607.0,75.71,-96.3132,16.2467
+Oaxaca,San Juan Ñumí,20210,San Juan Ñumí,5773.0,212.78,-97.7549,17.4261
+Oaxaca,San Juan Ozolotepec,20211,San Juan Ozolotepec,3411.0,207.24,-96.2075,16.1042
+Oaxaca,San Juan Petlapa,20212,San Juan Petlapa,3117.0,188.91,-96.0477,17.4899
+Oaxaca,San Juan Quiahije,20213,San Juan Quiahije,4203.0,204.58,-97.3548,16.3421
+Oaxaca,San Juan Quiotepec,20214,San Juan Quiotepec,2033.0,203.53,-96.6262,17.6627
+Oaxaca,San Juan Sayultepec,20215,San Juan Sayultepec,879.0,14.61,-97.2918,17.4483
+Oaxaca,San Juan Tabaá,20216,San Juan Tabaá,1241.0,19.68,-96.2185,17.3186
+Oaxaca,San Juan Tamazola,20217,San Juan Tamazola,3325.0,360.8,-97.171,17.1164
+Oaxaca,San Juan Teita,20218,San Juan Teita,544.0,71.24,-97.43,17.0774
+Oaxaca,San Juan Teitipac,20219,San Juan Teitipac,2668.0,41.41,-96.5977,16.8945
+Oaxaca,San Juan Tepeuxila,20220,San Juan Tepeuxila,2692.0,255.95,-96.7625,17.7397
+Oaxaca,San Juan Teposcolula,20221,San Juan Teposcolula,1494.0,87.29,-97.4158,17.5873
+Oaxaca,San Juan Yaeé,20222,San Juan Yaeé,1426.0,37.95,-96.28,17.442
+Oaxaca,San Juan Yatzona,20223,San Juan Yatzona,440.0,29.21,-96.1822,17.4105
+Oaxaca,San Juan Yucuita,20224,San Juan Yucuita,643.0,23.47,-97.269,17.5234
+Oaxaca,San Lorenzo,20225,San Lorenzo,5903.0,58.79,-97.8779,16.4112
+Oaxaca,San Lorenzo Albarradas,20226,San Lorenzo Albarradas,2971.0,134.88,-96.2385,16.891
+Oaxaca,San Lorenzo Cacaotepec,20227,San Lorenzo Cacaotepec,18339.0,27.7,-96.8036,17.129
+Oaxaca,San Lorenzo Cuaunecuiltitla,20228,San Lorenzo Cuaunecuiltitla,833.0,9.2,-96.9173,18.2163
+Oaxaca,San Lorenzo Texmelúcan,20229,San Lorenzo Texmelúcan,9148.0,137.86,-97.1865,16.5269
+Oaxaca,San Lorenzo Victoria,20230,San Lorenzo Victoria,932.0,52.14,-98.1238,17.6319
+Oaxaca,San Lucas Camotlán,20231,San Lucas Camotlán,3187.0,101.94,-95.6898,16.9378
+Oaxaca,San Lucas Ojitlán,20232,San Lucas Ojitlán,22185.0,456.34,-96.3625,18.0342
+Oaxaca,San Lucas Quiaviní,20233,San Lucas Quiaviní,1720.0,51.95,-96.4535,16.8793
+Oaxaca,San Lucas Zoquiápam,20234,San Lucas Zoquiápam,7163.0,65.16,-96.9159,18.1123
+Oaxaca,San Luis Amatlán,20235,San Luis Amatlán,3829.0,289.98,-96.4789,16.4533
+Oaxaca,San Marcial Ozolotepec,20236,San Marcial Ozolotepec,1372.0,53.96,-96.404,16.0406
+Oaxaca,San Marcos Arteaga,20237,San Marcos Arteaga,1568.0,128.3,-97.9038,17.7375
+Oaxaca,San Martín de los Cansecos,20238,Heroico San Martín de los Cansecos,994.0,8.34,-96.7261,16.6561
+Oaxaca,San Martín Huamelúlpam,20239,San Martín Huamelúlpam,1000.0,42.91,-97.609,17.3963
+Oaxaca,San Martín Itunyoso,20240,San Martín Itunyoso,2749.0,63.95,-97.8558,17.2174
+Oaxaca,San Martín Lachilá,20241,San Martín Lachilá,1034.0,10.78,-96.8542,16.6164
+Oaxaca,San Martín Peras,20242,San Martín Peras,12436.0,243.5,-98.245,17.3617
+Oaxaca,San Martín Tilcajete,20243,San Martín Tilcajete,1975.0,24.31,-96.6919,16.8757
+Oaxaca,San Martín Toxpalan,20244,San Martín Toxpalan,3934.0,64.31,-97.0309,18.1074
+Oaxaca,San Martín Zacatepec,20245,San Martín Zacatepec,1324.0,43.48,-98.071,17.8165
+Oaxaca,San Mateo Cajonos,20246,San Mateo Cajonos,611.0,14.73,-96.197,17.153
+Oaxaca,Capulálpam de Méndez,20247,Capulálpam de Méndez,1619.0,37.28,-96.4209,17.318
+Oaxaca,San Mateo del Mar,20248,San Mateo del Mar,15571.0,90.04,-95.0456,16.2093
+Oaxaca,San Mateo Yoloxochitlán,20249,San Mateo Yoloxochitlán,3831.0,7.14,-96.869,18.1412
+Oaxaca,San Mateo Etlatongo,20250,San Mateo Etlatongo,1239.0,23.58,-97.2629,17.4226
+Oaxaca,San Mateo Nejápam,20251,San Mateo Nejápam,1217.0,64.18,-98.4214,17.6469
+Oaxaca,San Mateo Peñasco,20252,San Mateo Peñasco,2384.0,56.07,-97.4948,17.145
+Oaxaca,San Mateo Piñas,20253,San Mateo Piñas,2021.0,162.34,-96.3388,15.9717
+Oaxaca,San Mateo Río Hondo,20254,San Mateo Río Hondo,3207.0,211.86,-96.5252,16.1213
+Oaxaca,San Mateo Sindihui,20255,San Mateo Sindihui,1977.0,142.03,-97.3711,17.004
+Oaxaca,San Mateo Tlapiltepec,20256,San Mateo Tlapiltepec,229.0,24.49,-97.4295,17.8051
+Oaxaca,San Melchor Betaza,20257,San Melchor Betaza,1052.0,34.19,-96.1508,17.2459
+Oaxaca,San Miguel Achiutla,20258,San Miguel Achiutla,698.0,67.81,-97.4735,17.3066
+Oaxaca,San Miguel Ahuehuetitlán,20259,San Miguel Ahuehuetitlán,2142.0,86.42,-98.3321,17.6829
+Oaxaca,San Miguel Aloápam,20260,San Miguel Aloápam,2191.0,142.58,-96.7043,17.4339
+Oaxaca,San Miguel Amatitlán,20261,San Miguel Amatitlán,6932.0,179.81,-98.0194,17.8867
+Oaxaca,San Miguel Amatlán,20262,San Miguel Amatlán,991.0,61.05,-96.4564,17.2002
+Oaxaca,San Miguel Coatlán,20263,San Miguel Coatlán,3184.0,123.89,-96.6801,16.1666
+Oaxaca,San Miguel Chicahua,20264,San Miguel Chicahua,2169.0,61.76,-97.1982,17.6268
+Oaxaca,San Miguel Chimalapa,20265,San Miguel Chimalapa,6711.0,1188.28,-94.4099,16.6525
+Oaxaca,San Miguel del Puerto,20266,San Miguel del Puerto,8551.0,521.1,-96.0962,15.9452
+Oaxaca,San Miguel del Río,20267,San Miguel del Río,245.0,10.68,-96.5744,17.3275
+Oaxaca,San Miguel Ejutla,20268,San Miguel Ejutla,1149.0,10.78,-96.7366,16.5962
+Oaxaca,San Miguel el Grande,20269,San Miguel el Grande,4313.0,103.61,-97.6159,17.0786
+Oaxaca,San Miguel Huautla,20270,San Miguel Huautla,1311.0,65.18,-97.1462,17.7544
+Oaxaca,San Miguel Mixtepec,20271,San Miguel Mixtepec,3194.0,73.13,-96.9479,16.7576
+Oaxaca,San Miguel Panixtlahuaca,20272,San Miguel Panixtlahuaca,6252.0,144.68,-97.4005,16.2387
+Oaxaca,San Miguel Peras,20273,San Miguel Peras,3818.0,155.76,-97.0121,16.9286
+Oaxaca,San Miguel Piedras,20274,San Miguel Piedras,1328.0,65.7,-97.2164,16.9811
+Oaxaca,San Miguel Quetzaltepec,20275,San Miguel Quetzaltepec,7286.0,208.43,-95.7802,16.9757
+Oaxaca,San Miguel Santa Flor,20276,San Miguel Santa Flor,691.0,19.88,-96.7977,17.9199
+Oaxaca,Villa Sola de Vega,20277,Villa Sola de Vega,12350.0,976.3,-97.0582,16.5132
+Oaxaca,San Miguel Soyaltepec,20278,San Miguel Soyaltepec,38682.0,745.85,-96.4391,18.2525
+Oaxaca,San Miguel Suchixtepec,20279,San Miguel Suchixtepec,2932.0,69.79,-96.4584,16.0802
+Oaxaca,Villa Talea de Castro,20280,Villa Talea de Castro,2011.0,61.27,-96.2318,17.3674
+Oaxaca,San Miguel Tecomatlán,20281,San Miguel Tecomatlán,305.0,19.74,-97.2911,17.3789
+Oaxaca,San Miguel Tenango,20282,San Miguel Tenango,653.0,206.25,-95.5478,16.2319
+Oaxaca,San Miguel Tequixtepec,20283,San Miguel Tequixtepec,1044.0,162.7,-97.3149,17.8242
+Oaxaca,San Miguel Tilquiápam,20284,San Miguel Tilquiápam,3141.0,71.3,-96.5644,16.7756
+Oaxaca,San Miguel Tlacamama,20285,San Miguel Tlacamama,3668.0,104.1,-98.1083,16.4405
+Oaxaca,San Miguel Tlacotepec,20286,San Miguel Tlacotepec,3100.0,55.76,-98.0107,17.4423
+Oaxaca,San Miguel Tulancingo,20287,San Miguel Tulancingo,307.0,46.85,-97.446,17.7537
+Oaxaca,San Miguel Yotao,20288,San Miguel Yotao,585.0,39.33,-96.3534,17.3481
+Oaxaca,San Nicolás,20289,San Nicolás,1214.0,29.66,-96.7447,16.431
+Oaxaca,San Nicolás Hidalgo,20290,San Nicolás Hidalgo,1043.0,11.38,-98.1326,17.7763
+Oaxaca,San Pablo Coatlán,20291,San Pablo Coatlán,4308.0,188.54,-96.79,16.1703
+Oaxaca,San Pablo Cuatro Venados,20292,San Pablo Cuatro Venados,1510.0,74.03,-96.8902,16.982
+Oaxaca,San Pablo Etla,20293,San Pablo Etla,17116.0,44.51,-96.7337,17.1637
+Oaxaca,San Pablo Huitzo,20294,San Pablo Huitzo,7035.0,101.83,-96.8736,17.3097
+Oaxaca,San Pablo Huixtepec,20295,San Pablo Huixtepec,10020.0,43.45,-96.8066,16.818
+Oaxaca,San Pablo Macuiltianguis,20296,San Pablo Macuiltianguis,955.0,150.08,-96.5216,17.5217
+Oaxaca,San Pablo Tijaltepec,20297,San Pablo Tijaltepec,2751.0,117.89,-97.4713,17.0075
+Oaxaca,San Pablo Villa de Mitla,20298,San Pablo Villa de Mitla,13587.0,281.38,-96.2949,16.9688
+Oaxaca,San Pablo Yaganiza,20299,San Pablo Yaganiza,1125.0,35.54,-96.2172,17.1251
+Oaxaca,San Pedro Amuzgos,20300,San Pedro Amuzgos,6632.0,121.86,-98.0837,16.6775
+Oaxaca,San Pedro Apóstol,20301,San Pedro Apóstol,1594.0,8.91,-96.734,16.7413
+Oaxaca,San Pedro Atoyac,20302,San Pedro Atoyac,4559.0,74.6,-97.9695,16.5188
+Oaxaca,San Pedro Cajonos,20303,San Pedro Cajonos,1081.0,2.82,-96.2621,17.1634
+Oaxaca,San Pedro Coxcaltepec Cántaros,20304,San Pedro Coxcaltepec Cántaros,716.0,94.99,-97.1098,17.5212
+Oaxaca,San Pedro Comitancillo,20305,San Pedro Comitancillo,4333.0,46.96,-95.1665,16.4636
+Oaxaca,San Pedro el Alto,20306,San Pedro el Alto,4654.0,74.73,-96.4717,16.0158
+Oaxaca,San Pedro Huamelula,20307,San Pedro Huamelula,9735.0,696.59,-95.7824,15.9742
+Oaxaca,San Pedro Huilotepec,20308,San Pedro Huilotepec,3307.0,26.59,-95.1475,16.2429
+Oaxaca,San Pedro Ixcatlán,20309,San Pedro Ixcatlán,10368.0,102.2,-96.5515,18.1591
+Oaxaca,San Pedro Ixtlahuaca,20310,San Pedro Ixtlahuaca,14552.0,25.8,-96.8227,17.0517
+Oaxaca,San Pedro Jaltepetongo,20311,San Pedro Jaltepetongo,483.0,51.71,-97.0266,17.6868
+Oaxaca,San Pedro Jicayán,20312,San Pedro Jicayán,11279.0,85.44,-98.0421,16.4695
+Oaxaca,San Pedro Jocotipac,20313,San Pedro Jocotipac,730.0,69.66,-97.0715,17.7593
+Oaxaca,San Pedro Juchatengo,20314,San Pedro Juchatengo,1755.0,58.44,-97.1091,16.3192
+Oaxaca,San Pedro Mártir,20315,San Pedro Mártir,1899.0,7.6,-96.7043,16.7483
+Oaxaca,San Pedro Mártir Quiechapa,20316,San Pedro Mártir Quiechapa,738.0,121.44,-96.2536,16.4422
+Oaxaca,San Pedro Mártir Yucuxaco,20317,San Pedro Mártir Yucuxaco,1257.0,82.15,-97.6438,17.4501
+Oaxaca,San Pedro Mixtepec - Distrito 22 -,20318,San Pedro Mixtepec,49780.0,326.62,-97.0696,15.9496
+Oaxaca,San Pedro Mixtepec - Distrito 26 -,20319,San Pedro Mixtepec,972.0,155.17,-96.2096,16.2188
+Oaxaca,San Pedro Molinos,20320,San Pedro Molinos,706.0,26.49,-97.5518,17.1039
+Oaxaca,San Pedro Nopala,20321,San Pedro Nopala,751.0,109.96,-97.5769,17.8105
+Oaxaca,San Pedro Ocopetatillo,20322,San Pedro Ocopetatillo,786.0,6.62,-96.9113,18.1834
+Oaxaca,San Pedro Ocotepec,20323,San Pedro Ocotepec,2404.0,42.25,-95.8408,16.9718
+Oaxaca,San Pedro Pochutla,20324,San Pedro Pochutla,48204.0,447.13,-96.4129,15.7891
+Oaxaca,San Pedro Quiatoni,20325,San Pedro Quiatoni,11930.0,566.04,-96.0344,16.7673
+Oaxaca,San Pedro Sochiápam,20326,San Pedro Sochiápam,5052.0,152.72,-96.6409,17.8195
+Oaxaca,San Pedro Tapanatepec,20327,San Pedro Tapanatepec,15479.0,997.14,-94.2151,16.2806
+Oaxaca,San Pedro Taviche,20328,San Pedro Taviche,1441.0,98.73,-96.534,16.6439
+Oaxaca,San Pedro Teozacoalco,20329,San Pedro Teozacoalco,1153.0,93.31,-97.2748,16.9957
+Oaxaca,San Pedro Teutila,20330,San Pedro Teutila,4296.0,149.14,-96.6287,17.9903
+Oaxaca,San Pedro Tidaá,20331,San Pedro Tidaá,982.0,46.1,-97.3913,17.3373
+Oaxaca,San Pedro Topiltepec,20332,San Pedro Topiltepec,373.0,32.93,-97.3574,17.4552
+Oaxaca,San Pedro Totolápam,20333,San Pedro Totolápam,3294.0,403.13,-96.2292,16.6628
+Oaxaca,Villa de Tututepec de Melchor Ocampo,20334,Villa de Tututepec,50541.0,1220.98,-97.5374,16.0776
+Oaxaca,San Pedro Yaneri,20335,San Pedro Yaneri,867.0,28.24,-96.3807,17.4231
+Oaxaca,San Pedro Yólox,20336,San Pedro Yólox,1697.0,165.91,-96.4795,17.6334
+Oaxaca,San Pedro y San Pablo Ayutla,20337,San Pedro y San Pablo Ayutla,5616.0,172.25,-96.135,17.0217
+Oaxaca,Villa de Etla,20338,Villa de Etla,10361.0,8.28,-96.7932,17.1952
+Oaxaca,San Pedro y San Pablo Teposcolula,20339,San Pedro y San Pablo Teposcolula,4353.0,179.36,-97.5064,17.5079
+Oaxaca,San Pedro y San Pablo Tequixtepec,20340,San Pedro y San Pablo Tequixtepec,1747.0,180.81,-97.7063,18.0885
+Oaxaca,San Pedro Yucunama,20341,San Pedro Yucunama,241.0,29.92,-97.4809,17.5772
+Oaxaca,San Raymundo Jalpan,20342,San Raymundo Jalpan,4105.0,8.25,-96.7547,16.982
+Oaxaca,San Sebastián Abasolo,20343,San Sebastián Abasolo,1999.0,15.42,-96.6033,16.9847
+Oaxaca,San Sebastián Coatlán,20344,San Sebastián Coatlán,2809.0,207.63,-96.8713,16.0885
+Oaxaca,San Sebastián Ixcapa,20345,San Sebastián Ixcapa,4188.0,98.61,-98.1495,16.5259
+Oaxaca,San Sebastián Nicananduta,20346,San Sebastián Nicananduta,1542.0,44.22,-97.6744,17.52
+Oaxaca,San Sebastián Río Hondo,20347,San Sebastián Río Hondo,4202.0,106.55,-96.4234,16.2051
+Oaxaca,San Sebastián Tecomaxtlahuaca,20348,San Sebastián Tecomaxtlahuaca,8192.0,231.7,-98.0936,17.3452
+Oaxaca,San Sebastián Teitipac,20349,San Sebastián Teitipac,2189.0,30.59,-96.6334,16.9518
+Oaxaca,San Sebastián Tutla,20350,San Sebastián Tutla,16878.0,7.35,-96.676,17.0458
+Oaxaca,San Simón Almolongas,20351,San Simón Almolongas,2802.0,50.95,-96.7265,16.4019
+Oaxaca,San Simón Zahuatlán,20352,San Simón Zahuatlán,4940.0,46.24,-97.9981,17.8354
+Oaxaca,Santa Ana,20353,Santa Ana,2406.0,54.94,-96.7303,16.3343
+Oaxaca,Santa Ana Ateixtlahuaca,20354,Santa Ana Ateixtlahuaca,477.0,15.08,-96.8885,18.2247
+Oaxaca,Santa Ana Cuauhtémoc,20355,Santa Ana Cuauhtémoc,681.0,41.4,-96.8012,17.9898
+Oaxaca,Santa Ana del Valle,20356,Santa Ana del Valle,2179.0,27.97,-96.4654,17.0115
+Oaxaca,Santa Ana Tavela,20357,Santa Ana Tavela,848.0,172.93,-95.8838,16.6043
+Oaxaca,Santa Ana Tlapacoyan,20358,Santa Ana Tlapacoyan,1958.0,46.82,-96.8616,16.7431
+Oaxaca,Santa Ana Yareni,20359,Santa Ana Yareni,637.0,46.52,-96.6221,17.3962
+Oaxaca,Santa Ana Zegache,20360,Santa Ana Zegache,3981.0,26.89,-96.7319,16.8364
+Oaxaca,Santa Catalina Quierí,20361,Santa Catalina Quierí,825.0,51.37,-96.2417,16.3296
+Oaxaca,Santa Catarina Cuixtla,20362,Santa Catarina Cuixtla,1495.0,25.66,-96.6482,16.2949
+Oaxaca,Santa Catarina Ixtepeji,20363,Santa Catarina Ixtepeji,2675.0,220.79,-96.5771,17.2138
+Oaxaca,Santa Catarina Juquila,20364,Santa Catarina Juquila,18654.0,640.0,-97.2962,16.1773
+Oaxaca,Santa Catarina Lachatao,20365,Santa Catarina Lachatao,1059.0,101.43,-96.4985,17.1805
+Oaxaca,Santa Catarina Loxicha,20366,Santa Catarina Loxicha,3676.0,127.05,-96.7188,16.071
+Oaxaca,Santa Catarina Mechoacán,20367,Santa Catarina Mechoacán,4582.0,51.39,-97.8391,16.3397
+Oaxaca,Santa Catarina Minas,20368,Santa Catarina Minas,2067.0,36.45,-96.6127,16.7915
+Oaxaca,Santa Catarina Quiané,20369,Santa Catarina Quiané,2193.0,20.75,-96.7321,16.8834
+Oaxaca,Santa Catarina Tayata,20370,Santa Catarina Tayata,662.0,38.72,-97.5514,17.3347
+Oaxaca,Santa Catarina Ticuá,20371,Santa Catarina Ticuá,986.0,29.88,-97.5344,17.0618
+Oaxaca,Santa Catarina Yosonotú,20372,Santa Catarina Yosonotú,1316.0,38.41,-97.6727,17.0078
+Oaxaca,Santa Catarina Zapoquila,20373,Santa Catarina Zapoquila,403.0,118.71,-97.5566,18.0208
+Oaxaca,Santa Cruz Acatepec,20374,Santa Cruz Acatepec,1645.0,7.12,-96.883,18.1575
+Oaxaca,Santa Cruz Amilpas,20375,Santa Cruz Amilpas,13200.0,2.28,-96.6851,17.0486
+Oaxaca,Santa Cruz de Bravo,20376,Santa Cruz de Bravo,365.0,18.44,-98.2153,17.5706
+Oaxaca,Santa Cruz Itundujia,20377,Santa Cruz Itundujia,10860.0,565.93,-97.6814,16.7282
+Oaxaca,Santa Cruz Mixtepec,20378,Santa Cruz Mixtepec,3720.0,47.02,-96.9053,16.79
+Oaxaca,Santa Cruz Nundaco,20379,Santa Cruz Nundaco,2951.0,43.71,-97.7183,17.1549
+Oaxaca,Santa Cruz Papalutla,20380,Santa Cruz Papalutla,2242.0,14.82,-96.5838,16.9525
+Oaxaca,Santa Cruz Tacache de Mina,20381,Santa Cruz Tacache de Mina,2940.0,27.64,-98.1644,17.8214
+Oaxaca,Santa Cruz Tacahua,20382,Santa Cruz Tacahua,1182.0,47.58,-97.4624,16.9181
+Oaxaca,Santa Cruz Tayata,20383,Santa Cruz Tayata,595.0,21.85,-97.5679,17.3767
+Oaxaca,Santa Cruz Xitla,20384,Santa Cruz Xitla,4794.0,57.08,-96.6781,16.3373
+Oaxaca,Santa Cruz Xoxocotlán,20385,Santa Cruz Xoxocotlán,100402.0,41.45,-96.7464,17.0175
+Oaxaca,Santa Cruz Zenzontepec,20386,Santa Cruz Zenzontepec,19079.0,485.44,-97.4848,16.4693
+Oaxaca,Santa Gertrudis,20387,Santa Gertrudis,2891.0,30.47,-96.7932,16.7817
+Oaxaca,Santa Inés del Monte,20388,Santa Inés del Monte,2809.0,49.27,-96.8546,16.9217
+Oaxaca,Santa Inés Yatzeche,20389,Santa Inés Yatzeche,908.0,2.42,-96.7589,16.8058
+Oaxaca,Santa Lucía del Camino,20390,Santa Lucía del Camino,50362.0,9.47,-96.699,17.0633
+Oaxaca,Santa Lucía Miahuatlán,20391,Santa Lucía Miahuatlán,3375.0,70.21,-96.6207,16.1808
+Oaxaca,Santa Lucía Monteverde,20392,Santa Lucía Monteverde,6726.0,156.89,-97.7321,16.9432
+Oaxaca,Santa Lucía Ocotlán,20393,Santa Lucía Ocotlán,4173.0,11.71,-96.6687,16.7247
+Oaxaca,Santa María Alotepec,20394,Santa María Alotepec,2796.0,98.86,-95.8465,17.0792
+Oaxaca,Santa María Apazco,20395,Santa María Apazco,1629.0,80.77,-97.0802,17.6247
+Oaxaca,Santa María la Asunción,20396,Santa María la Asunción,3259.0,7.62,-96.8173,18.1034
+Oaxaca,Heroica Ciudad de Tlaxiaco,20397,Heroica Ciudad de Tlaxiaco,40123.0,347.65,-97.6914,17.2314
+Oaxaca,Ayoquezco de Aldama,20398,Ayoquezco de Aldama,4874.0,104.77,-96.8921,16.6775
+Oaxaca,Santa María Atzompa,20399,Santa María Atzompa,41921.0,31.4,-96.7864,17.0882
+Oaxaca,Santa María Camotlán,20400,Santa María Camotlán,1713.0,95.46,-97.65,17.8696
+Oaxaca,Santa María Colotepec,20401,Santa María Colotepec,27046.0,416.22,-96.9222,15.8619
+Oaxaca,Santa María Cortijo,20402,Santa María Cortijo,1067.0,81.61,-98.3127,16.4289
+Oaxaca,Santa María Coyotepec,20403,Santa María Coyotepec,3751.0,6.56,-96.7102,16.9706
+Oaxaca,Santa María Chachoápam,20404,Santa María Chachoápam,761.0,62.02,-97.2606,17.5658
+Oaxaca,Villa de Chilapa de Díaz,20405,Villa de Chilapa de Díaz,1815.0,175.51,-97.638,17.5938
+Oaxaca,Santa María Chilchotla,20406,Santa María Chilchotla,21469.0,284.45,-96.7462,18.2931
+Oaxaca,Santa María Chimalapa,20407,Santa María Chimalapa,9578.0,4562.28,-94.3886,16.9469
+Oaxaca,Santa María del Rosario,20408,Santa María del Rosario,499.0,25.29,-97.6051,17.3437
+Oaxaca,Santa María del Tule,20409,Santa María del Tule,8939.0,16.86,-96.6343,17.0292
+Oaxaca,Santa María Ecatepec,20410,Santa María Ecatepec,3418.0,542.1,-95.8651,16.2334
+Oaxaca,Santa María Guelacé,20411,Santa María Guelacé,908.0,7.4,-96.6128,16.9928
+Oaxaca,Santa María Guienagati,20412,Santa María Guienagati,3178.0,390.57,-95.3519,16.7367
+Oaxaca,Santa María Huatulco,20413,Santa María Huatulco,50862.0,514.93,-96.2232,15.7961
+Oaxaca,Santa María Huazolotitlán,20414,Santa María Huazolotitlán,11995.0,276.62,-97.9264,16.2086
+Oaxaca,Santa María Ipalapa,20415,Santa María Ipalapa,4878.0,167.94,-97.9983,16.6149
+Oaxaca,Santa María Ixcatlán,20416,Santa María Ixcatlán,461.0,177.86,-97.1584,17.8504
+Oaxaca,Santa María Jacatepec,20417,Santa María Jacatepec,9682.0,325.33,-96.1316,17.8499
+Oaxaca,Santa María Jalapa del Marqués,20418,Santa María Jalapa del Marqués,11735.0,732.05,-95.4742,16.5158
+Oaxaca,Santa María Jaltianguis,20419,Santa María Jaltianguis,592.0,54.08,-96.5417,17.3627
+Oaxaca,Santa María Lachixío,20420,Santa María Lachixío,1679.0,49.8,-97.0409,16.7376
+Oaxaca,Santa María Mixtequilla,20421,Santa María Mixtequilla,4690.0,148.32,-95.2755,16.4247
+Oaxaca,Santa María Nativitas,20422,Santa María Nativitas,603.0,43.23,-97.3324,17.6463
+Oaxaca,Santa María Nduayaco,20423,Santa María Nduayaco,453.0,77.07,-97.5014,17.4077
+Oaxaca,Santa María Ozolotepec,20424,Santa María Ozolotepec,3793.0,145.79,-96.3493,16.0991
+Oaxaca,Santa María Pápalo,20425,Santa María Pápalo,2058.0,55.97,-96.7838,17.8073
+Oaxaca,Santa María Peñoles,20426,Santa María Peñoles,8967.0,233.99,-97.0334,17.0484
+Oaxaca,Santa María Petapa,20427,Santa María Petapa,16706.0,156.25,-95.072,16.8846
+Oaxaca,Santa María Quiegolani,20428,Santa María Quiegolani,2224.0,161.28,-96.0519,16.3045
+Oaxaca,Santa María Sola,20429,Santa María Sola,1516.0,52.21,-97.0299,16.5609
+Oaxaca,Santa María Tataltepec,20430,Santa María Tataltepec,317.0,37.18,-97.3953,17.1375
+Oaxaca,Santa María Tecomavaca,20431,Santa María Tecomavaca,1830.0,372.48,-97.099,17.9536
+Oaxaca,Santa María Temaxcalapa,20432,Santa María Temaxcalapa,903.0,13.23,-96.1581,17.379
+Oaxaca,Santa María Temaxcaltepec,20433,Santa María Temaxcaltepec,2694.0,34.84,-97.181,16.1648
+Oaxaca,Santa María Teopoxco,20434,Santa María Teopoxco,3985.0,36.85,-96.9716,18.1742
+Oaxaca,Santa María Tepantlali,20435,Santa María Tepantlali,3576.0,84.76,-95.9891,16.9513
+Oaxaca,Santa María Texcatitlán,20436,Santa María Texcatitlán,896.0,35.56,-97.0505,17.7224
+Oaxaca,Santa María Tlahuitoltepec,20437,Santa María Tlahuitoltepec,9653.0,153.57,-96.0537,17.1143
+Oaxaca,Santa María Tlalixtac,20438,Santa María Tlalixtac,1839.0,24.2,-96.7371,17.9214
+Oaxaca,Santa María Tonameca,20439,Santa María Tonameca,25347.0,524.21,-96.6818,15.7727
+Oaxaca,Santa María Totolapilla,20440,Santa María Totolapilla,812.0,114.39,-95.6153,16.6229
+Oaxaca,Santa María Xadani,20441,Santa María Xadani,9234.0,86.36,-95.0263,16.3635
+Oaxaca,Santa María Yalina,20442,Santa María Yalina,250.0,48.41,-96.2963,17.2711
+Oaxaca,Santa María Yavesía,20443,Santa María Yavesía,434.0,87.89,-96.4114,17.2012
+Oaxaca,Santa María Yolotepec,20444,Santa María Yolotepec,481.0,17.98,-97.4603,16.8822
+Oaxaca,Santa María Yosoyúa,20445,Santa María Yosoyúa,1699.0,33.7,-97.5,17.1074
+Oaxaca,Santa María Yucuhiti,20446,Santa María Yucuhiti,6008.0,73.26,-97.8033,17.0351
+Oaxaca,Santa María Zacatepec,20447,Santa María Zacatepec,17100.0,502.51,-97.9737,16.7787
+Oaxaca,Santa María Zaniza,20448,Santa María Zaniza,2469.0,158.06,-97.3591,16.6428
+Oaxaca,Santa María Zoquitlán,20449,Santa María Zoquitlán,3294.0,417.11,-96.3704,16.559
+Oaxaca,Santiago Amoltepec,20450,Santiago Amoltepec,13855.0,207.98,-97.5208,16.6316
+Oaxaca,Santiago Apoala,20451,Santiago Apoala,1019.0,86.09,-97.1362,17.6497
+Oaxaca,Santiago Apóstol,20452,Santiago Apóstol,4421.0,17.67,-96.7273,16.7962
+Oaxaca,Santiago Astata,20453,Santiago Astata,3918.0,186.68,-95.6121,15.9776
+Oaxaca,Santiago Atitlán,20454,Santiago Atitlán,3556.0,71.04,-95.9217,17.0963
+Oaxaca,Santiago Ayuquililla,20455,Santiago Ayuquililla,2904.0,90.13,-97.9743,17.9195
+Oaxaca,Santiago Cacaloxtepec,20456,Santiago Cacaloxtepec,1667.0,38.83,-97.7344,17.7311
+Oaxaca,Santiago Camotlán,20457,Santiago Camotlán,3346.0,313.11,-96.1665,17.5275
+Oaxaca,Santiago Comaltepec,20458,Santiago Comaltepec,1157.0,204.78,-96.3946,17.6159
+Oaxaca,Santiago Chazumba,20459,Villa de Santiago Chazumba,4877.0,326.08,-97.7194,18.1999
+Oaxaca,Santiago Choápam,20460,Santiago Choápam,5242.0,312.11,-95.924,17.3709
+Oaxaca,Santiago del Río,20461,Santiago del Río,527.0,38.55,-98.1014,17.4308
+Oaxaca,Santiago Huajolotitlán,20462,Santiago Huajolotitlán,4600.0,111.03,-97.6891,17.8035
+Oaxaca,Santiago Huauclilla,20463,Santiago Huauclilla,525.0,101.09,-97.047,17.4863
+Oaxaca,Santiago Ihuitlán Plumas,20464,Santiago Ihuitlán Plumas,341.0,46.32,-97.4483,17.8811
+Oaxaca,Santiago Ixcuintepec,20465,Santiago Ixcuintepec,1636.0,122.49,-95.5821,16.9277
+Oaxaca,Santiago Ixtayutla,20466,Santiago Ixtayutla,13880.0,457.6,-97.6983,16.5382
+Oaxaca,Santiago Jamiltepec,20467,Santiago Jamiltepec,19112.0,640.56,-97.7853,16.202
+Oaxaca,Santiago Jocotepec,20468,Santiago Jocotepec,14198.0,620.85,-95.9826,17.6557
+Oaxaca,Santiago Juxtlahuaca,20469,Santiago Juxtlahuaca,34735.0,776.71,-98.0188,17.1942
+Oaxaca,Santiago Lachiguiri,20470,Santiago Lachiguiri,4394.0,434.43,-95.5266,16.773
+Oaxaca,Santiago Lalopa,20471,Santiago Lalopa,431.0,25.69,-96.2506,17.4145
+Oaxaca,Santiago Laollaga,20472,Santiago Laollaga,3361.0,263.98,-95.2611,16.6231
+Oaxaca,Santiago Laxopa,20473,Santiago Laxopa,1291.0,117.67,-96.3259,17.2004
+Oaxaca,Santiago Llano Grande,20474,Santiago Llano Grande,3440.0,110.75,-98.2608,16.4854
+Oaxaca,Santiago Matatlán,20475,Santiago Matatlán,10175.0,184.43,-96.4227,16.8298
+Oaxaca,Santiago Miltepec,20476,Santiago Miltepec,421.0,51.92,-97.7196,17.9817
+Oaxaca,Santiago Minas,20477,Santiago Minas,1327.0,198.85,-97.2663,16.4395
+Oaxaca,Santiago Nacaltepec,20478,Santiago Nacaltepec,1599.0,205.13,-96.912,17.5233
+Oaxaca,Santiago Nejapilla,20479,Santiago Nejapilla,174.0,20.52,-97.387,17.4284
+Oaxaca,Santiago Nundiche,20480,Santiago Nundiche,1351.0,71.56,-97.7013,17.3351
+Oaxaca,Santiago Nuyoó,20481,Santiago Nuyoó,1898.0,58.28,-97.7598,17.0065
+Oaxaca,Santiago Suchilquitongo,20483,Santiago Suchilquitongo,10886.0,95.79,-96.9104,17.2313
+Oaxaca,Santiago Tamazola,20484,Santiago Tamazola,4458.0,201.8,-98.2347,17.7341
+Oaxaca,Santiago Tapextla,20485,Santiago Tapextla,3134.0,129.65,-98.466,16.333
+Oaxaca,Villa Tejúpam de la Unión,20486,Villa Tejúpam de la Unión,2419.0,141.95,-97.4638,17.6662
+Oaxaca,Santiago Tenango,20487,Santiago Tenango,1966.0,109.5,-96.9986,17.2894
+Oaxaca,Santiago Tepetlapa,20488,Santiago Tepetlapa,130.0,13.62,-97.3973,17.7921
+Oaxaca,Santiago Tetepec,20489,Santiago Tetepec,4909.0,291.87,-97.6774,16.3417
+Oaxaca,Santiago Texcalcingo,20490,Santiago Texcalcingo,2974.0,16.65,-96.9787,18.2151
+Oaxaca,Santiago Textitlán,20491,Santiago Textitlán,4930.0,252.73,-97.3091,16.7211
+Oaxaca,Santiago Tilantongo,20492,Santiago Tilantongo,2764.0,248.57,-97.3534,17.2102
+Oaxaca,Santiago Tillo,20493,Santiago Tillo,545.0,17.12,-97.3149,17.4677
+Oaxaca,Santiago Tlazoyaltepec,20494,Santiago Tlazoyaltepec,6300.0,63.3,-96.9713,17.0271
+Oaxaca,Santiago Xanica,20495,Santiago Xanica,3029.0,137.63,-96.2186,16.0045
+Oaxaca,Santiago Xiacuí,20496,Santiago Xiacuí,1893.0,63.52,-96.3938,17.2724
+Oaxaca,Santiago Yaitepec,20497,Santiago Yaitepec,4233.0,41.09,-97.2379,16.2086
+Oaxaca,Santiago Yaveo,20498,Santiago Yaveo,7593.0,1027.57,-95.4906,17.4993
+Oaxaca,Santiago Yolomécatl,20499,Santiago Yolomécatl,1922.0,67.13,-97.5744,17.4698
+Oaxaca,Santiago Yosondúa,20500,Santiago Yosondúa,7991.0,335.25,-97.5311,16.8505
+Oaxaca,Santiago Yucuyachi,20501,Santiago Yucuyachi,998.0,50.31,-98.2206,17.6144
+Oaxaca,Santiago Zacatepec,20502,Santiago Zacatepec,5089.0,213.72,-95.8849,17.1942
+Oaxaca,Santiago Zoochila,20503,Santiago Zoochila,425.0,8.24,-96.2516,17.2169
+Oaxaca,Nuevo Zoquiápam,20504,Nuevo Zoquiápam,1590.0,100.98,-96.6466,17.2611
+Oaxaca,Santo Domingo Ingenio,20505,Santo Domingo Ingenio,7681.0,199.87,-94.7316,16.5796
+Oaxaca,Santo Domingo Albarradas,20506,Santo Domingo Albarradas,798.0,43.72,-96.2104,17.0712
+Oaxaca,Santo Domingo Armenta,20507,Santo Domingo Armenta,3155.0,144.5,-98.3647,16.3288
+Oaxaca,Santo Domingo Chihuitán,20508,Santo Domingo Chihuitán,1618.0,71.3,-95.1737,16.63
+Oaxaca,Santo Domingo de Morelos,20509,Santo Domingo de Morelos,11384.0,105.69,-96.6344,15.8335
+Oaxaca,Santo Domingo Ixcatlán,20510,Santo Domingo Ixcatlán,760.0,17.98,-97.5239,16.9091
+Oaxaca,Santo Domingo Nuxaá,20511,Santo Domingo Nuxaá,3335.0,146.78,-97.0668,17.1738
+Oaxaca,Santo Domingo Ozolotepec,20512,Santo Domingo Ozolotepec,1101.0,64.38,-96.3144,16.176
+Oaxaca,Santo Domingo Petapa,20513,Santo Domingo Petapa,9027.0,340.81,-95.2187,16.8541
+Oaxaca,Santo Domingo Roayaga,20514,Santo Domingo Roayaga,941.0,56.43,-96.0709,17.3322
+Oaxaca,Santo Domingo Tehuantepec,20515,Santo Domingo Tehuantepec,67739.0,1202.0,-95.3898,16.2084
+Oaxaca,Santo Domingo Teojomulco,20516,Santo Domingo Teojomulco,5260.0,225.26,-97.2772,16.5757
+Oaxaca,Santo Domingo Tepuxtepec,20517,Santo Domingo Tepuxtepec,6029.0,113.93,-96.0778,16.9326
+Oaxaca,Santo Domingo Tlatayápam,20518,Santo Domingo Tlatayápam,113.0,11.86,-97.3405,17.4018
+Oaxaca,Santo Domingo Tomaltepec,20519,Santo Domingo Tomaltepec,3386.0,30.64,-96.5909,17.072
+Oaxaca,Santo Domingo Tonalá,20520,Santo Domingo Tonalá,7393.0,166.26,-97.986,17.6813
+Oaxaca,Santo Domingo Tonaltepec,20521,Santo Domingo Tonaltepec,250.0,26.62,-97.3534,17.6073
+Oaxaca,Santo Domingo Xagacía,20522,Santo Domingo Xagacía,1205.0,56.63,-96.2913,17.1252
+Oaxaca,Santo Domingo Yanhuitlán,20523,Santo Domingo Yanhuitlán,1633.0,69.87,-97.3482,17.533
+Oaxaca,Santo Domingo Yodohino,20524,Santo Domingo Yodohino,327.0,36.55,-97.7007,17.6345
+Oaxaca,Santo Domingo Zanatepec,20525,Santo Domingo Zanatepec,12483.0,648.44,-94.3323,16.4645
+Oaxaca,Santos Reyes Nopala,20526,Santos Reyes Nopala,16688.0,226.89,-97.1883,16.0807
+Oaxaca,Santos Reyes Pápalo,20527,Santos Reyes Pápalo,2490.0,83.69,-96.8753,17.7937
+Oaxaca,Santos Reyes Tepejillo,20528,Santos Reyes Tepejillo,904.0,53.15,-97.9503,17.4228
+Oaxaca,Santos Reyes Yucuná,20529,Santos Reyes Yucuná,1474.0,61.09,-98.0059,17.7724
+Oaxaca,Santo Tomás Jalieza,20530,Santo Tomás Jalieza,3923.0,70.34,-96.6377,16.8666
+Oaxaca,Santo Tomás Mazaltepec,20531,Santo Tomás Mazaltepec,2612.0,44.15,-96.9119,17.1469
+Oaxaca,Santo Tomás Ocotepec,20532,Santo Tomás Ocotepec,4066.0,80.32,-97.7822,17.1144
+Oaxaca,Santo Tomás Tamazulapan,20533,Santo Tomás Tamazulapan,2726.0,66.81,-96.5804,16.2418
+Oaxaca,San Vicente Coatlán,20534,San Vicente Coatlán,3512.0,106.36,-96.8335,16.3728
+Oaxaca,San Vicente Lachixío,20535,San Vicente Lachixío,3227.0,136.91,-97.0382,16.6524
+Oaxaca,San Vicente Nuñú,20536,San Vicente Nuñú,449.0,71.62,-97.4356,17.4303
+Oaxaca,Silacayoápam,20537,Silacayoápam,6710.0,433.0,-98.1403,17.5602
+Oaxaca,Sitio de Xitlapehua,20538,Sitio de Xitlapehua,713.0,18.28,-96.5388,16.3602
+Oaxaca,Soledad Etla,20539,Soledad Etla,6348.0,12.51,-96.8263,17.1607
+Oaxaca,Villa de Tamazulápam del Progreso,20540,Villa de Tamazulápam del Progreso,8326.0,144.39,-97.5802,17.6903
+Oaxaca,Tanetze de Zaragoza,20541,Tanetze de Zaragoza,1558.0,22.55,-96.294,17.3841
+Oaxaca,Taniche,20542,Taniche,887.0,10.8,-96.7693,16.5713
+Oaxaca,Tataltepec de Valdés,20543,Tataltepec de Valdés,6386.0,221.08,-97.5349,16.3097
+Oaxaca,Teococuilco de Marcos Pérez,20544,Teococuilco de Marcos Pérez,1032.0,133.53,-96.6707,17.3278
+Oaxaca,Teotitlán de Flores Magón,20545,Teotitlán de Flores Magón,10099.0,144.41,-97.1122,18.1074
+Oaxaca,Teotitlán del Valle,20546,Teotitlán del Valle,6392.0,108.23,-96.5173,17.0557
+Oaxaca,Teotongo,20547,Teotongo,1005.0,45.96,-97.5385,17.7486
+Oaxaca,Tepelmeme Villa de Morelos,20548,Tepelmeme Villa de Morelos,1960.0,576.01,-97.3011,18.0069
+Oaxaca,"Heroica Villa Tezoatlán de Segura y Luna, Cuna de la Independencia de Oaxaca",20549,"Heroica Villa Tezoatlán de Segura y Luna, Cuna de la Independencia de Oaxaca",11465.0,488.22,-97.8585,17.5822
+Oaxaca,San Jerónimo Tlacochahuaya,20550,San Jerónimo Tlacochahuaya,5764.0,36.78,-96.5487,17.0077
+Oaxaca,Tlacolula de Matamoros,20551,Tlacolula de Matamoros,30254.0,136.16,-96.4809,16.9407
+Oaxaca,Tlacotepec Plumas,20552,Tlacotepec Plumas,410.0,56.05,-97.4755,17.872
+Oaxaca,Tlalixtac de Cabrera,20553,Tlalixtac de Cabrera,12067.0,81.8,-96.6164,17.0941
+Oaxaca,Totontepec Villa de Morelos,20554,Totontepec Villa de Morelos,5904.0,267.6,-96.0211,17.245
+Oaxaca,Trinidad Zaachila,20555,Trinidad Zaachila,3419.0,21.38,-96.7924,16.9295
+Oaxaca,La Trinidad Vista Hermosa,20556,La Trinidad Vista Hermosa,306.0,10.85,-97.5015,17.7772
+Oaxaca,Unión Hidalgo,20557,Unión Hidalgo,14542.0,113.18,-94.8231,16.4874
+Oaxaca,Valerio Trujano,20558,Valerio Trujano,1376.0,54.88,-96.9882,17.765
+Oaxaca,Villa Díaz Ordaz,20560,Villa Díaz Ordaz,6467.0,284.26,-96.3802,17.0579
+Oaxaca,Yaxe,20561,Yaxe,2954.0,60.19,-96.448,16.7086
+Oaxaca,Magdalena Yodocono de Porfirio Díaz,20562,Magdalena Yodocono de Porfirio Díaz,1682.0,39.16,-97.395,17.3785
+Oaxaca,Yogana,20563,Yogana,1245.0,65.91,-96.7978,16.4424
+Oaxaca,Yutanduchi de Guerrero,20564,Yutanduchi de Guerrero,1195.0,64.3,-97.2964,17.0773
+Oaxaca,Villa de Zaachila,20565,Villa de Zaachila,46464.0,81.7,-96.7666,16.9497
+Oaxaca,San Mateo Yucutindoo,20566,San Mateo Yucutindoo,3144.0,198.44,-97.3822,16.7805
+Oaxaca,Zapotitlán Lagunas,20567,Zapotitlán Lagunas,3382.0,306.42,-98.397,17.7762
+Oaxaca,Zapotitlán Palmas,20568,Zapotitlán Palmas,1695.0,43.97,-97.8349,17.8825
+Oaxaca,Santa Inés de Zaragoza,20569,Santa Inés de Zaragoza,1454.0,84.04,-97.1414,17.2749
+Oaxaca,Zimatlán de Álvarez,20570,Zimatlán de Álvarez,22093.0,354.93,-97.1164,16.7462
+Puebla,Acajete,21001,Acajete,72894.0,177.42,-97.9398,19.1033
+Puebla,Acateno,21002,Acateno,9170.0,181.35,-97.2298,20.1092
+Puebla,Acatlán,21003,Acatlán,37955.0,610.49,-98.0579,18.2358
+Puebla,Acatzingo,21004,Acatzingo,63743.0,141.01,-97.765,19.0261
+Puebla,Acteopan,21005,Acteopan,3070.0,75.36,-98.6791,18.7594
+Puebla,Ahuacatlán,21006,Ahuacatlán,14542.0,91.61,-97.8677,20.027
+Puebla,Ahuatlán,21007,Ahuatlán,3162.0,185.61,-98.2828,18.5757
+Puebla,Ahuazotepec,21008,Ahuazotepec,11439.0,60.91,-98.1336,20.0612
+Puebla,Ahuehuetitla,21009,Ahuehuetitla,2207.0,72.48,-98.1911,18.2313
+Puebla,Ajalpan,21010,Ajalpan,74768.0,395.12,-97.1256,18.4216
+Puebla,Albino Zertuche,21011,Albino Zertuche,1885.0,79.63,-98.5471,18.0107
+Puebla,Aljojuca,21012,Aljojuca,6591.0,52.46,-97.5174,19.1026
+Puebla,Altepexi,21013,Altepexi,22629.0,47.3,-97.3004,18.3563
+Puebla,Amixtlán,21014,Amixtlán,4812.0,44.65,-97.8007,20.0558
+Puebla,Amozoc,21015,Amozoc,125876.0,143.01,-98.055,19.0483
+Puebla,Aquixtla,21016,Aquixtla,9021.0,167.3,-97.9302,19.7723
+Puebla,Atempan,21017,Atempan,29742.0,48.24,-97.4409,19.8117
+Puebla,Atexcal,21018,Atexcal,3859.0,332.67,-97.6901,18.3756
+Puebla,Atlixco,21019,Atlixco,141793.0,294.11,-98.4523,18.8991
+Puebla,Atoyatempan,21020,Atoyatempan,7704.0,27.02,-97.9091,18.806
+Puebla,Atzala,21021,Atzala,1512.0,11.38,-98.5417,18.547
+Puebla,Atzitzihuacán,21022,Atzitzihuacán,12857.0,130.2,-98.6078,18.8231
+Puebla,Atzitzintla,21023,Atzitzintla,9051.0,133.55,-97.304,18.9338
+Puebla,Axutla,21024,Axutla,976.0,188.77,-98.3935,18.1847
+Puebla,Ayotoxco de Guerrero,21025,Ayotoxco de Guerrero,8208.0,107.04,-97.4088,20.084
+Puebla,Calpan,21026,Calpan,15271.0,67.11,-98.4762,19.1064
+Puebla,Caltepec,21027,Caltepec,4128.0,394.05,-97.4829,18.1419
+Puebla,Camocuautla,21028,Camocuautla,2758.0,16.22,-97.7529,20.0308
+Puebla,Caxhuacan,21029,Caxhuacan,3811.0,14.03,-97.6063,20.0735
+Puebla,Coatepec,21030,Coatepec,772.0,12.29,-97.7311,20.0552
+Puebla,Coatzingo,21031,Coatzingo,2820.0,115.49,-98.1649,18.5712
+Puebla,Cohetzala,21032,Cohetzala,1382.0,241.42,-98.7885,18.1905
+Puebla,Cohuecan,21033,Cohuecan,5403.0,47.61,-98.7182,18.7458
+Puebla,Coronango,21034,Coronango,46836.0,36.85,-98.2917,19.1352
+Puebla,Coxcatlán,21035,Coxcatlán,20653.0,250.08,-97.1172,18.2456
+Puebla,Coyomeapan,21036,Coyomeapan,14806.0,229.43,-96.9659,18.2823
+Puebla,Coyotepec,21037,Coyotepec,2334.0,134.16,-97.813,18.4013
+Puebla,Cuapiaxtla de Madero,21038,Cuapiaxtla de Madero,10542.0,23.37,-97.8264,18.9202
+Puebla,Cuautempan,21039,Cuautempan,9837.0,61.52,-97.7921,19.9136
+Puebla,Cuautinchán,21040,Cuautinchán,12340.0,160.77,-98.0451,18.9616
+Puebla,Cuautlancingo,21041,Cuautlancingo,137435.0,38.26,-98.2561,19.1167
+Puebla,Cuayuca de Andrade,21042,Cuayuca de Andrade,3315.0,199.48,-98.189,18.4457
+Puebla,Cuetzalan del Progreso,21043,Cuetzalan del Progreso,49864.0,182.22,-97.5006,20.028
+Puebla,Cuyoaco,21044,Cuyoaco,17139.0,302.22,-97.5733,19.5967
+Puebla,Chalchicomula de Sesma,21045,Chalchicomula de Sesma,47410.0,390.85,-97.4297,18.9773
+Puebla,Chapulco,21046,Chapulco,8193.0,87.42,-97.4036,18.6396
+Puebla,Chiautla,21047,Chiautla,21699.0,806.73,-98.5992,18.2766
+Puebla,Chiautzingo,21048,Chiautzingo,22039.0,81.32,-98.5133,19.1956
+Puebla,Chiconcuautla,21049,Chiconcuautla,17382.0,89.87,-97.966,20.0888
+Puebla,Chichiquila,21050,Chichiquila,26928.0,109.68,-97.0701,19.2047
+Puebla,Chietla,21051,Chietla,37030.0,326.53,-98.6259,18.5104
+Puebla,Chigmecatitlán,21052,Chigmecatitlán,1215.0,26.02,-98.0593,18.6488
+Puebla,Chignahuapan,21053,Chignahuapan,66464.0,761.92,-98.1347,19.821
+Puebla,Chignautla,21054,Chignautla,35223.0,148.77,-97.4366,19.7356
+Puebla,Chila,21055,Chila,5082.0,129.2,-97.8792,17.9602
+Puebla,Chila de la Sal,21056,Chila de la Sal,1317.0,141.58,-98.47,18.1396
+Puebla,Honey,21057,Honey,6687.0,63.93,-98.2389,20.2602
+Puebla,Chilchotla,21058,Chilchotla,21002.0,146.35,-97.2136,19.2583
+Puebla,Chinantla,21059,Chinantla,2846.0,88.78,-98.2796,18.2329
+Puebla,Domingo Arenas,21060,Domingo Arenas,7982.0,16.16,-98.4411,19.1322
+Puebla,Eloxochitlán,21061,Eloxochitlán,14461.0,99.89,-96.9267,18.5068
+Puebla,Epatlán,21062,Epatlán,4943.0,52.31,-98.3763,18.6156
+Puebla,Esperanza,21063,Esperanza,14766.0,79.51,-97.3646,18.859
+Puebla,Francisco Z. Mena,21064,Francisco Z. Mena,17824.0,429.86,-97.8132,20.7105
+Puebla,General Felipe Ángeles,21065,General Felipe Ángeles,22694.0,91.8,-97.6675,19.0207
+Puebla,Guadalupe,21066,Guadalupe,6451.0,155.5,-98.1511,18.0484
+Puebla,Guadalupe Victoria,21067,Guadalupe Victoria,18784.0,228.77,-97.3801,19.3164
+Puebla,Hermenegildo Galeana,21068,Hermenegildo Galeana,7011.0,50.65,-97.7312,20.1168
+Puebla,Huaquechula,21069,Huaquechula,29233.0,232.08,-98.5172,18.7693
+Puebla,Huatlatlauca,21070,Huatlatlauca,6111.0,168.93,-98.0678,18.6838
+Puebla,Huauchinango,21071,Huauchinango,103946.0,251.68,-98.0517,20.1662
+Puebla,Huehuetla,21072,Huehuetla,17082.0,47.75,-97.622,20.1139
+Puebla,Huehuetlán el Chico,21073,Huehuetlán el Chico,9760.0,138.53,-98.7271,18.3865
+Puebla,Huejotzingo,21074,Huejotzingo,90794.0,173.48,-98.4488,19.1671
+Puebla,Hueyapan,21075,Hueyapan,13080.0,75.02,-97.4011,19.9218
+Puebla,Hueytamalco,21076,Hueytamalco,27600.0,320.04,-97.3102,20.0306
+Puebla,Hueytlalpan,21077,Hueytlalpan,5951.0,42.25,-97.6842,20.0432
+Puebla,Huitzilan de Serdán,21078,Huitzilan de Serdán,15928.0,69.78,-97.7133,19.9437
+Puebla,Huitziltepec,21079,Huitziltepec,5782.0,50.73,-97.8596,18.7669
+Puebla,Atlequizayan,21080,Atlequizayan,2633.0,12.47,-97.6273,20.0147
+Puebla,Ixcamilpa de Guerrero,21081,Ixcamilpa de Guerrero,4065.0,309.29,-98.7123,18.0344
+Puebla,Ixcaquixtla,21082,Ixcaquixtla,8804.0,107.08,-97.8335,18.4817
+Puebla,Ixtacamaxtitlán,21083,Ixtacamaxtitlán,25319.0,563.39,-97.8584,19.624
+Puebla,Ixtepec,21084,Ixtepec,6950.0,19.71,-97.6414,20.0406
+Puebla,Izúcar de Matamoros,21085,Izúcar de Matamoros,82809.0,538.73,-98.447,18.5019
+Puebla,Jalpan,21086,Jalpan,12050.0,206.5,-97.8759,20.4561
+Puebla,Jolalpan,21087,Jolalpan,13308.0,603.31,-98.9157,18.3072
+Puebla,Jonotla,21088,Jonotla,4457.0,30.08,-97.5677,20.0453
+Puebla,Jopala,21089,Jopala,12131.0,170.83,-97.778,20.2064
+Puebla,Juan C. Bonilla,21090,Juan C. Bonilla,23783.0,22.36,-98.3455,19.1193
+Puebla,Juan Galindo,21091,Juan Galindo,9828.0,23.05,-97.9966,20.2237
+Puebla,Juan N. Méndez,21092,Juan N. Méndez,5293.0,225.79,-97.7399,18.5321
+Puebla,Lafragua,21093,Lafragua,7650.0,180.89,-97.2937,19.2811
+Puebla,Libres,21094,Libres,37257.0,274.96,-97.6761,19.4692
+Puebla,La Magdalena Tlatlauquitepec,21095,La Magdalena Tlatlauquitepec,650.0,11.28,-98.1025,18.7418
+Puebla,Mazapiltepec de Juárez,21096,Mazapiltepec de Juárez,3176.0,55.62,-97.692,19.1511
+Puebla,Mixtla,21097,Mixtla,2668.0,9.54,-97.8917,18.9077
+Puebla,Molcaxac,21098,Molcaxac,6668.0,157.14,-97.8698,18.6686
+Puebla,Cañada Morelos,21099,Cañada Morelos,20659.0,245.37,-97.4281,18.7332
+Puebla,Naupan,21100,Naupan,9310.0,61.27,-98.1029,20.2453
+Puebla,Nauzontla,21101,Nauzontla,3317.0,27.7,-97.589,19.9631
+Puebla,Nealtican,21102,Nealtican,14075.0,18.94,-98.4471,19.0612
+Puebla,Nicolás Bravo,21103,Nicolás Bravo,6644.0,108.74,-97.3375,18.6275
+Puebla,Nopalucan,21104,Nopalucan,32772.0,168.01,-97.8333,19.1906
+Puebla,Ocotepec,21105,Ocotepec,5077.0,67.37,-97.6738,19.5555
+Puebla,Ocoyucan,21106,Ocoyucan,42669.0,120.15,-98.3191,18.9317
+Puebla,Olintla,21107,Olintla,11993.0,63.23,-97.6718,20.1124
+Puebla,Oriental,21108,Oriental,19903.0,240.31,-97.5834,19.3265
+Puebla,Pahuatlán,21109,Pahuatlán,20274.0,98.74,-98.1374,20.2933
+Puebla,Palmar de Bravo,21110,Palmar de Bravo,50226.0,363.38,-97.5356,18.835
+Puebla,Pantepec,21111,Pantepec,18528.0,220.93,-97.8768,20.5549
+Puebla,Petlalcingo,21112,Petlalcingo,9350.0,233.6,-97.9159,18.0691
+Puebla,Piaxtla,21113,Piaxtla,4627.0,221.89,-98.2708,18.114
+Puebla,Puebla,21114,Puebla,1692181.0,536.94,-98.1762,19.0076
+Puebla,Quecholac,21115,Quecholac,57992.0,187.41,-97.6345,18.9482
+Puebla,Quimixtlán,21116,Quimixtlán,22855.0,167.63,-97.1134,19.2537
+Puebla,Rafael Lara Grajales,21117,Rafael Lara Grajales,15952.0,4.13,-97.8262,19.2649
+Puebla,Los Reyes de Juárez,21118,Los Reyes de Juárez,30021.0,30.87,-97.8239,18.9624
+Puebla,San Andrés Cholula,21119,San Andrés Cholula,154448.0,63.41,-98.2898,19.0241
+Puebla,San Antonio Cañada,21120,San Antonio Cañada,5938.0,80.29,-97.2737,18.497
+Puebla,San Diego la Mesa Tochimiltzingo,21121,San Diego la Mesa Tochimiltzingo,1270.0,133.43,-98.3359,18.7674
+Puebla,San Felipe Teotlalcingo,21122,San Felipe Teotlalcingo,11063.0,39.51,-98.5259,19.2315
+Puebla,San Felipe Tepatlán,21123,San Felipe Tepatlán,3793.0,45.28,-97.7868,20.1115
+Puebla,San Gabriel Chilac,21124,San Gabriel Chilac,15954.0,109.62,-97.384,18.3181
+Puebla,San Gregorio Atzompa,21125,San Gregorio Atzompa,9671.0,11.83,-98.3456,19.0105
+Puebla,San Jerónimo Tecuanipan,21126,San Jerónimo Tecuanipan,6597.0,39.95,-98.3938,19.0349
+Puebla,San Jerónimo Xayacatlán,21127,San Jerónimo Xayacatlán,3606.0,143.45,-97.9217,18.1985
+Puebla,San José Chiapa,21128,San José Chiapa,10443.0,177.55,-97.7286,19.2547
+Puebla,San José Miahuatlán,21129,San José Miahuatlán,14018.0,336.39,-97.2901,18.2289
+Puebla,San Juan Atenco,21130,San Juan Atenco,3604.0,96.55,-97.5519,19.0471
+Puebla,San Juan Atzompa,21131,San Juan Atzompa,975.0,24.82,-98.0305,18.7448
+Puebla,San Martín Texmelucan,21132,San Martín Texmelucan,155738.0,89.84,-98.4285,19.269
+Puebla,San Martín Totoltepec,21133,San Martín Totoltepec,692.0,7.23,-98.3552,18.6577
+Puebla,San Matías Tlalancaleca,21134,San Matías Tlalancaleca,20974.0,50.88,-98.5028,19.3467
+Puebla,San Miguel Ixitlán,21135,San Miguel Ixitlán,526.0,73.02,-97.7699,18.0119
+Puebla,San Miguel Xoxtla,21136,San Miguel Xoxtla,12461.0,8.34,-98.3064,19.1727
+Puebla,San Nicolás Buenos Aires,21137,San Nicolás Buenos Aires,10464.0,211.07,-97.4975,19.2231
+Puebla,San Nicolás de los Ranchos,21138,San Nicolás de los Ranchos,11780.0,162.65,-98.5669,19.0794
+Puebla,San Pablo Anicano,21139,San Pablo Anicano,3759.0,97.19,-98.1389,18.1419
+Puebla,San Pedro Cholula,21140,San Pedro Cholula,138433.0,77.14,-98.3431,19.073
+Puebla,San Pedro Yeloixtlahuaca,21141,San Pedro Yeloixtlahuaca,3488.0,175.63,-98.044,18.0407
+Puebla,San Salvador el Seco,21142,San Salvador el Seco,30639.0,220.96,-97.6139,19.1539
+Puebla,San Salvador el Verde,21143,San Salvador el Verde,34880.0,111.26,-98.5613,19.2446
+Puebla,San Salvador Huixcolotla,21144,San Salvador Huixcolotla,16790.0,23.9,-97.7723,18.9265
+Puebla,San Sebastián Tlacotepec,21145,San Sebastián Tlacotepec,13189.0,237.5,-96.8288,18.3796
+Puebla,Santa Catarina Tlaltempan,21146,Santa Catarina Tlaltempan,749.0,47.7,-98.0791,18.6159
+Puebla,Santa Inés Ahuatempan,21147,Santa Inés Ahuatempan,6341.0,287.19,-98.0493,18.4033
+Puebla,Santa Isabel Cholula,21148,Santa Isabel Cholula,11498.0,32.88,-98.3853,18.9748
+Puebla,Santiago Miahuatlán,21149,Santiago Miahuatlán,30309.0,94.29,-97.4249,18.5555
+Puebla,Huehuetlán el Grande,21150,Huehuetlán el Grande,6105.0,180.91,-98.157,18.7572
+Puebla,Santo Tomás Hueyotlipan,21151,Santo Tomás Hueyotlipan,9315.0,19.47,-97.8652,18.8875
+Puebla,Soltepec,21152,Soltepec,12631.0,114.62,-97.7461,19.1207
+Puebla,Tecali de Herrera,21153,Tecali de Herrera,23625.0,176.2,-97.9682,18.887
+Puebla,Tecamachalco,21154,Tecamachalco,80771.0,180.96,-97.7312,18.8593
+Puebla,Tecomatlán,21155,Tecomatlán,6830.0,145.71,-98.3191,18.0714
+Puebla,Tehuacán,21156,Tehuacán,327312.0,554.73,-97.4451,18.4613
+Puebla,Tehuitzingo,21157,Tehuitzingo,12672.0,493.25,-98.304,18.3532
+Puebla,Tenampulco,21158,Tenampulco,6743.0,140.69,-97.4016,20.1892
+Puebla,Teopantlán,21159,Teopantlán,3836.0,249.45,-98.2506,18.7295
+Puebla,Teotlalco,21160,Teotlalco,3689.0,137.18,-98.8387,18.4505
+Puebla,Tepanco de López,21161,Tepanco de López,22218.0,225.48,-97.543,18.5539
+Puebla,Tepango de Rodríguez,21162,Tepango de Rodríguez,4155.0,28.82,-97.7843,20.0085
+Puebla,Tepatlaxco de Hidalgo,21163,Tepatlaxco de Hidalgo,18854.0,61.5,-98.0036,19.1452
+Puebla,Tepeaca,21164,Tepeaca,84270.0,218.14,-97.8762,19.0119
+Puebla,Tepemaxalco,21165,Tepemaxalco,1216.0,29.66,-98.6329,18.7398
+Puebla,Tepeojuma,21166,Tepeojuma,8918.0,132.67,-98.4313,18.7218
+Puebla,Tepetzintla,21167,Tepetzintla,10373.0,71.13,-97.853,19.9495
+Puebla,Tepexco,21168,Tepexco,7523.0,116.57,-98.654,18.6463
+Puebla,Tepexi de Rodríguez,21169,Tepexi de Rodríguez,22331.0,393.28,-97.9373,18.4967
+Puebla,Tepeyahualco,21170,Tepeyahualco,19200.0,451.97,-97.4633,19.4796
+Puebla,Tepeyahualco de Cuauhtémoc,21171,Tepeyahualco de Cuauhtémoc,3851.0,15.69,-97.8667,18.8063
+Puebla,Tetela de Ocampo,21172,Tetela de Ocampo,27216.0,329.55,-97.7857,19.8182
+Puebla,Teteles de Ávila Castillo,21173,Teteles de Ávila Castillo,6653.0,9.81,-97.4494,19.8544
+Puebla,Teziutlán,21174,Teziutlán,103583.0,92.8,-97.3586,19.8638
+Puebla,Tianguismanalco,21175,Tianguismanalco,14432.0,133.66,-98.4791,19.0002
+Puebla,Tilapa,21176,Tilapa,9664.0,83.89,-98.542,18.6143
+Puebla,Tlacotepec de Benito Juárez,21177,Tlacotepec de Benito Juárez,54757.0,397.64,-97.6289,18.6557
+Puebla,Tlacuilotepec,21178,Tlacuilotepec,15977.0,173.81,-97.9962,20.3777
+Puebla,Tlachichuca,21179,Tlachichuca,31639.0,422.7,-97.3521,19.1336
+Puebla,Tlahuapan,21180,Tlahuapan,41547.0,314.8,-98.5853,19.3623
+Puebla,Tlaltenango,21181,Tlaltenango,7425.0,21.55,-98.3428,19.1565
+Puebla,Tlanepantla,21182,Tlanepantla,5390.0,14.97,-97.8853,18.857
+Puebla,Tlaola,21183,Tlaola,20433.0,143.38,-97.9098,20.1673
+Puebla,Tlapacoya,21184,Tlapacoya,6422.0,63.51,-97.8383,20.1298
+Puebla,Tlapanalá,21185,Tlapanalá,10344.0,84.04,-98.5362,18.69
+Puebla,Tlatlauquitepec,21186,Tlatlauquitepec,55576.0,294.99,-97.4993,19.8421
+Puebla,Tlaxco,21187,Tlaxco,4934.0,54.94,-98.0489,20.3998
+Puebla,Tochimilco,21188,Tochimilco,19315.0,219.63,-98.6122,18.9225
+Puebla,Tochtepec,21189,Tochtepec,22454.0,102.18,-97.8212,18.8285
+Puebla,Totoltepec de Guerrero,21190,Totoltepec de Guerrero,1187.0,155.91,-97.848,18.2915
+Puebla,Tulcingo,21191,Tulcingo,9871.0,278.67,-98.3976,17.9751
+Puebla,Tuzamapan de Galeana,21192,Tuzamapan de Galeana,5924.0,42.04,-97.5306,20.1038
+Puebla,Tzicatlacoyan,21193,Tzicatlacoyan,6476.0,279.68,-98.0417,18.8162
+Puebla,Venustiano Carranza,21194,Venustiano Carranza,28395.0,317.44,-97.6872,20.5084
+Puebla,Vicente Guerrero,21195,Vicente Guerrero,26559.0,262.1,-97.1821,18.5303
+Puebla,Xayacatlán de Bravo,21196,Xayacatlán de Bravo,1570.0,60.5,-97.9465,18.2783
+Puebla,Xicotepec,21197,Xicotepec,80591.0,313.42,-97.9026,20.3266
+Puebla,Xicotlán,21198,Xicotlán,1312.0,205.31,-98.6006,18.0956
+Puebla,Xiutetelco,21199,Xiutetelco,42943.0,146.32,-97.3599,19.7225
+Puebla,Xochiapulco,21200,Xochiapulco,3443.0,60.38,-97.6468,19.848
+Puebla,Xochiltepec,21201,Xochiltepec,3375.0,46.76,-98.337,18.6581
+Puebla,Xochitlán de Vicente Suárez,21202,Xochitlán de Vicente Suárez,13025.0,78.63,-97.6536,19.9389
+Puebla,Xochitlán Todos Santos,21203,Xochitlán Todos Santos,7178.0,164.14,-97.7779,18.6958
+Puebla,Yaonáhuac,21204,Yaonáhuac,7926.0,29.68,-97.4425,19.9196
+Puebla,Yehualtepec,21205,Yehualtepec,26392.0,128.16,-97.6783,18.7675
+Puebla,Zacapala,21206,Zacapala,4647.0,248.53,-98.0525,18.5801
+Puebla,Zacapoaxtla,21207,Zacapoaxtla,57887.0,177.05,-97.5813,19.8544
+Puebla,Zacatlán,21208,Zacatlán,87361.0,490.63,-97.999,19.9649
+Puebla,Zapotitlán,21209,Zapotitlán,8595.0,430.68,-97.5219,18.2774
+Puebla,Zapotitlán de Méndez,21210,Zapotitlán de Méndez,5675.0,20.41,-97.6926,20.0042
+Puebla,Zaragoza,21211,Zaragoza,16752.0,30.86,-97.5686,19.7473
+Puebla,Zautla,21212,Zautla,20717.0,267.5,-97.6827,19.7143
+Puebla,Zihuateutla,21213,Zihuateutla,11967.0,176.73,-97.7983,20.2991
+Puebla,Zinacatepec,21214,Zinacatepec,18359.0,63.05,-97.2225,18.3274
+Puebla,Zongozotla,21215,Zongozotla,4539.0,36.61,-97.7605,19.9765
+Puebla,Zoquiapan,21216,Zoquiapan,2452.0,19.21,-97.5996,20.009
+Puebla,Zoquitlán,21217,Zoquitlán,20335.0,270.11,-96.9787,18.3771
+Querétaro,Amealco de Bonfil,22001,Amealco de Bonfil,66841.0,715.4,-100.0986,20.1749
+Querétaro,Pinal de Amoles,22002,Pinal de Amoles,27365.0,714.0,-99.5927,21.1417
+Querétaro,Arroyo Seco,22003,Arroyo Seco,13142.0,734.1,-99.6356,21.4092
+Querétaro,Cadereyta de Montes,22004,Cadereyta de Montes,69075.0,1351.15,-99.657,20.7914
+Querétaro,Colón,22005,Colón,67121.0,812.53,-100.1006,20.7583
+Querétaro,Corregidora,22006,Corregidora,212567.0,235.56,-100.4411,20.4854
+Querétaro,Ezequiel Montes,22007,Ezequiel Montes,45141.0,301.08,-99.8667,20.6493
+Querétaro,Huimilpan,22008,Huimilpan,36808.0,389.24,-100.3142,20.4038
+Querétaro,Jalpan de Serra,22009,Jalpan de Serra,27343.0,1189.42,-99.3316,21.3746
+Querétaro,Landa de Matamoros,22010,Landa de Matamoros,18794.0,721.38,-99.1918,21.2577
+Querétaro,El Marqués,22011,El Marqués,231668.0,749.73,-100.2786,20.7202
+Querétaro,Pedro Escobedo,22012,Pedro Escobedo,77404.0,324.13,-100.1724,20.472
+Querétaro,Peñamiller,22013,Peñamiller,19141.0,696.86,-99.83,21.0977
+Querétaro,Querétaro,22014,Querétaro,1049777.0,684.67,-100.4527,20.7288
+Querétaro,San Joaquín,22015,San Joaquín,8359.0,277.59,-99.5208,20.9827
+Querétaro,San Juan del Río,22016,San Juan del Río,297804.0,773.09,-100.0004,20.3689
+Querétaro,Tequisquiapan,22017,Tequisquiapan,72201.0,370.67,-99.9526,20.5512
+Querétaro,Tolimán,22018,Tolimán,27916.0,682.56,-99.9344,20.918
+Quintana Roo,Cozumel,23001,Cozumel,88626.0,494.25,-86.902,20.4427
+Quintana Roo,Felipe Carrillo Puerto,23002,Felipe Carrillo Puerto,83990.0,12988.3,-88.0563,19.6699
+Quintana Roo,Isla Mujeres,23003,Isla Mujeres,22686.0,879.75,-86.9879,21.3644
+Quintana Roo,Othón P. Blanco,23004,Othón P. Blanco,233648.0,9989.29,-88.4724,18.5083
+Quintana Roo,Benito Juárez,23005,Benito Juárez,911503.0,934.29,-86.9409,21.0782
+Quintana Roo,José María Morelos,23006,José María Morelos,39165.0,4864.42,-88.8157,19.636
+Quintana Roo,Lázaro Cárdenas,23007,Lázaro Cárdenas,29171.0,3656.39,-87.3849,21.0508
+Quintana Roo,Solidaridad,23008,Playa del Carmen,333800.0,2020.16,-87.3999,20.5821
+Quintana Roo,Tulum,23009,Tulum,46721.0,2027.18,-87.6654,20.3036
+Quintana Roo,Bacalar,23010,Bacalar,41754.0,6077.2,-88.5312,18.9756
+Quintana Roo,Puerto Morelos,23011,Puerto Morelos,26921.0,1043.39,-87.13,20.9376
+San Luis Potosí,Ahualulco,24001,Ahualulco del Sonido 13,18974.0,777.39,-101.2533,22.4505
+San Luis Potosí,Alaquines,24002,Alaquines,7785.0,587.75,-99.6195,22.0999
+San Luis Potosí,Aquismón,24003,Aquismón,48359.0,796.29,-99.112,21.7236
+San Luis Potosí,Armadillo de los Infante,24004,Armadillo de los Infante,4013.0,624.96,-100.6378,22.2696
+San Luis Potosí,Cárdenas,24005,Cárdenas,18317.0,391.52,-99.676,21.9905
+San Luis Potosí,Catorce,24006,Catorce,9579.0,1949.47,-101.0565,23.6455
+San Luis Potosí,Cedral,24007,Cedral,19840.0,1172.02,-100.6737,23.9304
+San Luis Potosí,Cerritos,24008,Cerritos,22075.0,964.88,-100.2773,22.4448
+San Luis Potosí,Cerro de San Pedro,24009,Cerro de San Pedro,5050.0,123.46,-100.778,22.1923
+San Luis Potosí,Ciudad del Maíz,24010,Ciudad del Maíz,30320.0,3158.36,-99.7175,22.4391
+San Luis Potosí,Ciudad Fernández,24011,Ciudad Fernández,48106.0,519.79,-100.2116,22.0158
+San Luis Potosí,Tancanhuitz,24012,Tancanhuitz,20300.0,137.73,-98.9597,21.6317
+San Luis Potosí,Ciudad Valles,24013,Ciudad Valles,179371.0,2429.83,-99.0632,22.1074
+San Luis Potosí,Coxcatlán,24014,Coxcatlán,15660.0,91.18,-98.9058,21.515
+San Luis Potosí,Charcas,24015,Charcas,21814.0,2161.88,-101.1214,23.2191
+San Luis Potosí,Ebano,24016,Ebano,40899.0,700.34,-98.5142,22.2042
+San Luis Potosí,Guadalcázar,24017,Guadalcázar,25119.0,3755.08,-100.3037,22.8665
+San Luis Potosí,Huehuetlán,24018,Huehuetlán,15334.0,71.64,-98.9832,21.526
+San Luis Potosí,Lagunillas,24019,Lagunillas,5453.0,536.92,-99.6095,21.6149
+San Luis Potosí,Matehuala,24020,Matehuala,102199.0,1304.74,-100.5873,23.5134
+San Luis Potosí,Mexquitic de Carmona,24021,Mexquitic de Carmona,58469.0,879.34,-101.1567,22.259
+San Luis Potosí,Moctezuma,24022,Moctezuma,19036.0,1294.73,-101.1711,22.7334
+San Luis Potosí,Rayón,24023,Rayón,15301.0,788.48,-99.6168,21.8241
+San Luis Potosí,Rioverde,24024,Rioverde,97943.0,3072.0,-100.0345,21.9619
+San Luis Potosí,Salinas,24025,Salinas,31107.0,1734.13,-101.6291,22.7981
+San Luis Potosí,San Antonio,24026,San Antonio,9382.0,94.94,-98.8415,21.6292
+San Luis Potosí,San Ciro de Acosta,24027,San Ciro de Acosta,10215.0,640.86,-99.8956,21.5761
+San Luis Potosí,San Luis Potosí,24028,San Luis Potosí,911908.0,1337.12,-100.9759,22.2893
+San Luis Potosí,San Martín Chalchicuautla,24029,San Martín Chalchicuautla,18468.0,414.25,-98.6195,21.3998
+San Luis Potosí,San Nicolás Tolentino,24030,San Nicolás Tolentino,4779.0,694.15,-100.4578,22.1695
+San Luis Potosí,Santa Catarina,24031,Santa Catarina,12163.0,642.35,-99.406,21.5886
+San Luis Potosí,Santa María del Río,24032,Santa María del Río,39880.0,1705.53,-100.5542,21.768
+San Luis Potosí,Santo Domingo,24033,Santo Domingo,10785.0,4332.9,-101.6811,23.3496
+San Luis Potosí,San Vicente Tancuayalab,24034,San Vicente Tancuayalab,14945.0,520.11,-98.5979,21.7998
+San Luis Potosí,Soledad de Graciano Sánchez,24035,Soledad de Graciano Sánchez,332072.0,306.49,-100.8551,22.2716
+San Luis Potosí,Tamasopo,24036,Tamasopo,29184.0,1326.41,-99.3561,21.9332
+San Luis Potosí,Tamazunchale,24037,Tamazunchale,95037.0,354.67,-98.7847,21.2413
+San Luis Potosí,Tampacán,24038,Tampacán,14348.0,187.82,-98.7457,21.4177
+San Luis Potosí,Tampamolón Corona,24039,Tampamolón Corona,13603.0,263.36,-98.7707,21.5546
+San Luis Potosí,Tamuín,24040,Tamuín,36968.0,1848.03,-98.7353,22.0936
+San Luis Potosí,Tanlajás,24041,Tanlajás,18208.0,375.78,-98.8261,21.7228
+San Luis Potosí,Tanquián de Escobedo,24042,Tanquián de Escobedo,13448.0,143.79,-98.6647,21.6073
+San Luis Potosí,Tierra Nueva,24043,Tierra Nueva,7966.0,479.92,-100.4974,21.6642
+San Luis Potosí,Vanegas,24044,Vanegas,7557.0,2805.77,-100.9141,24.1105
+San Luis Potosí,Venado,24045,Venado,14188.0,1304.19,-101.0951,22.9251
+San Luis Potosí,Villa de Arriaga,24046,Villa de Arriaga,18206.0,880.43,-101.2732,21.9686
+San Luis Potosí,Villa de Guadalupe,24047,Villa de Guadalupe,9277.0,1917.04,-100.7176,23.2127
+San Luis Potosí,Villa de la Paz,24048,Villa de la Paz,5298.0,144.18,-100.7569,23.6649
+San Luis Potosí,Villa de Ramos,24049,Villa de Ramos,38389.0,2498.33,-101.9163,22.9324
+San Luis Potosí,Villa de Reyes,24050,Villa de Reyes,52912.0,1022.56,-100.9815,21.8518
+San Luis Potosí,Villa Hidalgo,24051,Villa Hidalgo,15458.0,1500.23,-100.6734,22.6408
+San Luis Potosí,Villa Juárez,24052,Villa Juárez,10304.0,641.74,-100.1973,22.2892
+San Luis Potosí,Axtla de Terrazas,24053,Axtla de Terrazas,32544.0,191.71,-98.8692,21.4262
+San Luis Potosí,Xilitla,24054,Xilitla,49741.0,399.68,-99.0254,21.3859
+San Luis Potosí,Zaragoza,24055,Zaragoza,27386.0,615.78,-100.6767,22.0082
+San Luis Potosí,Villa de Arista,24056,Villa de Arista,17258.0,588.21,-100.8044,22.6599
+San Luis Potosí,Matlapa,24057,Matlapa,28996.0,117.47,-98.8374,21.3293
+San Luis Potosí,El Naranjo,24058,El Naranjo,20959.0,823.34,-99.366,22.4901
+Sinaloa,Ahome,25001,Ahome,459310.0,3506.72,-109.1622,25.9353
+Sinaloa,Angostura,25002,Angostura,44093.0,1912.07,-108.1413,25.146
+Sinaloa,Badiraguato,25003,Badiraguato,26542.0,4845.91,-107.396,25.5909
+Sinaloa,Concordia,25004,Concordia,24899.0,2172.41,-105.9918,23.4142
+Sinaloa,Cosalá,25005,Cosalá,17012.0,2176.79,-106.7994,24.4815
+Sinaloa,Culiacán,25006,Culiacán,1003530.0,5742.18,-107.2529,24.6812
+Sinaloa,Choix,25007,Choix,29334.0,3220.38,-108.277,26.6803
+Sinaloa,Elota,25008,Elota,55339.0,1647.2,-106.8421,24.0434
+Sinaloa,Escuinapa,25009,Escuinapa,59988.0,1559.9,-105.6859,22.724
+Sinaloa,El Fuerte,25010,El Fuerte,96593.0,4103.61,-108.6784,26.262
+Sinaloa,Guasave,25011,Guasave,289370.0,2783.97,-108.5491,25.5181
+Sinaloa,Mazatlán,25012,Mazatlán,501441.0,2539.82,-106.3059,23.4684
+Sinaloa,Mocorito,25013,Mocorito,40358.0,2806.23,-107.7796,25.3599
+Sinaloa,Rosario,25014,Rosario,52345.0,2642.15,-105.8054,23.0562
+Sinaloa,Salvador Alvarado,25015,Salvador Alvarado,79492.0,775.11,-108.076,25.4185
+Sinaloa,San Ignacio,25016,San Ignacio,19505.0,5081.78,-106.3702,23.9545
+Sinaloa,Sinaloa,25017,Sinaloa,78670.0,6323.0,-108.1088,25.9691
+Sinaloa,Navolato,25018,Navolato,149122.0,2338.3,-107.7648,24.7232
+Sonora,Aconchi,26001,Aconchi,2563.0,368.6,-110.2224,29.7962
+Sonora,Agua Prieta,26002,Agua Prieta,91929.0,3950.11,-109.1974,31.1044
+Sonora,Álamos,26003,Álamos,24976.0,6433.8,-108.877,27.0511
+Sonora,Altar,26004,Altar,9492.0,4461.65,-111.9249,31.1759
+Sonora,Arivechi,26005,Arivechi,1177.0,727.3,-109.0504,28.8728
+Sonora,Arizpe,26006,Arizpe,2788.0,3075.18,-110.1893,30.4109
+Sonora,Atil,26007,Atil,626.0,300.72,-111.5449,30.816
+Sonora,Bacadéhuachi,26008,Bacadéhuachi,979.0,1067.23,-109.0877,29.8453
+Sonora,Bacanora,26009,Bacanora,759.0,1130.47,-109.3856,28.893
+Sonora,Bacerac,26010,Bacerac,1221.0,1346.03,-108.8198,30.3103
+Sonora,Bacoachi,26011,Bacoachi,1475.0,1232.17,-109.9791,30.6697
+Sonora,Bácum,26012,Bácum,23151.0,1585.94,-110.1591,27.7438
+Sonora,Banámichi,26013,Banámichi,1825.0,808.98,-110.2733,30.061
+Sonora,Baviácora,26014,Baviácora,3191.0,843.54,-110.1198,29.6246
+Sonora,Bavispe,26015,Bavispe,1169.0,1723.4,-109.0065,30.6178
+Sonora,Benjamín Hill,26016,Benjamín Hill,4988.0,1413.75,-111.2114,30.1702
+Sonora,Caborca,26017,Caborca,89122.0,10684.0,-112.5396,30.8249
+Sonora,Cajeme,26018,Cajeme,436484.0,4884.04,-109.8868,27.7928
+Sonora,Cananea,26019,Cananea,39451.0,2318.34,-110.2353,30.9885
+Sonora,Carbó,26020,Carbó,4946.0,2584.88,-111.0723,29.7196
+Sonora,La Colorada,26021,La Colorada,1848.0,4127.81,-110.3827,28.7243
+Sonora,Cucurpe,26022,Cucurpe,863.0,1579.54,-110.6306,30.4115
+Sonora,Cumpas,26023,Cumpas,5829.0,2012.3,-109.8099,30.0674
+Sonora,Divisaderos,26024,Divisaderos,753.0,386.16,-109.3768,29.6154
+Sonora,Empalme,26025,Empalme,51431.0,594.31,-110.6688,28.0085
+Sonora,Etchojoa,26026,Etchojoa,61309.0,950.43,-109.6886,27.0151
+Sonora,Fronteras,26027,Fronteras,9041.0,2618.86,-109.6479,30.8485
+Sonora,Granados,26028,Granados,1009.0,364.32,-109.3124,29.7611
+Sonora,Guaymas,26029,Guaymas,156863.0,7959.67,-110.6256,28.1429
+Sonora,Hermosillo,26030,Hermosillo,936263.0,16958.61,-111.4023,29.0277
+Sonora,Huachinera,26031,Huachinera,1186.0,1198.89,-108.9153,30.1231
+Sonora,Huásabas,26032,Huásabas,888.0,822.67,-109.3814,29.9755
+Sonora,Huatabampo,26033,Huatabampo,77682.0,1846.24,-109.4033,26.6486
+Sonora,Huépac,26034,Huépac,943.0,421.31,-110.2452,29.9303
+Sonora,Imuris,26035,Imuris,12536.0,2172.09,-110.7458,30.8473
+Sonora,Magdalena,26036,Magdalena,33049.0,1240.64,-111.0214,30.7314
+Sonora,Mazatán,26037,Mazatán,1101.0,683.92,-110.2096,28.9601
+Sonora,Moctezuma,26038,Moctezuma,5173.0,1879.76,-109.7238,29.7286
+Sonora,Naco,26039,Naco,5774.0,1239.48,-109.9572,31.2295
+Sonora,Nácori Chico,26040,Nácori Chico,1531.0,2836.07,-108.852,29.6353
+Sonora,Nacozari de García,26041,Nacozari de García,14369.0,1733.09,-109.4798,30.4872
+Sonora,Navojoa,26042,Navojoa,164387.0,2813.52,-109.4027,27.0781
+Sonora,Nogales,26043,Nogales,264782.0,1758.11,-111.0024,31.1988
+Sonora,Ónavas,26044,Ónavas,365.0,534.93,-109.4921,28.4573
+Sonora,Opodepe,26045,Opodepe,2438.0,2226.77,-110.8205,30.0292
+Sonora,Oquitoa,26046,Oquitoa,496.0,917.28,-111.6553,30.7616
+Sonora,Pitiquito,26047,Pitiquito,9122.0,9833.55,-112.0941,29.9517
+Sonora,Puerto Peñasco,26048,Puerto Peñasco,62689.0,6199.52,-113.2932,31.5294
+Sonora,Quiriego,26049,Quiriego,3090.0,3786.64,-109.3649,27.579
+Sonora,Rayón,26050,Rayón,1496.0,880.09,-110.545,29.7535
+Sonora,Rosario,26051,Rosario,4830.0,3525.13,-109.3184,28.0326
+Sonora,Sahuaripa,26052,Sahuaripa,5257.0,5010.41,-108.9941,29.01
+Sonora,San Felipe de Jesús,26053,San Felipe de Jesús,369.0,151.52,-110.3294,29.8764
+Sonora,San Javier,26054,San Javier,537.0,536.69,-109.7587,28.6095
+Sonora,San Luis Río Colorado,26055,San Luis Río Colorado,199021.0,8890.85,-114.3507,32.0172
+Sonora,San Miguel de Horcasitas,26056,San Miguel de Horcasitas,10729.0,1117.03,-110.7986,29.463
+Sonora,San Pedro de la Cueva,26057,San Pedro de la Cueva,1458.0,2232.38,-109.6711,29.2658
+Sonora,Santa Ana,26058,Santa Ana,16203.0,1478.12,-111.059,30.4516
+Sonora,Santa Cruz,26059,Santa Cruz,1835.0,1002.09,-110.5488,31.192
+Sonora,Sáric,26060,Sáric,2058.0,1354.76,-111.4541,31.2818
+Sonora,Soyopa,26061,Soyopa,1368.0,1719.12,-109.6117,28.7898
+Sonora,Suaqui Grande,26062,Suaqui Grande,1114.0,916.12,-109.8865,28.3916
+Sonora,Tepache,26063,Tepache,1178.0,779.62,-109.5279,29.4722
+Sonora,Trincheras,26064,Trincheras,1381.0,3013.66,-111.5816,30.3121
+Sonora,Tubutama,26065,Tubutama,1473.0,1727.04,-111.4028,30.9213
+Sonora,Ures,26066,Ures,8548.0,3091.96,-110.3292,29.3422
+Sonora,Villa Hidalgo,26067,Villa Hidalgo,1429.0,1477.55,-109.3344,30.2344
+Sonora,Villa Pesqueira,26068,Villa Pesqueira,1043.0,1124.71,-109.9706,29.0868
+Sonora,Yécora,26069,Yécora,4793.0,2671.52,-108.9652,28.4198
+Sonora,General Plutarco Elías Calles,26070,General Plutarco Elías Calles,13627.0,3659.49,-112.9083,31.72
+Sonora,Benito Juárez,26071,Benito Juárez,21692.0,370.09,-109.8514,27.1064
+Sonora,San Ignacio Río Muerto,26072,San Ignacio Río Muerto,14279.0,1248.23,-110.3353,27.3604
+Tabasco,Balancán,27001,Balancán,58524.0,3588.93,-91.3117,17.8048
+Tabasco,Cárdenas,27002,Cárdenas,243229.0,2056.64,-93.6468,18.1702
+Tabasco,Centla,27003,Centla,107731.0,2706.97,-92.5866,18.3618
+Tabasco,Centro,27004,Centro,683607.0,1723.27,-92.8602,18.0091
+Tabasco,Comalcalco,27005,Comalcalco,214877.0,770.63,-93.3367,18.2869
+Tabasco,Cunduacán,27006,Cunduacán,137257.0,600.62,-93.2207,18.0766
+Tabasco,Emiliano Zapata,27007,Emiliano Zapata,32181.0,594.24,-91.6758,17.7051
+Tabasco,Huimanguillo,27008,Huimanguillo,190885.0,3729.71,-93.6998,17.8264
+Tabasco,Jalapa,27009,Jalapa,37749.0,594.26,-92.787,17.7636
+Tabasco,Jalpa de Méndez,27010,Jalpa de Méndez,91185.0,370.8,-93.0839,18.2133
+Tabasco,Jonuta,27011,Jonuta,30798.0,1650.02,-92.1434,18.0791
+Tabasco,Macuspana,27012,Macuspana,158601.0,2436.91,-92.4586,17.845
+Tabasco,Nacajuca,27013,Nacajuca,150300.0,537.02,-92.9486,18.1879
+Tabasco,Paraíso,27014,Paraíso,96741.0,409.86,-93.2009,18.3812
+Tabasco,Tacotalpa,27015,Tacotalpa,47905.0,737.0,-92.7326,17.5282
+Tabasco,Teapa,27016,Teapa,58718.0,422.18,-92.9524,17.6233
+Tabasco,Tenosique,27017,Tenosique,62310.0,1888.53,-91.2936,17.4264
+Tamaulipas,Abasolo,28001,Abasolo,9822.0,1863.05,-98.2683,24.134
+Tamaulipas,Aldama,28002,Aldama,28725.0,3831.37,-98.0356,23.0022
+Tamaulipas,Altamira,28003,Altamira,269790.0,1665.41,-98.0826,22.5421
+Tamaulipas,Antiguo Morelos,28004,Antiguo Morelos,8850.0,583.7,-99.0798,22.5623
+Tamaulipas,Burgos,28005,Burgos,4256.0,1909.04,-98.8465,24.9286
+Tamaulipas,Bustamante,28006,Bustamante,7542.0,1453.6,-99.8727,23.3268
+Tamaulipas,Camargo,28007,Camargo,16546.0,932.17,-98.8591,26.1836
+Tamaulipas,Casas,28008,Casas,4143.0,3021.07,-98.6164,23.5394
+Tamaulipas,Ciudad Madero,28009,Ciudad Madero,205933.0,48.65,-97.8283,22.2795
+Tamaulipas,Cruillas,28010,Cruillas,1671.0,1893.52,-98.4401,24.6286
+Tamaulipas,Gómez Farías,28011,Gómez Farías,8288.0,732.09,-99.1785,23.0067
+Tamaulipas,González,28012,González,41470.0,3250.58,-98.5545,22.7864
+Tamaulipas,Güémez,28013,Güémez,15032.0,1212.11,-99.0867,23.8855
+Tamaulipas,Guerrero,28014,Guerrero,3803.0,2445.81,-99.4827,26.9041
+Tamaulipas,Gustavo Díaz Ordaz,28015,Gustavo Díaz Ordaz,15677.0,433.3,-98.6412,26.1364
+Tamaulipas,Hidalgo,28016,Hidalgo,17012.0,2140.86,-99.3805,24.1955
+Tamaulipas,Jaumave,28017,Jaumave,15994.0,2669.65,-99.4127,23.4784
+Tamaulipas,Jiménez,28018,Jiménez,6375.0,1673.33,-98.5203,24.2623
+Tamaulipas,Llera,28019,Llera,14645.0,2574.73,-98.8574,23.272
+Tamaulipas,Mainero,28020,Mainero,2048.0,365.02,-99.5644,24.5879
+Tamaulipas,El Mante,28021,El Mante,106144.0,1641.33,-98.8332,22.5718
+Tamaulipas,Matamoros,28022,Matamoros,541979.0,4652.66,-97.5325,25.6119
+Tamaulipas,Méndez,28023,Méndez,4280.0,2538.29,-98.44,25.2238
+Tamaulipas,Mier,28024,Mier,6385.0,924.6,-99.2569,26.4151
+Tamaulipas,Miguel Alemán,28025,Miguel Alemán,26237.0,640.06,-99.0674,26.2386
+Tamaulipas,Miquihuana,28026,Miquihuana,3704.0,887.4,-99.7739,23.6191
+Tamaulipas,Nuevo Laredo,28027,Nuevo Laredo,425058.0,1226.02,-99.6738,27.4758
+Tamaulipas,Nuevo Morelos,28028,Nuevo Morelos,3810.0,303.78,-99.204,22.5075
+Tamaulipas,Ocampo,28029,Ocampo,13190.0,1480.79,-99.3359,22.8298
+Tamaulipas,Padilla,28030,Padilla,13618.0,1362.01,-98.8461,24.0226
+Tamaulipas,Palmillas,28031,Palmillas,1917.0,481.14,-99.5653,23.2718
+Tamaulipas,Reynosa,28032,Reynosa,704767.0,3153.05,-98.3734,25.8102
+Tamaulipas,Río Bravo,28033,Río Bravo,132484.0,1586.8,-98.0378,25.7444
+Tamaulipas,San Carlos,28034,San Carlos,7411.0,2921.45,-98.9758,24.4758
+Tamaulipas,San Fernando,28035,San Fernando,51405.0,6937.13,-97.9581,24.8911
+Tamaulipas,San Nicolás,28036,San Nicolás,926.0,545.83,-98.7697,24.632
+Tamaulipas,Soto La Marina,28037,Soto la Marina,23673.0,6736.27,-98.0371,23.7835
+Tamaulipas,Tampico,28038,Tampico,297562.0,114.8,-97.9013,22.2786
+Tamaulipas,Tula,28039,Tula,28230.0,3083.51,-99.7763,22.9399
+Tamaulipas,Valle Hermoso,28040,Valle Hermoso,60055.0,901.52,-97.8448,25.7007
+Tamaulipas,Victoria,28041,Victoria,349688.0,1466.96,-99.1667,23.697
+Tamaulipas,Villagrán,28042,Villagrán,5361.0,1291.04,-99.36,24.5606
+Tamaulipas,Xicoténcatl,28043,Xicoténcatl,22229.0,872.85,-98.9315,23.0057
+Tlaxcala,Amaxac de Guerrero,29001,Amaxac de Guerrero,11403.0,11.2,-98.1661,19.3553
+Tlaxcala,Apetatitlán de Antonio Carvajal,29002,Apetatitlán de Antonio Carvajal,16003.0,11.65,-98.1947,19.3515
+Tlaxcala,Atlangatepec,29003,Atlangatepec,7087.0,107.61,-98.1831,19.5449
+Tlaxcala,Atltzayanca,29004,Atltzayanca,18111.0,190.39,-97.793,19.4117
+Tlaxcala,Apizaco,29005,Apizaco,80725.0,43.78,-98.1271,19.4235
+Tlaxcala,Calpulalpan,29006,Calpulalpan,51172.0,254.71,-98.5894,19.561
+Tlaxcala,El Carmen Tequexquitla,29007,El Carmen Tequexquitla,17332.0,58.61,-97.6743,19.3357
+Tlaxcala,Cuapiaxtla,29008,Cuapiaxtla,16222.0,82.87,-97.7646,19.3313
+Tlaxcala,Cuaxomulco,29009,Cuaxomulco,5928.0,17.12,-98.0914,19.3493
+Tlaxcala,Chiautempan,29010,Chiautempan,73215.0,77.12,-98.1309,19.2909
+Tlaxcala,Muñoz de Domingo Arenas,29011,Muñoz de Domingo Arenas,4755.0,36.5,-98.2335,19.5061
+Tlaxcala,Españita,29012,Españita,9416.0,140.11,-98.4369,19.4445
+Tlaxcala,Huamantla,29013,Huamantla,98764.0,346.59,-97.9357,19.3326
+Tlaxcala,Hueyotlipan,29014,Hueyotlipan,15190.0,176.51,-98.3423,19.4882
+Tlaxcala,Ixtacuixtla de Mariano Matamoros,29015,Ixtacuixtla de Mariano Matamoros,38970.0,161.98,-98.3833,19.3561
+Tlaxcala,Ixtenco,29016,Ixtenco,7504.0,44.53,-97.9114,19.2576
+Tlaxcala,Mazatecochco de José María Morelos,29017,Mazatecochco de José María Morelos,11592.0,14.69,-98.1643,19.1917
+Tlaxcala,Contla de Juan Cuamatzi,29018,Contla de Juan Cuamatzi,38579.0,26.23,-98.1334,19.32
+Tlaxcala,Tepetitla de Lardizábal,29019,Tepetitla de Lardizábal,22274.0,23.18,-98.3792,19.282
+Tlaxcala,Sanctórum de Lázaro Cárdenas,29020,Sanctórum de Lázaro Cárdenas,9432.0,99.21,-98.4408,19.5473
+Tlaxcala,Nanacamilpa de Mariano Arista,29021,Nanacamilpa de Mariano Arista,18686.0,108.55,-98.554,19.4998
+Tlaxcala,Acuamanala de Miguel Hidalgo,29022,Acuamanala de Miguel Hidalgo,6432.0,15.04,-98.1705,19.2169
+Tlaxcala,Natívitas,29023,Natívitas,26309.0,52.66,-98.332,19.2333
+Tlaxcala,Panotla,29024,Panotla,28357.0,61.14,-98.2842,19.3521
+Tlaxcala,San Pablo del Monte,29025,San Pablo del Monte,82688.0,59.83,-98.1406,19.1562
+Tlaxcala,Santa Cruz Tlaxcala,29026,Santa Cruz Tlaxcala,24116.0,25.97,-98.1306,19.3529
+Tlaxcala,Tenancingo,29027,Tenancingo,12974.0,12.56,-98.1922,19.1499
+Tlaxcala,Teolocholco,29028,Teolocholco,25257.0,76.76,-98.1162,19.2228
+Tlaxcala,Tepeyanco,29029,Tepeyanco,13328.0,16.55,-98.2283,19.2471
+Tlaxcala,Terrenate,29030,Terrenate,15475.0,155.13,-97.9345,19.484
+Tlaxcala,Tetla de la Solidaridad,29031,Tetla de la Solidaridad,35284.0,170.32,-98.0764,19.4822
+Tlaxcala,Tetlatlahuca,29032,Tetlatlahuca,13561.0,26.22,-98.2874,19.2339
+Tlaxcala,Tlaxcala,29033,Tlaxcala,99896.0,52.1,-98.2367,19.3093
+Tlaxcala,Tlaxco,29034,Tlaxco,45438.0,577.28,-98.1773,19.6201
+Tlaxcala,Tocatlán,29035,Tocatlán,6294.0,14.3,-98.0161,19.3888
+Tlaxcala,Totolac,29036,Totolac,22529.0,13.89,-98.2485,19.3361
+Tlaxcala,Ziltlaltépec de Trinidad Sánchez Santos,29037,Ziltlaltépec de Trinidad Sánchez Santos,9207.0,77.33,-97.9267,19.2117
+Tlaxcala,Tzompantepec,29038,Tzompantepec,18006.0,38.52,-98.0852,19.3807
+Tlaxcala,Xaloztoc,29039,Xaloztoc,25607.0,41.64,-98.0292,19.4162
+Tlaxcala,Xaltocan,29040,Xaltocan,10601.0,103.11,-98.2396,19.4302
+Tlaxcala,Papalotla de Xicohténcatl,29041,Papalotla de Xicohténcatl,33499.0,22.86,-98.1964,19.1725
+Tlaxcala,Xicohtzinco,29042,Xicohtzinco,14197.0,7.8,-98.241,19.1706
+Tlaxcala,Yauhquemehcan,29043,Yauhquemehcan,42242.0,37.51,-98.1777,19.4017
+Tlaxcala,Zacatelco,29044,Zacatelco,45717.0,29.59,-98.2604,19.1938
+Tlaxcala,Benito Juárez,29045,Benito Juárez,6211.0,26.01,-98.4094,19.595
+Tlaxcala,Emiliano Zapata,29046,Emiliano Zapata,4951.0,50.24,-97.9259,19.5639
+Tlaxcala,Lázaro Cárdenas,29047,Lázaro Cárdenas,3534.0,25.52,-97.9908,19.5333
+Tlaxcala,La Magdalena Tlaltelulco,29048,La Magdalena Tlaltelulco,19036.0,11.86,-98.1914,19.278
+Tlaxcala,San Damián Texóloc,29049,San Damián Texóloc,5884.0,10.24,-98.2985,19.2862
+Tlaxcala,San Francisco Tetlanohcan,29050,San Francisco Tetlanohcan,11761.0,42.02,-98.0835,19.2578
+Tlaxcala,San Jerónimo Zacualpan,29051,San Jerónimo Zacualpan,4092.0,7.81,-98.2641,19.2481
+Tlaxcala,San José Teacalco,29052,San José Teacalco,6436.0,36.89,-98.0455,19.3235
+Tlaxcala,San Juan Huactzinco,29053,San Juan Huactzinco,7688.0,4.57,-98.2539,19.2347
+Tlaxcala,San Lorenzo Axocomanitla,29054,San Lorenzo Axocomanitla,5689.0,4.51,-98.261,19.2172
+Tlaxcala,San Lucas Tecopilco,29055,San Lucas Tecopilco,3077.0,28.89,-98.2556,19.4913
+Tlaxcala,Santa Ana Nopalucan,29056,Santa Ana Nopalucan,7952.0,9.23,-98.3332,19.297
+Tlaxcala,Santa Apolonia Teacalco,29057,Santa Apolonia Teacalco,4636.0,7.99,-98.3134,19.2459
+Tlaxcala,Santa Catarina Ayometla,29058,Santa Catarina Ayometla,9463.0,10.12,-98.2164,19.1934
+Tlaxcala,Santa Cruz Quilehtla,29059,Santa Cruz Quilehtla,7750.0,5.45,-98.2046,19.2112
+Tlaxcala,Santa Isabel Xiloxoxtla,29060,Santa Isabel Xiloxoxtla,5443.0,6.05,-98.2066,19.2624
+Veracruz,Acajete,30001,Acajete,9701.0,98.03,-97.0442,19.5649
+Veracruz,Acatlán,30002,Acatlán,3441.0,18.32,-96.8402,19.6917
+Veracruz,Acayucan,30003,Acayucan,80815.0,657.77,-95.0326,18.0367
+Veracruz,Actopan,30004,Actopan,41742.0,862.66,-96.5285,19.5463
+Veracruz,Acula,30005,Acula,5253.0,195.63,-95.804,18.5541
+Veracruz,Acultzingo,30006,Acultzingo,23100.0,169.42,-97.2764,18.7161
+Veracruz,Camarón de Tejeda,30007,Camarón de Tejeda,6538.0,124.45,-96.569,19.0109
+Veracruz,Alpatláhuac,30008,Alpatláhuac,10338.0,71.1,-97.1357,19.0977
+Veracruz,Alto Lucero de Gutiérrez Barrios,30009,Alto Lucero de Gutiérrez Barrios,28184.0,650.18,-96.5829,19.718
+Veracruz,Altotonga,30010,Altotonga,64234.0,329.45,-97.1273,19.7763
+Veracruz,Alvarado,30011,Alvarado,57035.0,830.7,-95.8503,18.8001
+Veracruz,Amatitlán,30012,Amatitlán,7866.0,135.49,-95.6897,18.433
+Veracruz,Naranjos Amatlán,30013,Naranjos Amatlán,26843.0,136.32,-97.6854,21.3132
+Veracruz,Amatlán de los Reyes,30014,Amatlán de los Reyes,46955.0,151.91,-96.8762,18.8598
+Veracruz,Ángel R. Cabada,30015,Angel R. Cabada,33839.0,432.05,-95.3923,18.6021
+Veracruz,La Antigua,30016,La Antigua,28682.0,132.25,-96.3089,19.3102
+Veracruz,Apazapan,30017,Apazapan,4709.0,67.89,-96.67,19.3382
+Veracruz,Aquila,30018,Aquila,1978.0,20.75,-97.3242,18.7889
+Veracruz,Astacinga,30019,Astacinga,6909.0,29.93,-97.1003,18.5618
+Veracruz,Atlahuilco,30020,Atlahuilco,11577.0,62.38,-97.1079,18.6791
+Veracruz,Atoyac,30021,Atoyac,23461.0,123.22,-96.7965,18.9279
+Veracruz,Atzacan,30022,Atzacan,22651.0,65.57,-97.0779,18.9443
+Veracruz,Atzalan,30023,Atzalan,49180.0,523.45,-97.1158,19.9081
+Veracruz,Tlaltetela,30024,Tlaltetela,16485.0,278.64,-96.8248,19.2885
+Veracruz,Ayahualulco,30025,Ayahualulco,27217.0,173.54,-97.195,19.4047
+Veracruz,Banderilla,30026,Banderilla,25993.0,19.86,-96.9429,19.5868
+Veracruz,Benito Juárez,30027,Benito Juárez,16120.0,233.27,-98.1786,20.8192
+Veracruz,Boca del Río,30028,Boca del Río,144550.0,38.27,-96.121,19.1175
+Veracruz,Calcahualco,30029,Calcahualco,13701.0,134.49,-97.1783,19.1133
+Veracruz,Camerino Z. Mendoza,30030,Camerino Z. Mendoza,41835.0,20.97,-97.1634,18.7904
+Veracruz,Carrillo Puerto,30031,Carrillo Puerto,18888.0,250.43,-96.5819,18.8166
+Veracruz,Catemaco,30032,Catemaco,49451.0,661.26,-95.0258,18.4348
+Veracruz,Cazones de Herrera,30033,Cazones de Herrera,24421.0,273.11,-97.2855,20.7144
+Veracruz,Cerro Azul,30034,Cerro Azul,25011.0,91.26,-97.7692,21.1874
+Veracruz,Citlaltépetl,30035,Citlaltépetl,11165.0,81.47,-97.8888,21.3428
+Veracruz,Coacoatzintla,30036,Coacoatzintla,11018.0,44.07,-96.9498,19.6762
+Veracruz,Coahuitlán,30037,Coahuitlán,8176.0,41.88,-97.7058,20.2691
+Veracruz,Coatepec,30038,Coatepec,93911.0,202.92,-96.9305,19.4475
+Veracruz,Coatzacoalcos,30039,Coatzacoalcos,310698.0,312.93,-94.3974,18.1326
+Veracruz,Coatzintla,30040,Coatzintla,55016.0,278.46,-97.5374,20.4275
+Veracruz,Coetzala,30041,Coetzala,2355.0,9.47,-96.9215,18.7754
+Veracruz,Colipa,30042,Colipa,5743.0,130.79,-96.7052,19.9335
+Veracruz,Comapa,30043,Comapa,19876.0,311.86,-96.6855,19.1392
+Veracruz,Córdoba,30044,Córdoba,204721.0,160.35,-96.9385,18.9324
+Veracruz,Cosamaloapan de Carpio,30045,Cosamaloapan de Carpio,54737.0,520.77,-95.9723,18.3021
+Veracruz,Cosautlán de Carvajal,30046,Cosautlán de Carvajal,16167.0,76.83,-96.9671,19.3314
+Veracruz,Coscomatepec,30047,Coscomatepec,59471.0,158.59,-97.0895,19.0533
+Veracruz,Cosoleacaque,30048,Cosoleacaque,130903.0,277.72,-94.5681,18.0162
+Veracruz,Cotaxtla,30049,Cotaxtla,22050.0,538.98,-96.3662,18.8627
+Veracruz,Coxquihui,30050,Coxquihui,16333.0,80.5,-97.5503,20.2146
+Veracruz,Coyutla,30051,Coyutla,23096.0,234.71,-97.6657,20.3384
+Veracruz,Cuichapa,30052,Cuichapa,11869.0,34.82,-96.8209,18.7676
+Veracruz,Cuitláhuac,30053,Cuitláhuac,28075.0,150.79,-96.6595,18.7763
+Veracruz,Chacaltianguis,30054,Chacaltianguis,11461.0,291.39,-95.8071,18.2134
+Veracruz,Chalma,30055,Chalma,13527.0,152.41,-98.389,21.2085
+Veracruz,Chiconamel,30056,Chiconamel,6610.0,92.89,-98.477,21.2613
+Veracruz,Chiconquiaco,30057,Chiconquiaco,13881.0,134.12,-96.7746,19.7544
+Veracruz,Chicontepec,30058,Chicontepec,53858.0,939.05,-98.0406,21.0033
+Veracruz,Chinameca,30059,Chinameca,22638.0,175.03,-94.7012,18.0598
+Veracruz,Chinampa de Gorostiza,30060,Chinampa de Gorostiza,16283.0,140.59,-97.669,21.3765
+Veracruz,Las Choapas,30061,Las Choapas,81080.0,3520.36,-93.9572,17.5358
+Veracruz,Chocamán,30062,Chocamán,20839.0,44.45,-97.0395,19.0006
+Veracruz,Chontla,30063,Chontla,13359.0,391.54,-97.9783,21.3862
+Veracruz,Chumatlán,30064,Chumatlán,4008.0,23.06,-97.5851,20.2228
+Veracruz,Emiliano Zapata,30065,Emiliano Zapata,85489.0,417.03,-96.7314,19.44
+Veracruz,Espinal,30066,Espinal,26830.0,241.59,-97.4968,20.2759
+Veracruz,Filomeno Mata,30067,Filomeno Mata,19179.0,43.42,-97.6991,20.2053
+Veracruz,Fortín,30068,Fortín,66372.0,61.37,-96.9901,18.9022
+Veracruz,Gutiérrez Zamora,30069,Gutiérrez Zamora,24085.0,179.98,-97.1096,20.4464
+Veracruz,Hidalgotitlán,30070,Hidalgotitlán,18275.0,1014.28,-94.6248,17.5609
+Veracruz,Huatusco,30071,Huatusco,59920.0,203.53,-96.9398,19.1368
+Veracruz,Huayacocotla,30072,Huayacocotla,21796.0,523.75,-98.4676,20.5177
+Veracruz,Hueyapan de Ocampo,30073,Hueyapan de Ocampo,41670.0,712.2,-95.1548,18.1971
+Veracruz,Huiloapan de Cuauhtémoc,30074,Huiloapan de Cuauhtémoc,7293.0,18.78,-97.1331,18.8173
+Veracruz,Ignacio de la Llave,30075,Ignacio de la Llave,16525.0,398.15,-95.9635,18.6655
+Veracruz,Ilamatlán,30076,Ilamatlán,13377.0,155.77,-98.4265,20.7813
+Veracruz,Isla,30077,Isla,42807.0,929.83,-95.5584,18.0821
+Veracruz,Ixcatepec,30078,Ixcatepec,12379.0,177.33,-98.021,21.2386
+Veracruz,Ixhuacán de los Reyes,30079,Ixhuacán de los Reyes,11387.0,150.28,-97.0923,19.3656
+Veracruz,Ixhuatlán del Café,30080,Ixhuatlán del Café,23132.0,129.79,-96.9308,19.0374
+Veracruz,Ixhuatlancillo,30081,Ixhuatlancillo,27295.0,52.54,-97.1666,18.8899
+Veracruz,Ixhuatlán del Sureste,30082,Ixhuatlán del Sureste,15831.0,157.22,-94.3951,17.9861
+Veracruz,Ixhuatlán de Madero,30083,Ixhuatlán de Madero,50836.0,671.04,-98.01,20.7231
+Veracruz,Ixmatlahuacan,30084,Ixmatlahuacan,5574.0,348.34,-95.8869,18.4739
+Veracruz,Ixtaczoquitlán,30085,Ixtaczoquitlán,74004.0,137.79,-97.029,18.8506
+Veracruz,Jalacingo,30086,Jalacingo,46794.0,208.7,-97.2919,19.7647
+Veracruz,Xalapa,30087,Xalapa,488531.0,125.01,-96.8883,19.5439
+Veracruz,Jalcomulco,30088,Jalcomulco,5054.0,72.94,-96.7558,19.3395
+Veracruz,Jáltipan,30089,Jáltipan,38669.0,317.85,-94.7151,17.8704
+Veracruz,Jamapa,30090,Jamapa,11132.0,132.53,-96.2532,18.9997
+Veracruz,Jesús Carranza,30091,Jesús Carranza,28524.0,1417.68,-94.9044,17.4184
+Veracruz,Xico,30092,Xico,39623.0,179.57,-97.0583,19.4478
+Veracruz,Jilotepec,30093,Jilotepec,16585.0,56.45,-96.9165,19.6112
+Veracruz,Juan Rodríguez Clara,30094,Juan Rodríguez Clara,38367.0,995.3,-95.3659,17.9815
+Veracruz,Juchique de Ferrer,30095,Juchique de Ferrer,15059.0,188.37,-96.6616,19.8189
+Veracruz,Landero y Coss,30096,Landero y Coss,1543.0,17.66,-96.8538,19.744
+Veracruz,Lerdo de Tejada,30097,Lerdo de Tejada,19123.0,84.29,-95.5006,18.6566
+Veracruz,Magdalena,30098,Magdalena,3299.0,13.81,-97.0462,18.7672
+Veracruz,Maltrata,30099,Maltrata,18327.0,110.93,-97.2657,18.8365
+Veracruz,Manlio Fabio Altamirano,30100,Manlio Fabio Altamirano,23918.0,247.9,-96.3395,19.1049
+Veracruz,Mariano Escobedo,30101,Mariano Escobedo,38670.0,69.74,-97.1839,18.933
+Veracruz,Martínez de la Torre,30102,Martínez de la Torre,108842.0,399.81,-97.051,20.1335
+Veracruz,Mecatlán,30103,Mecatlán,12799.0,43.75,-97.6526,20.208
+Veracruz,Mecayapan,30104,Mecayapan,17134.0,297.57,-94.7945,18.1854
+Veracruz,Medellín de Bravo,30105,Medellín de Bravo,95202.0,398.56,-96.1619,18.9883
+Veracruz,Miahuatlán,30106,Miahuatlán,4841.0,29.56,-96.8814,19.724
+Veracruz,Las Minas,30107,Las Minas,2934.0,50.92,-97.1499,19.7039
+Veracruz,Minatitlán,30108,Minatitlán,144776.0,2124.92,-94.3887,17.7114
+Veracruz,Misantla,30109,Misantla,65761.0,524.93,-96.8854,19.9626
+Veracruz,Mixtla de Altamirano,30110,Mixtla de Altamirano,12125.0,66.72,-96.9768,18.5917
+Veracruz,Moloacán,30111,Moloacán,16493.0,250.39,-94.2857,17.9827
+Veracruz,Naolinco,30112,Naolinco,22835.0,108.73,-96.841,19.6333
+Veracruz,Naranjal,30113,Naranjal,4614.0,18.65,-96.9571,18.7949
+Veracruz,Nautla,30114,Nautla,10130.0,356.61,-96.7933,20.107
+Veracruz,Nogales,30115,Nogales,37314.0,64.65,-97.199,18.8254
+Veracruz,Oluta,30116,Oluta,17027.0,78.27,-94.8917,17.9032
+Veracruz,Omealca,30117,Omealca,23773.0,214.47,-96.7032,18.712
+Veracruz,Orizaba,30118,Orizaba,123182.0,27.77,-97.1048,18.8559
+Veracruz,Otatitlán,30119,Otatitlán,5651.0,50.0,-96.0343,18.1675
+Veracruz,Oteapan,30120,Oteapan,10343.0,22.4,-94.6736,17.9888
+Veracruz,Ozuluama de Mascareñas,30121,Ozuluama de Mascareñas,22756.0,2397.92,-97.8476,21.7213
+Veracruz,Pajapan,30122,Pajapan,18051.0,310.26,-94.6775,18.2026
+Veracruz,Pánuco,30123,Pánuco,96185.0,3176.34,-98.2564,22.114
+Veracruz,Papantla,30124,Papantla,159910.0,1460.61,-97.2863,20.4109
+Veracruz,Paso del Macho,30125,Paso del Macho,31894.0,401.87,-96.663,18.9427
+Veracruz,Paso de Ovejas,30126,Paso de Ovejas,33442.0,389.24,-96.45,19.2464
+Veracruz,La Perla,30127,La Perla,28258.0,138.3,-97.1923,18.9897
+Veracruz,Perote,30128,Perote,77432.0,610.89,-97.2789,19.5284
+Veracruz,Platón Sánchez,30129,Platón Sánchez,18053.0,245.46,-98.3757,21.2948
+Veracruz,Playa Vicente,30130,Playa Vicente,39327.0,1196.6,-95.6452,17.767
+Veracruz,Poza Rica de Hidalgo,30131,Poza Rica de Hidalgo,189457.0,64.29,-97.4385,20.53
+Veracruz,Las Vigas de Ramírez,30132,Las Vigas de Ramírez,20300.0,100.05,-97.0948,19.6223
+Veracruz,Pueblo Viejo,30133,Pueblo Viejo,57909.0,289.39,-97.9248,22.1581
+Veracruz,Rafael Delgado,30135,Rafael Delgado,24127.0,26.52,-97.0956,18.8029
+Veracruz,Rafael Lucio,30136,Rafael Lucio,8343.0,11.56,-96.9848,19.5996
+Veracruz,Los Reyes,30137,Los Reyes,6308.0,34.31,-97.0434,18.674
+Veracruz,Río Blanco,30138,Río Blanco,41795.0,15.29,-97.1509,18.8445
+Veracruz,Saltabarranca,30139,Saltabarranca,6126.0,108.83,-95.5214,18.562
+Veracruz,San Andrés Tenejapan,30140,San Andrés Tenejapan,3134.0,21.97,-97.093,18.7723
+Veracruz,San Andrés Tuxtla,30141,San Andrés Tuxtla,162428.0,960.36,-95.2222,18.4673
+Veracruz,San Juan Evangelista,30142,San Juan Evangelista,32631.0,1265.76,-95.162,17.766
+Veracruz,Santiago Tuxtla,30143,Santiago Tuxtla,57085.0,619.77,-95.3998,18.3993
+Veracruz,Sayula de Alemán,30144,Sayula de Alemán,32400.0,664.62,-94.9459,17.7247
+Veracruz,Soconusco,30145,Soconusco,16574.0,96.58,-94.8346,18.0025
+Veracruz,Sochiapa,30146,Sochiapa,3925.0,16.39,-96.9223,19.1732
+Veracruz,Soledad Atzompa,30147,Soledad Atzompa,24578.0,115.09,-97.1862,18.7069
+Veracruz,Soledad de Doblado,30148,Soledad de Doblado,28130.0,417.35,-96.4532,19.0489
+Veracruz,Soteapan,30149,Soteapan,34385.0,481.3,-94.9008,18.237
+Veracruz,Tamalín,30150,Tamalín,11631.0,401.03,-97.6277,21.5243
+Veracruz,Tamiahua,30151,Tamiahua,21902.0,1020.88,-97.4965,21.324
+Veracruz,Tampico Alto,30152,Tampico Alto,11561.0,877.08,-97.7784,21.9362
+Veracruz,Tancoco,30153,Tancoco,5795.0,156.59,-97.7789,21.263
+Veracruz,Tantima,30154,Tantima,11991.0,334.48,-97.756,21.427
+Veracruz,Tantoyuca,30155,Tantoyuca,99959.0,1305.82,-98.1713,21.389
+Veracruz,Tatatila,30156,Tatatila,6041.0,92.16,-97.0842,19.7116
+Veracruz,Castillo de Teayo,30157,Castillo de Teayo,20145.0,273.41,-97.6691,20.7319
+Veracruz,Tecolutla,30158,Tecolutla,24551.0,532.58,-97.0253,20.3856
+Veracruz,Tehuipango,30159,Tehuipango,29686.0,88.2,-97.0524,18.5299
+Veracruz,Álamo Temapache,30160,Álamo Temapache,107270.0,1280.62,-97.7102,20.9711
+Veracruz,Tempoal,30161,Tempoal,34408.0,1155.47,-98.3816,21.5689
+Veracruz,Tenampa,30162,Tenampa,6448.0,65.4,-96.841,19.2603
+Veracruz,Tenochtitlán,30163,Tenochtitlán,5040.0,87.06,-96.9392,19.8145
+Veracruz,Teocelo,30164,Teocelo,16957.0,60.99,-96.9416,19.3738
+Veracruz,Tepatlaxco,30165,Tepatlaxco,8925.0,60.38,-96.8532,19.045
+Veracruz,Tepetlán,30166,Tepetlán,9405.0,95.81,-96.7733,19.6686
+Veracruz,Tepetzintla,30167,Tepetzintla,14619.0,227.95,-97.8631,21.1487
+Veracruz,Tequila,30168,Tequila,16343.0,100.31,-97.0443,18.7368
+Veracruz,José Azueta,30169,José Azueta,22709.0,537.19,-95.7021,18.1141
+Veracruz,Texcatepec,30170,Texcatepec,10824.0,195.8,-98.3088,20.6242
+Veracruz,Texhuacán,30171,Texhuacán,5575.0,42.81,-97.0321,18.619
+Veracruz,Texistepec,30172,Texistepec,19925.0,450.48,-94.797,17.7855
+Veracruz,Tezonapa,30173,Tezonapa,54537.0,524.62,-96.7762,18.5797
+Veracruz,Tierra Blanca,30174,Tierra Blanca,95602.0,1522.61,-96.2865,18.5498
+Veracruz,Tihuatlán,30175,Tihuatlán,92726.0,720.42,-97.5302,20.6604
+Veracruz,Tlacojalpan,30176,Tlacojalpan,4489.0,103.05,-95.9465,18.1961
+Veracruz,Tlacolulan,30177,Tlacolulan,11685.0,133.61,-97.0046,19.702
+Veracruz,Tlacotalpan,30178,Tlacotalpan,12898.0,580.35,-95.623,18.5337
+Veracruz,Tlacotepec de Mejía,30179,Tlacotepec de Mejía,4284.0,65.51,-96.7813,19.1833
+Veracruz,Tlachichilco,30180,Tlachichilco,10900.0,226.38,-98.1853,20.6116
+Veracruz,Tlalixcoyan,30181,Tlalixcoyan,37795.0,920.74,-96.1695,18.755
+Veracruz,Tlalnelhuayocan,30182,Tlalnelhuayocan,19664.0,36.81,-96.983,19.5411
+Veracruz,Tlapacoyan,30183,Tlapacoyan,61377.0,168.46,-97.1744,20.0236
+Veracruz,Tlaquilpa,30184,Tlaquilpa,7933.0,56.58,-97.1049,18.6094
+Veracruz,Tlilapan,30185,Tlilapan,5548.0,11.25,-97.0773,18.7944
+Veracruz,Tomatlán,30186,Tomatlán,7197.0,18.83,-96.9968,19.0219
+Veracruz,Tonayán,30187,Tonayán,6105.0,50.39,-96.9214,19.7235
+Veracruz,Totutla,30188,Totutla,17217.0,98.22,-96.8971,19.2262
+Veracruz,Tuxpan,30189,Tuxpan,154600.0,966.98,-97.4118,20.9348
+Veracruz,Tuxtilla,30190,Tuxtilla,2258.0,56.3,-95.8801,18.1879
+Veracruz,Ursulo Galván,30191,Ursulo Galván,30097.0,125.0,-96.3875,19.4376
+Veracruz,Vega de Alatorre,30192,Vega de Alatorre,20204.0,339.6,-96.6343,19.9768
+Veracruz,Veracruz,30193,Veracruz,607209.0,250.05,-96.2213,19.1863
+Veracruz,Villa Aldama,30194,Villa Aldama,12492.0,51.61,-97.2029,19.6519
+Veracruz,Xoxocotla,30195,Xoxocotla,5900.0,37.47,-97.1636,18.6327
+Veracruz,Yanga,30196,Yanga,17902.0,88.16,-96.7996,18.8265
+Veracruz,Yecuatla,30197,Yecuatla,11205.0,112.8,-96.7734,19.8482
+Veracruz,Zacualpan,30198,Zacualpan,6788.0,264.5,-98.3441,20.4954
+Veracruz,Zaragoza,30199,Zaragoza,11899.0,21.77,-94.6387,17.9505
+Veracruz,Zentla,30200,Zentla,12581.0,178.6,-96.7338,19.0672
+Veracruz,Zongolica,30201,Zongolica,45028.0,282.99,-96.9256,18.6494
+Veracruz,Zontecomatlán de López y Fuentes,30202,Zontecomatlán de López y Fuentes,14644.0,242.8,-98.3031,20.7343
+Veracruz,Zozocolco de Hidalgo,30203,Zozocolco de Hidalgo,14524.0,69.14,-97.5586,20.1339
+Veracruz,Agua Dulce,30204,Agua Dulce,44104.0,373.56,-94.1608,18.0849
+Veracruz,El Higo,30205,El Higo,19402.0,392.18,-98.4189,21.7493
+Veracruz,Nanchital de Lázaro Cárdenas del Río,30206,Nanchital de Lázaro Cárdenas del Río,29209.0,28.37,-94.3914,18.0628
+Veracruz,Tres Valles,30207,Tres Valles,44978.0,549.39,-96.1685,18.3028
+Veracruz,Carlos A. Carrillo,30208,Carlos A. Carrillo,23376.0,244.93,-95.7187,18.3268
+Veracruz,Tatahuicapan de Juárez,30209,Tatahuicapan de Juárez,15044.0,298.46,-94.7869,18.3679
+Veracruz,Uxpanapa,30210,Uxpanapa,30891.0,1967.05,-94.3614,17.2808
+Veracruz,San Rafael,30211,San Rafael,30351.0,292.7,-96.9152,20.2173
+Veracruz,Santiago Sochiapan,30212,Santiago Sochiapan,13062.0,400.42,-95.6649,17.6251
+Yucatán,Abalá,31001,Abalá,6550.0,293.51,-89.6504,20.6552
+Yucatán,Acanceh,31002,Acanceh,16772.0,137.63,-89.4474,20.8245
+Yucatán,Akil,31003,Akil,12285.0,76.68,-89.3484,20.2621
+Yucatán,Baca,31004,Baca,6195.0,108.77,-89.3994,21.1345
+Yucatán,Bokobá,31005,Bokobá,2167.0,71.9,-89.1756,21.0005
+Yucatán,Buctzotz,31006,Buctzotz,9159.0,656.13,-88.6496,21.2218
+Yucatán,Cacalchén,31007,Cacalchén,7490.0,101.75,-89.2513,20.9803
+Yucatán,Calotmul,31008,Calotmul,3949.0,291.55,-88.1245,21.0141
+Yucatán,Cansahcab,31009,Cansahcab,4466.0,129.16,-89.0732,21.1657
+Yucatán,Cantamayec,31010,Cantamayec,2755.0,357.28,-89.0493,20.4253
+Yucatán,Celestún,31011,Celestún,8389.0,604.51,-90.28,20.8889
+Yucatán,Cenotillo,31012,Cenotillo,3736.0,544.04,-88.5808,21.0307
+Yucatán,Conkal,31013,Conkal,16671.0,63.51,-89.5138,21.0821
+Yucatán,Cuncunul,31014,Cuncunul,1714.0,136.28,-88.3481,20.624
+Yucatán,Cuzamá,31015,Cuzamá,5560.0,93.75,-89.3453,20.7191
+Yucatán,Chacsinkín,31016,Chacsinkín,3104.0,114.99,-89.0183,20.1937
+Yucatán,Chankom,31017,Chankom,4686.0,444.75,-88.5693,20.4966
+Yucatán,Chapab,31018,Chapab,3385.0,169.89,-89.4861,20.4985
+Yucatán,Chemax,31019,Chemax,38934.0,1402.41,-87.8245,20.7603
+Yucatán,Chicxulub Pueblo,31020,Chicxulub Pueblo,4497.0,44.39,-89.5267,21.1507
+Yucatán,Chichimilá,31021,Chichimilá,9406.0,471.3,-88.1816,20.4371
+Yucatán,Chikindzonot,31022,Chikindzonot,4363.0,475.17,-88.5266,20.2739
+Yucatán,Chocholá,31023,Chocholá,4863.0,293.68,-89.8487,20.73
+Yucatán,Chumayel,31024,Chumayel,3244.0,84.08,-89.2807,20.4715
+Yucatán,Dzán,31025,Dzan,6003.0,80.14,-89.4447,20.4022
+Yucatán,Dzemul,31026,Dzemul,3622.0,174.59,-89.3425,21.2559
+Yucatán,Dzidzantún,31027,Dzidzantún,8345.0,208.1,-89.0251,21.2914
+Yucatán,Dzilam de Bravo,31028,Dzilam de Bravo,2936.0,433.22,-88.6685,21.4335
+Yucatán,Dzilam González,31029,Dzilam González,6240.0,507.85,-88.7354,21.3318
+Yucatán,Dzitás,31030,Dzitás,4015.0,310.42,-88.5336,20.8355
+Yucatán,Dzoncauich,31031,Dzoncauich,2818.0,133.78,-88.8398,21.0842
+Yucatán,Espita,31032,Espita,16779.0,737.31,-88.3571,21.0212
+Yucatán,Halachó,31033,Halachó,21255.0,587.97,-90.2168,20.5653
+Yucatán,Hocabá,31034,Hocabá,6514.0,95.18,-89.2455,20.8075
+Yucatán,Hoctún,31035,Hoctún,6384.0,120.99,-89.1592,20.876
+Yucatán,Homún,31036,Homún,8090.0,200.38,-89.2521,20.681
+Yucatán,Huhí,31037,Huhí,5250.0,198.13,-89.1315,20.6958
+Yucatán,Hunucmá,31038,Hunucmá,35137.0,842.24,-89.9831,21.0724
+Yucatán,Ixil,31039,Ixil,4186.0,137.1,-89.4735,21.2377
+Yucatán,Izamal,31040,Izamal,28555.0,460.02,-88.9868,20.9157
+Yucatán,Kanasín,31041,Kanasín,141939.0,106.61,-89.5386,20.9195
+Yucatán,Kantunil,31042,Kantunil,5553.0,200.24,-88.9835,20.7598
+Yucatán,Kaua,31043,Kaua,3405.0,137.74,-88.4375,20.5996
+Yucatán,Kinchil,31044,Kinchil,7530.0,356.84,-90.0509,20.8518
+Yucatán,Kopomá,31045,Kopomá,2677.0,158.18,-89.899,20.6416
+Yucatán,Mama,31046,Mama,3296.0,100.69,-89.3834,20.5026
+Yucatán,Maní,31047,Maní,5968.0,127.14,-89.369,20.384
+Yucatán,Maxcanú,31048,Maxcanú,23991.0,913.41,-90.0697,20.6219
+Yucatán,Mayapán,31049,Mayapán,3965.0,93.88,-89.1859,20.4912
+Yucatán,Mérida,31050,Mérida,995129.0,857.99,-89.6399,20.9805
+Yucatán,Mocochá,31051,Mocochá,3430.0,47.35,-89.4542,21.1324
+Yucatán,Motul,31052,Motul,37804.0,321.48,-89.278,21.1438
+Yucatán,Muna,31053,Muna,13494.0,398.47,-89.7383,20.4533
+Yucatán,Muxupip,31054,Muxupip,2990.0,71.84,-89.3238,21.051
+Yucatán,Opichén,31055,Opichén,7080.0,260.12,-89.8467,20.5513
+Yucatán,Oxkutzcab,31056,Oxkutzcab,33854.0,865.45,-89.5225,20.1472
+Yucatán,Panabá,31057,Panabá,7766.0,667.08,-88.3088,21.3538
+Yucatán,Peto,31058,Peto,25954.0,1058.11,-88.8279,20.0775
+Yucatán,Progreso,31059,Progreso,66008.0,684.52,-89.6687,21.2282
+Yucatán,Quintana Roo,31060,Quintana Roo,976.0,103.75,-88.6358,20.8427
+Yucatán,Río Lagartos,31061,Río Lagartos,3974.0,337.6,-88.0846,21.5471
+Yucatán,Sacalum,31062,Sacalum,4962.0,199.35,-89.619,20.5288
+Yucatán,Samahil,31063,Samahil,5631.0,161.09,-89.9178,20.8408
+Yucatán,Sanahcat,31064,Sanahcat,1701.0,26.24,-89.2102,20.7641
+Yucatán,San Felipe,31065,San Felipe,2118.0,452.55,-88.3146,21.4938
+Yucatán,Santa Elena,31066,Santa Elena,4220.0,515.3,-89.7265,20.2683
+Yucatán,Seyé,31067,Seyé,10053.0,178.62,-89.3709,20.841
+Yucatán,Sinanché,31068,Sinanché,3206.0,134.63,-89.1987,21.2704
+Yucatán,Sotuta,31069,Sotuta,8967.0,547.49,-88.988,20.6075
+Yucatán,Sucilá,31070,Sucilá,3971.0,308.06,-88.3718,21.2097
+Yucatán,Sudzal,31071,Sudzal,1949.0,222.18,-88.8892,20.8048
+Yucatán,Suma,31072,Suma,1857.0,88.15,-89.1513,21.1042
+Yucatán,Tahdziú,31073,Tahdziú,5854.0,242.11,-88.9047,20.2478
+Yucatán,Tahmek,31074,Tahmek,3774.0,102.77,-89.2856,20.8947
+Yucatán,Teabo,31075,Teabo,6921.0,225.25,-89.2215,20.3773
+Yucatán,Tecoh,31076,Tecoh,17939.0,368.56,-89.4573,20.6617
+Yucatán,Tekal de Venegas,31077,Tekal de Venegas,2683.0,200.17,-88.8483,21.0219
+Yucatán,Tekantó,31078,Tekantó,3747.0,80.01,-89.1019,21.0062
+Yucatán,Tekax,31079,Tekax,45062.0,2776.53,-89.3007,19.9322
+Yucatán,Tekit,31080,Tekit,11020.0,281.8,-89.273,20.5708
+Yucatán,Tekom,31081,Tekom,3355.0,273.9,-88.3958,20.493
+Yucatán,Telchac Pueblo,31082,Telchac Pueblo,3512.0,58.11,-89.2557,21.2175
+Yucatán,Telchac Puerto,31083,Telchac Puerto,1915.0,65.37,-89.2774,21.313
+Yucatán,Temax,31084,Temax,7037.0,338.5,-88.8735,21.167
+Yucatán,Temozón,31085,Temozón,16680.0,708.53,-88.0645,20.8986
+Yucatán,Tepakán,31086,Tepakán,2133.0,109.0,-89.0025,21.068
+Yucatán,Tetiz,31087,Tetiz,5464.0,337.8,-90.0581,20.9562
+Yucatán,Teya,31088,Teya,1917.0,78.08,-89.0661,21.0656
+Yucatán,Ticul,31089,Ticul,40495.0,340.89,-89.5613,20.3604
+Yucatán,Timucuy,31090,Timucuy,7503.0,134.95,-89.5356,20.7661
+Yucatán,Tinum,31091,Tinum,12700.0,471.84,-88.5084,20.7266
+Yucatán,Tixcacalcupul,31092,Tixcacalcupul,7888.0,503.81,-88.3232,20.3917
+Yucatán,Tixkokob,31093,Tixkokob,18420.0,172.74,-89.376,20.9787
+Yucatán,Tixmehuac,31094,Tixméhuac,5444.0,230.87,-89.0869,20.2468
+Yucatán,Tixpéhual,31095,Tixpéual,5690.0,71.09,-89.4645,20.9635
+Yucatán,Tizimín,31096,Tizimín,80672.0,3894.11,-87.8479,21.2571
+Yucatán,Tunkás,31097,Tunkás,3684.0,414.38,-88.7468,20.8862
+Yucatán,Tzucacab,31098,Tzucacab,15346.0,767.83,-89.0468,19.938
+Yucatán,Uayma,31099,Uayma,4191.0,188.2,-88.3624,20.7801
+Yucatán,Ucú,31100,Ucú,4049.0,131.17,-89.7799,21.063
+Yucatán,Umán,31101,Umán,69147.0,355.04,-89.7646,20.8532
+Yucatán,Valladolid,31102,Valladolid,85460.0,1081.28,-88.1084,20.6384
+Yucatán,Xocchel,31103,Xocchel,3451.0,111.08,-89.1238,20.8052
+Yucatán,Yaxcabá,31104,Yaxcabá,16350.0,1478.42,-88.7697,20.4806
+Yucatán,Yaxkukul,31105,Yaxkukul,3293.0,49.64,-89.4438,21.0573
+Yucatán,Yobaín,31106,Yobaín,2215.0,132.11,-89.1204,21.2882
+Zacatecas,Apozol,32001,Apozol,6260.0,293.61,-103.0738,21.4723
+Zacatecas,Apulco,32002,Apulco,4942.0,203.03,-102.6919,21.467
+Zacatecas,Atolinga,32003,Atolinga,2277.0,281.97,-103.4466,21.7865
+Zacatecas,Benito Juárez,32004,Benito Juárez,4493.0,329.69,-103.5818,21.4956
+Zacatecas,Calera,32005,Calera,45759.0,388.39,-102.7468,22.9569
+Zacatecas,Cañitas de Felipe Pescador,32006,Cañitas de Felipe Pescador,8255.0,450.52,-102.7326,23.5773
+Zacatecas,Concepción del Oro,32007,Concepción del Oro,12115.0,2423.53,-101.2413,24.4532
+Zacatecas,Cuauhtémoc,32008,Cuauhtémoc,13466.0,325.21,-102.3902,22.4487
+Zacatecas,Chalchihuites,32009,Chalchihuites,10086.0,903.03,-103.9104,23.4181
+Zacatecas,Fresnillo,32010,Fresnillo,240532.0,5104.68,-102.9959,23.2368
+Zacatecas,Trinidad García de la Cadena,32011,Trinidad García de la Cadena,3362.0,307.94,-103.5032,21.2169
+Zacatecas,Genaro Codina,32012,Genaro Codina,8168.0,796.79,-102.5592,22.4779
+Zacatecas,General Enrique Estrada,32013,General Enrique Estrada,6644.0,198.19,-102.7878,23.0155
+Zacatecas,General Francisco R. Murguía,32014,General Francisco R. Murguía,20191.0,4846.68,-102.8116,24.1375
+Zacatecas,El Plateado de Joaquín Amaro,32015,El Plateado de Joaquín Amaro,1579.0,354.5,-103.0501,21.9991
+Zacatecas,General Pánfilo Natera,32016,General Pánfilo Natera,23526.0,443.17,-102.12,22.6902
+Zacatecas,Guadalupe,32017,Guadalupe,211740.0,819.04,-102.4076,22.7802
+Zacatecas,Huanusco,32018,Huanusco,4547.0,373.29,-102.9279,21.7721
+Zacatecas,Jalpa,32019,Jalpa,25296.0,719.79,-102.9983,21.6237
+Zacatecas,Jerez,32020,Jerez,59910.0,1547.2,-102.992,22.7255
+Zacatecas,Jiménez del Teul,32021,Jiménez del Teul,4465.0,1173.91,-103.9533,23.1752
+Zacatecas,Juan Aldama,32022,Juan Aldama,19749.0,624.97,-103.3032,24.2943
+Zacatecas,Juchipila,32023,Juchipila,12251.0,339.74,-103.1242,21.3768
+Zacatecas,Loreto,32024,Loreto,53709.0,430.21,-101.9588,22.2846
+Zacatecas,Luis Moya,32025,Luis Moya,13184.0,177.33,-102.2256,22.4343
+Zacatecas,Mazapil,32026,Mazapil,17774.0,12143.29,-101.9228,24.3519
+Zacatecas,Melchor Ocampo,32027,Melchor Ocampo,2736.0,1885.37,-101.9999,24.9154
+Zacatecas,Mezquital del Oro,32028,Mezquital del Oro,2451.0,487.82,-103.3338,21.1945
+Zacatecas,Miguel Auza,32029,Miguel Auza,23713.0,1108.31,-103.4884,24.1174
+Zacatecas,Momax,32030,Momax,2446.0,162.23,-103.2481,21.939
+Zacatecas,Monte Escobedo,32031,Monte Escobedo,8683.0,1603.76,-103.4619,22.3751
+Zacatecas,Morelos,32032,Morelos,13207.0,181.36,-102.6729,22.8525
+Zacatecas,Moyahua de Estrada,32033,Moyahua de Estrada,4530.0,541.73,-103.1643,21.1986
+Zacatecas,Nochistlán de Mejía,32034,Nochistlán de Mejía,27945.0,880.03,-102.8595,21.4174
+Zacatecas,Noria de Ángeles,32035,Noria de Ángeles,16284.0,409.51,-101.9156,22.3967
+Zacatecas,Ojocaliente,32036,Ojocaliente,44144.0,646.43,-102.2164,22.5684
+Zacatecas,Pánuco,32037,Pánuco,17577.0,683.95,-102.4757,22.9913
+Zacatecas,Pinos,32038,Pinos,72241.0,3176.74,-101.5288,22.269
+Zacatecas,Río Grande,32039,Río Grande,64535.0,1842.94,-103.0319,23.783
+Zacatecas,Sain Alto,32040,Sain Alto,21844.0,1418.3,-103.2399,23.5632
+Zacatecas,El Salvador,32041,El Salvador,2509.0,625.23,-100.9047,24.4497
+Zacatecas,Sombrerete,32042,Sombrerete,63665.0,3641.43,-103.6148,23.6402
+Zacatecas,Susticacán,32043,Susticacán,1365.0,200.1,-103.194,22.6313
+Zacatecas,Tabasco,32044,Tabasco,16588.0,411.26,-102.9331,21.9343
+Zacatecas,Tepechitlán,32045,Tepechitlán,8321.0,545.89,-103.3567,21.6245
+Zacatecas,Tepetongo,32046,Tepetongo,6490.0,726.36,-103.1368,22.4441
+Zacatecas,Teúl de González Ortega,32047,Teúl de González Ortega,5356.0,681.31,-103.4532,21.3637
+Zacatecas,Tlaltenango de Sánchez Román,32048,Tlaltenango de Sánchez Román,27302.0,747.93,-103.2272,21.7848
+Zacatecas,Valparaíso,32049,Valparaíso,32461.0,5722.49,-103.7528,22.779
+Zacatecas,Vetagrande,32050,Vetagrande,10276.0,160.35,-102.4826,22.8481
+Zacatecas,Villa de Cos,32051,Villa de Cos,34623.0,6685.01,-102.1764,23.6048
+Zacatecas,Villa García,32052,Villa García,19525.0,342.62,-101.8924,22.1297
+Zacatecas,Villa González Ortega,32053,Villa González Ortega,13208.0,433.02,-101.9537,22.5519
+Zacatecas,Villa Hidalgo,32054,Villa Hidalgo,19446.0,376.31,-101.7143,22.4074
+Zacatecas,Villanueva,32055,Villanueva,31558.0,2184.73,-102.8515,22.2983
+Zacatecas,Zacatecas,32056,Zacatecas,149607.0,442.63,-102.6781,22.7357
+Zacatecas,Trancoso,32057,Trancoso,20455.0,221.35,-102.312,22.7556
+Zacatecas,Santa María de la Paz,32058,Santa María de la Paz,2767.0,278.88,-103.344,21.5226

@@ -1,7 +1,22 @@
 {
+  "anio_datos": 2018,
   "riesgo": {
     "accuracy": 0.876,
+    "balanced_accuracy": 0.876,
     "linea_base": 0.3333,
+    "cv_media": 0.8699,
+    "cv_std": 0.0215,
+    "cv_scores": [
+      0.8476,
+      0.9024,
+      0.8882,
+      0.8557,
+      0.8554
+    ],
+    "regla_simple": {
+      "variable": "log_CO",
+      "accuracy_cv": 0.841
+    },
     "n_train": 1967,
     "n_test": 492,
     "clases": [
@@ -9,6 +24,31 @@
       "Medio",
       "Alto"
     ],
+    "soporte_total": {
+      "Bajo": 820,
+      "Medio": 819,
+      "Alto": 820
+    },
+    "por_clase": {
+      "Bajo": {
+        "precision": 0.925,
+        "recall": 0.9024,
+        "f1-score": 0.9136,
+        "support": 164.0
+      },
+      "Medio": {
+        "precision": 0.8047,
+        "recall": 0.8293,
+        "f1-score": 0.8168,
+        "support": 164.0
+      },
+      "Alto": {
+        "precision": 0.9018,
+        "recall": 0.8963,
+        "f1-score": 0.8991,
+        "support": 164.0
+      }
+    },
     "matriz_confusion": [
       [
         148,
@@ -42,7 +82,21 @@
   },
   "fuente": {
     "accuracy": 0.874,
+    "balanced_accuracy": 0.6584,
     "linea_base": 0.6301,
+    "cv_media": 0.8727,
+    "cv_std": 0.0094,
+    "cv_scores": [
+      0.876,
+      0.8598,
+      0.8679,
+      0.8882,
+      0.8717
+    ],
+    "regla_simple": {
+      "variable": "pct_COV",
+      "accuracy_cv": 0.7792
+    },
     "n_train": 1967,
     "n_test": 492,
     "clases": [
@@ -52,6 +106,45 @@
       "Fuentes fijas",
       "Fuentes móviles que no circulan por carretera"
     ],
+    "soporte_total": {
+      "Fuentes naturales": 1550,
+      "Fuentes de área": 543,
+      "Fuentes móviles carreteros": 308,
+      "Fuentes fijas": 52,
+      "Fuentes móviles que no circulan por carretera": 6
+    },
+    "por_clase": {
+      "Fuentes naturales": {
+        "precision": 0.973,
+        "recall": 0.929,
+        "f1-score": 0.9505,
+        "support": 310.0
+      },
+      "Fuentes de área": {
+        "precision": 0.7818,
+        "recall": 0.789,
+        "f1-score": 0.7854,
+        "support": 109.0
+      },
+      "Fuentes móviles carreteros": {
+        "precision": 0.6957,
+        "recall": 0.7742,
+        "f1-score": 0.7328,
+        "support": 62.0
+      },
+      "Fuentes fijas": {
+        "precision": 0.4706,
+        "recall": 0.8,
+        "f1-score": 0.5926,
+        "support": 10.0
+      },
+      "Fuentes móviles que no circulan por carretera": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      }
+    },
     "matriz_confusion": [
       [
         288,
@@ -108,5 +201,51 @@
     35.222333333333324,
     147.59899999999993,
     9408.052
-  ]
+  ],
+  "rango_entrenamiento": {
+    "log_SO_2": [
+      0.08003001733577847,
+      9.068827186234785
+    ],
+    "log_CO": [
+      3.1077069696175084,
+      10.858009031289155
+    ],
+    "log_NOx": [
+      2.7195669516989436,
+      9.822327785273307
+    ],
+    "log_COV": [
+      4.369175102831515,
+      10.463985202076442
+    ],
+    "log_NH_3": [
+      1.7181716878356736,
+      8.410503475910334
+    ],
+    "pct_SO_2": [
+      5.762415332629969e-05,
+      0.24976202027058095
+    ],
+    "pct_CO": [
+      0.013971492447553531,
+      0.6961062730438333
+    ],
+    "pct_NOx": [
+      0.010259322392614961,
+      0.3779267836561794
+    ],
+    "pct_COV": [
+      0.10585362782324617,
+      0.9536958508051839
+    ],
+    "pct_NH_3": [
+      0.002072582661220558,
+      0.3217272495058885
+    ],
+    "log_total": [
+      5.2574171614294505,
+      11.665321032645462
+    ]
+  }
 }
